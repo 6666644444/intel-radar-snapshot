@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T07:25:01+08:00",
+  "generatedAt": "2026-12-05T07:55:15+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-04T23:24:29.440Z"
+      "exportedAt": "2026-12-04T23:54:30.625Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T07:24:29.105+08:00"
+      "exportedAt": "2026-12-05T07:54:31.496+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 17,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-04T23:24:29.440Z",
+    "updatedAt": "2026-12-04T23:54:30.625Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 68,
       "scored": 51,
       "purchasable": 4,
-      "pending": 53
+      "pending": 54
     },
     "allIds": [
       "api-59api",
@@ -209,7 +209,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T07:24:29.105+08:00",
+    "updatedAt": "2026-12-05T07:54:31.496+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -218,6 +218,14 @@
         "claimUrl": "https://zcode.z.ai",
         "provider": "智谱 Z.ai / ZCode",
         "stableId": "zcode-weekend-100m"
+      },
+      {
+        "title": "阶跃星辰 Step Code：Step 5 限时免费至 12 月 8 日，免绑卡",
+        "score": 85,
+        "endsAt": "2026-12-08",
+        "claimUrl": "https://bricksub.com/en/d/stepfun-step-code-step5-free/",
+        "provider": "阶跃星辰 StepFun",
+        "stableId": "stepfun-step-code-step5-free"
       },
       {
         "title": "Claude 付费用户免费全额用量重置（一次）",
@@ -236,25 +244,17 @@
         "stableId": "oracle-always-free"
       },
       {
-        "title": "Steam 免费周末：Everybody's Golf Hot Shots（大众高尔夫热力挥杆）",
-        "score": 82,
-        "endsAt": "2026-12-07T18:00:00Z",
-        "claimUrl": null,
-        "provider": "Steam / Bandai Namco",
-        "stableId": "steam-free-weekend-everybodys-golf-hot-shots-20261205"
-      },
-      {
-        "title": "天翼AI 免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
-        "score": 82,
-        "endsAt": "2026-12-15T23:59:00+08:00",
-        "claimUrl": null,
-        "provider": "中国电信 天翼AI开放平台",
-        "stableId": "tianyi-xing41-10b"
+        "title": "JetBrains Junie Lite：任意 JetBrains 账号免费用的 AI 编码代理（GPT-6 Luna 驱动，至 12 月 31 日）",
+        "score": 83,
+        "endsAt": "2026-12-31",
+        "claimUrl": "https://junie.jetbrains.com/docs/junie-lite.html?ref=aiposthub.com",
+        "provider": "JetBrains",
+        "stableId": "jetbrains-junie-lite-free"
       }
     ],
     "totals": {
-      "offers": 694,
-      "active": 123,
+      "offers": 711,
+      "active": 135,
       "queue": 453,
       "expiredExcluded": 0
     },
@@ -822,17 +822,22 @@
       "99",
       "ace-music-daily",
       "agnes-flash-free",
+      "alipay-free-1kwh-2026-12",
       "aliyun-bailian-kb-720h",
       "aliyun-pai-dsw-750",
       "aliyun-pai-eas-500",
       "aliyun-student-300",
+      "altare-free-tier-2026-12",
       "amd-token-factory-daily",
       "ant-ling-daily-500k",
       "ant-ling-monthly-10",
+      "antigravity-science-10k-waitlist",
       "aomei-christmas-carnival-21-software-20261205",
+      "arena-ai-50-starter",
       "asus-google-ai-pro-script",
       "autoclaw-newuser-200m",
       "autoclaw-upgrade-5000",
+      "aws-free-tier-200-nocard-2026-12",
       "aws-new-free-plan-200-credits-20261205",
       "aws-quick-lite",
       "baidu-aistudio-gpu-daily",
@@ -861,7 +866,10 @@
       "elevenlabs-free-1usd",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
+      "factory-droid-free-0",
       "firecrawl-free-1000",
+      "free-ai-daily-30k-tokens",
+      "freemodel-free-1m-monthly",
       "gcp-300-trial",
       "gemini-cli-free",
       "github-copilot-free",
@@ -883,6 +891,7 @@
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
       "ipv64-ddns",
+      "jetbrains-junie-lite-free",
       "kimi-for-science",
       "kiro-free-50",
       "ksyun-starflow-newuser",
@@ -898,6 +907,8 @@
       "monkeycode-newuser-5000",
       "moss-vl-free",
       "mthreads-ai-coding-trial",
+      "nebius-builder-125-credits",
+      "openai-academic-researchers-50k",
       "opencode-free-models",
       "opencsg-newuser-30",
       "opper-kolibri-free",
@@ -910,6 +921,8 @@
       "qiniu-conatus-daily",
       "qiniu-nemotron3-free",
       "qoder-cn-daily-credits",
+      "qoder-cn-newbie-giftcard-2026-12",
+      "qoder-dev-pass-ultra-oss",
       "qoder-newuser-300",
       "qoder-research-plan",
       "qwenwork-desktop-30d",
@@ -925,6 +938,7 @@
       "steam-free-weekend-across-the-obelisk-20261205",
       "steam-free-weekend-everybodys-golf-hot-shots-20261205",
       "steam-free-weekend-speed-freeks-20261205",
+      "stepfun-step-code-step5-free",
       "streamlake-wanqing-20",
       "telnyx-25usd",
       "tencent-hy3d-100",
@@ -941,6 +955,7 @@
       "unisound-uplan-weekly",
       "vercel-fish-audio-free",
       "videoproc-christmas-advent-27-software-20261205",
+      "viktor-code-free-100",
       "visa-travelgoogoo-esim",
       "vmodel-10usd",
       "volcengine-viking-kb-30d",
@@ -950,13 +965,15 @@
       "zapier-mcp-free",
       "zcode-newuser-5day",
       "zcode-weekend-100m",
+      "zed-student-pro-1yr",
       "zed-trial-5usd",
       "zylora-free-tier-5-gpu-20261205",
+      "zz-gongyi-linuxdo-5-credit",
       "zz-gongyi-linuxdo-5-credits-20261205"
     ]
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-04T23:24:29.440Z"
+    "freshestAt": "2026-12-04T23:54:30.625Z"
   }
 }
