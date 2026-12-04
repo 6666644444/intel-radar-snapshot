@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T04:24:54+08:00",
+  "generatedAt": "2026-12-05T04:54:54+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-04T20:24:25.951Z"
+      "exportedAt": "2026-12-04T20:54:28.485Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-04T20:54:28.920Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T04:24:26.407+08:00"
+      "exportedAt": "2026-12-05T04:54:28.248+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 8,
     "reset": 0,
     "free": 0,
-    "total": 0,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-04T20:24:25.951Z",
+    "updatedAt": "2026-12-04T20:54:28.485Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 60,
+      "platforms": 68,
       "scored": 51,
       "purchasable": 4,
       "pending": 53
@@ -77,6 +77,7 @@
       "api-ailink",
       "api-aimyria",
       "api-api-快连",
+      "api-apimaster",
       "api-apinebula",
       "api-apione",
       "api-bestrelay",
@@ -116,6 +117,9 @@
       "api-sidrune-ai",
       "api-sssaicode",
       "api-sudocode",
+      "api-teamorouter",
+      "api-token2u",
+      "api-tokenpapa",
       "api-uu-api",
       "api-v-api",
       "api-vx-api",
@@ -123,13 +127,17 @@
       "api-xcli-si",
       "api-xiuai",
       "api-yescode",
+      "api-ylscode",
       "api-yomi-api",
       "api-zashmodel",
       "api-zenmux",
+      "api-克劳德",
       "api-可乐ai",
       "api-小丁ai",
+      "api-幻灵ai",
       "api-智流-fluxlane",
-      "api-枢码ai"
+      "api-枢码ai",
+      "api-速蹬"
     ]
   },
   "reset": {
@@ -164,8 +172,8 @@
     "totals": {
       "events": 28,
       "confirmed": 22,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -200,7 +208,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T04:24:26.407+08:00",
+    "updatedAt": "2026-12-05T04:54:28.248+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -938,6 +946,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-04T20:24:25.951Z"
+    "freshestAt": "2026-12-04T20:54:28.485Z"
   }
 }
