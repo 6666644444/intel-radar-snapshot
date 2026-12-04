@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T05:57:20+08:00",
+  "generatedAt": "2026-12-05T06:25:16+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-04T21:54:29.355Z"
+      "exportedAt": "2026-12-04T22:24:28.197Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-04T21:54:30.337Z"
+      "exportedAt": "2026-12-04T22:24:28.658Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T05:54:30.231+08:00"
+      "exportedAt": "2026-12-05T06:24:29.109+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 10,
-    "total": 10,
+    "reset": 1,
+    "free": 0,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-04T21:54:29.355Z",
+    "updatedAt": "2026-12-04T22:24:28.197Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -170,7 +170,7 @@
       }
     ],
     "totals": {
-      "events": 28,
+      "events": 29,
       "confirmed": 22,
       "pending": 14,
       "products": 20
@@ -178,6 +178,7 @@
     "allIds": [
       "23",
       "28",
+      "29",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -208,7 +209,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T05:54:30.231+08:00",
+    "updatedAt": "2026-12-05T06:24:29.109+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -956,6 +957,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-04T21:54:29.355Z"
+    "freshestAt": "2026-12-04T22:24:28.197Z"
   }
 }
