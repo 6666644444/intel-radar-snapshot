@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T11:26:13+08:00",
+  "generatedAt": "2026-12-05T11:54:42+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T03:24:45.934Z"
+      "exportedAt": "2026-12-05T03:54:26.640Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-05T03:24:46.755Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T11:24:46.532+08:00"
+      "exportedAt": "2026-12-05T11:54:27.394+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 5,
-    "total": 5,
+    "free": 12,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T03:24:45.934Z",
+    "updatedAt": "2026-12-05T03:54:26.640Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 68,
+      "platforms": 69,
       "scored": 51,
       "purchasable": 4,
       "pending": 54
@@ -105,6 +105,7 @@
       "api-ohmygpt",
       "api-openox",
       "api-openrouter",
+      "api-opusvip",
       "api-orbis",
       "api-packycode",
       "api-patewayai",
@@ -172,8 +173,8 @@
     "totals": {
       "events": 29,
       "confirmed": 22,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -209,7 +210,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T11:24:46.532+08:00",
+    "updatedAt": "2026-12-05T11:54:27.394+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -253,8 +254,8 @@
       }
     ],
     "totals": {
-      "offers": 734,
-      "active": 137,
+      "offers": 746,
+      "active": 148,
       "queue": 458,
       "expiredExcluded": 0
     },
@@ -841,7 +842,9 @@
       "aomei-christmas-carnival-2026",
       "aomei-christmas-carnival-21-software-20261205",
       "arena-ai-50-starter",
+      "ashampoo-undeleter-free-2026-12",
       "asus-google-ai-pro-script",
+      "audials-one-2024-free-2026-12",
       "autoclaw-newuser-200m",
       "autoclaw-upgrade-5000",
       "aws-free-tier-200-nocard-2026-12",
@@ -863,6 +866,7 @@
       "cloudflare-workers-email",
       "coursera-google-ai-pro",
       "ctyun-research-gpu-7d",
+      "cutout-9-free-2026-12",
       "devin-for-startups-15000",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
@@ -874,6 +878,7 @@
       "edgeone-makers-500k",
       "ekhos-daily-transcribe",
       "elevenlabs-free-1usd",
+      "epic-mafia-hotel-free-2026-12",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
       "factory-droid-free-0",
@@ -904,6 +909,8 @@
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
       "ipv64-ddns",
+      "itch-inflation-free-2026-12",
+      "itch-islandbar-free-2026-12",
       "jetbrains-junie-lite-free",
       "kamatera-100-trial-30d",
       "keenable-search-api-100k",
@@ -930,7 +937,10 @@
       "oracle-always-free",
       "perplexity-free-api",
       "phanthywork-newuser-3000",
+      "photomizer-2-pro-free-2026-12",
       "pinecone-embedding-double",
+      "prime-gaming-bloodshed-2026-12",
+      "prime-gaming-warhammer-space-marine-mce-2026-12",
       "prized-30usd",
       "qianwen-office-ecommerce",
       "qiniu-conatus-daily",
@@ -949,6 +959,7 @@
       "runcrate-weekly-free-inference",
       "sandscale-100-vcpu-hours",
       "scaledown-dec-free",
+      "screen-slinger-pro-free-2026-12",
       "siliconflow-16-coupon",
       "siliconflow-free",
       "siliconflow-xing41-free",
@@ -983,6 +994,8 @@
       "vyce-cloud-free-vps-mini",
       "wechat-mini-program-growth",
       "workbuddy-hy4-flash-free",
+      "xbox-diablo-iv-free-play-days-2026-12",
+      "xbox-rubber-bandits-we-were-here-forever-2026-12",
       "xfyun-maas-spark-1b",
       "zapier-mcp-free",
       "zcode-newuser-5day",
@@ -997,6 +1010,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T03:24:45.934Z"
+    "freshestAt": "2026-12-05T03:54:26.640Z"
   }
 }
