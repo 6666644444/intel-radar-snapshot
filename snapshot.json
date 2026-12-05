@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T17:24:49+08:00",
+  "generatedAt": "2026-12-05T17:55:06+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T09:24:27.151Z"
+      "exportedAt": "2026-12-05T09:54:30.209Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-05T09:24:27.669Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T17:24:28.487+08:00"
+      "exportedAt": "2026-12-05T17:54:31.431+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 18,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T09:24:27.151Z",
+    "updatedAt": "2026-12-05T09:54:30.209Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -198,8 +198,8 @@
     "totals": {
       "events": 29,
       "confirmed": 22,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -235,7 +235,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T17:24:28.487+08:00",
+    "updatedAt": "2026-12-05T17:54:31.431+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -279,13 +279,13 @@
       }
     ],
     "totals": {
-      "offers": 776,
-      "active": 167,
+      "offers": 794,
+      "active": 183,
       "verified": 63,
-      "unverified": 606,
+      "unverified": 607,
       "expired": 2,
       "queue": 459,
-      "expiredExcluded": 0
+      "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -348,6 +348,7 @@
       "ace-music-daily",
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
       "across-obelisk-free-weekend-20261205",
+      "agentrouter-50-usd-free-api-credit-2026-12",
       "agentrouter-xin-50-api-e-du",
       "agnes-flash-free",
       "ai-ping-xin-ren-li-bao-zhu-ce-ai-ping-li-bao-1-yuan",
@@ -457,6 +458,7 @@
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
+      "ccode-free-10-usd-monthly-2026-12",
       "ccode-free-10usd",
       "cerebras-inference-free-trial-zeng-jin-cerebras-inference-5-mei",
       "cerebras-xin-zhang-hao-bang-ding-bing-yan-zheng-192tokens",
@@ -511,6 +513,7 @@
       "deepseek-harness-deng-lu-ji-ling-6-zeng-deepseek",
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
       "devin-for-startups-15000",
+      "devin-for-startups-15000-credit-2026-12",
       "devin-startups-15k-20261205",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
@@ -523,6 +526,7 @@
       "dou-bao-zi-jie-tiao-dong-dou-bao",
       "doubao-pc-30d",
       "doubao-work-onboarding",
+      "doubao-work-onboarding-1000-credit-2026-12",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
       "drex-5usd",
       "duckduckgo-ai-chat-duck-ai-mian-zhu-ce-duckduckgo-ai-chat-claude",
@@ -557,6 +561,7 @@
       "firecrawl-xue-sheng-ji-hua-ren-zheng-xue-firecrawl-xue-sheng-ji",
       "fireworks-ai-zhu-ce-zi-dong-huo-de-1-wu-100-wan-token",
       "fireworks-glimmer-free-finetune-20261207",
+      "fireworks-nexus-pro-free-trial-1w-2026-12",
       "fireworks-nexus-pro-trial-20261205",
       "fish-audio-mian-fei-ban-mei-yue-8-fish-audio-ban-000-ji-fen",
       "fish-audio-xin-10000-credits-10000credits",
@@ -638,6 +643,7 @@
       "heygen-dang-zui-duo-3-tiao-shi-pin-1080p",
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
+      "howtofix-50-usd-signup-credit-2026-12",
       "howtofix-50usd",
       "hua-wei-kai-fa-zhe-kong-jian-mian-hua-wei-kai-fa-zhe-kong-jian",
       "hua-wei-xiao-yi-shen-du-yan-jiu-xiao-yi-ji-chu-ban-dui-quan-bu",
@@ -810,6 +816,7 @@
       "paddleocr-guan-wang-mian-fei-api-mei-ri-paddleocr-guan-wang-api",
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
       "perplexity-free-api",
+      "perplexity-orchestrator-flash-free-2026-12-15",
       "pgs-ai-bian-cheng-ji-hua-phoenix-grove-pgs-ai-bian-cheng-ji-hua",
       "phanthywork-newuser-3000",
       "phind-guan-fang-wei-gong-bu-zhui-bu-dao-5-ci",
@@ -829,6 +836,7 @@
       "presentations-ai-mian-fei-starter-dang-ai-zuo-presentations-ai",
       "prime-gaming-bloodshed-2026-12",
       "prime-gaming-warhammer-space-marine-mce-2026-12",
+      "prized-30-usd-new-workspace-2026-12",
       "prized-30usd",
       "processon-zhang-hao-ke-bian-ji-de-wen-jian",
       "proton-pass-basic-free-team",
@@ -847,6 +855,7 @@
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
       "qoder-newuser-300",
       "qoder-research-plan",
+      "qoder-research-support-20000-points-2026-12",
       "quillbot-ban-an-dan-ci-shu-ru-xian-zhang",
       "qwen-code-cli-guan-fang-qwen-oauth-yi-yu-2026-04-2000-ci-qwen",
       "qwennote-biao-zhun-hui-yuan-yong-jiu-mian-qwennote-biao-zhun",
@@ -854,6 +863,7 @@
       "ragflow-apache-2-0-kai-yuan-zi-tuo-guan-1gb",
       "read-ai-mian-fei-dang-mei-yue-5-read-ai-dang",
       "readdy-mian-fei-dang-ai-wang-ye-she-readdy-dang-250credits",
+      "realtoxmedia-xmas-vps-s-099-2026-12-05",
       "recraft-dang-zi-dong-fa-fang-ji-fen-zha-1-ji-fen",
       "recraft-free-ban-mei-ri-50-dian-mei-zhong-feng-3-ci",
       "reducto-wen-dang-jie-xi-api-standard-dang-reducto-wen-dang-jie",
@@ -864,6 +874,7 @@
       "retell-ai-yu-yin-agent-ping-tai-zhu-retell-ai-yu-yin-agent-ping",
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
+      "rhymelo-unlock-all-rhymes-iap-free-2026-12-05",
       "rhymelo-unlock-all-rhymes-ios-cn",
       "rime-50usd-monthly",
       "rime-yu-yin-he-cheng-api-xin-zhang-starter-dang-xin-zhang-hao",
@@ -871,6 +882,7 @@
       "riverside-mian-fei-ban-bo-ke-shi-pin-riverside-ban-2-xiao-shi",
       "roboflow-mian-fei-dang-ji-suan-ji-shi-roboflow-dang-10credits",
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
+      "runable-1500-credits-daily-free-2026-12",
       "runable-free-1500",
       "runcrate-weekly-free-inference",
       "runloop-pro-shi-yong-ai-agent-sha-xiang-runloop-pro",
@@ -905,6 +917,7 @@
       "sourcery-kai-yuan-dang-gong-kai-cang-ku-sourcery-kai-yuan-dang",
       "speechify-api-mian-fei-dang-simba-3-5-speechify-api-dang-50-wan",
       "speechmatics-xin-zhang-hao-zeng-100-e-du-xin-zhang-hao-zeng-100",
+      "spoilalert-pro-ios-free-2026-12-05",
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
       "starship-troopers-free-weekend-20261205",
@@ -918,6 +931,7 @@
       "suno-dang-shua-xin-50-ji-fen-guan-fang-50-ji-fen",
       "suno-mian-fei-dang-mei-ri-50-credits-suno-dang-50credits",
       "supermemory-free-dang-ai-ji-yi-ceng-api-supermemory-free-dang",
+      "supershot-pro-free-unlock-ios-2026-12",
       "supershot-zhang-jie-ping-pro-jie-suo-0-yuan",
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
@@ -962,6 +976,7 @@
       "trae-invite-500",
       "trae-kuka-t-free",
       "trae-minimax-m4",
+      "trae-minimax-m4-new-user-free-2026-12",
       "trae-newuser-1500",
       "trae-zi-jie-tiao-dong-trae-000-ci",
       "trickle-mian-fei-dang-ai-jian-zhan-yu-trickle-dang-70credits",
@@ -985,6 +1000,7 @@
       "venice-mian-fei-dang-mei-ri-10-tiao-venice-dang",
       "vercel-ai-gateway-mian-fei-dang-mei-yue-vercel-ai-gateway-dang",
       "vercel-fish-audio-free",
+      "vercel-fish-audio-free-2026-12-31",
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "videoproc-advent-calendar-2026",
       "videoproc-christmas-27-giveaway-20261205",
@@ -1002,6 +1018,7 @@
       "warp-zhong-duan-ai-mian-fei-e-du-warp-75credits",
       "weaviate-cloud-yong-jiu-mian-fei-ji-qun-weaviate-cloud-yong-jiu",
       "wechat-mini-program-growth",
+      "wechat-miniprogram-growth-10b-token-2026-12",
       "wei-ruan-copilot-dang-15-ge-boosts-yong-yu-sheng-cheng-24-xiao",
       "wei-xin-xiao-cheng-xu-cheng-zhang-ji-cheng-gong-bao-ming-xiao",
       "wen-xin-kuai-ma-comate-ge-ren-kai-fa-zhe-biao-zhun-ban",
@@ -1056,6 +1073,7 @@
       "zhi-pu-kai-fang-ping-tai-mian-fei-zhi-pu-kai-fang-ping-tai-tu",
       "zhi-pu-qing-yan-wang-ye-app-shi-yong-glm-4-7-glm-4-7",
       "zhi-pu-qing-ying-ban-kai-fang-shi-yong-sheng-cheng-xu",
+      "zhipu-autoclaw-2-2-0-upgrade-5000-points-2026-12",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
       "zoro-ai-trial-20261205",
       "zylora-free-tier-5-gpu-20261205",
@@ -1068,6 +1086,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T09:24:27.151Z"
+    "freshestAt": "2026-12-05T09:54:30.209Z"
   }
 }
