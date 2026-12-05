@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T15:25:41+08:00",
+  "generatedAt": "2026-12-05T15:55:11+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T07:24:42.847Z"
+      "exportedAt": "2026-12-05T07:54:36.582Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-05T07:24:43.935Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T15:24:42.173+08:00"
+      "exportedAt": "2026-12-05T15:54:37.257+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 20,
+    "total": 20,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T07:24:42.847Z",
+    "updatedAt": "2026-12-05T07:54:36.582Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -197,8 +197,8 @@
     "totals": {
       "events": 29,
       "confirmed": 22,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -234,7 +234,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T15:24:42.173+08:00",
+    "updatedAt": "2026-12-05T15:54:37.257+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -278,16 +278,17 @@
       }
     ],
     "totals": {
-      "offers": 756,
-      "active": 157,
+      "offers": 776,
+      "active": 167,
       "verified": 63,
-      "unverified": 596,
+      "unverified": 606,
       "expired": 2,
       "queue": 459,
       "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
+      "1024proxy-free-cdk-20261205",
       "193",
       "276",
       "277",
@@ -345,6 +346,7 @@
       "a-li-yun-zi-ran-yu-yan-chu-kai-tong-a-li-yun-zi-ran-yu-50-wan-ci",
       "ace-music-daily",
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
+      "across-obelisk-free-weekend-20261205",
       "agentrouter-xin-50-api-e-du",
       "agnes-flash-free",
       "ai-ping-xin-ren-li-bao-zhu-ce-ai-ping-li-bao-1-yuan",
@@ -382,6 +384,7 @@
       "anyscale-xin-yong-hu-100-e-du-ray-anyscale-100-e-du",
       "anyscale-xin-zhang-hao-song-100-suan-li",
       "anythingllm-zhuo-mian-ban-mit-kai-yuan-wan-quan",
+      "aomei-christmas-21-giveaway-20261205",
       "aomei-christmas-carnival-2026",
       "aomei-christmas-carnival-21-software-20261205",
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
@@ -390,6 +393,7 @@
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
       "arena-ai-50-starter",
+      "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "ashampoo-undeleter-free-2026-12",
       "assemblyai-yu-yin-zhuan-xie-mian-fei-ceng-assemblyai-yu-yin",
@@ -460,6 +464,7 @@
       "chatgpt-2026-08-06-guan-fang-gong-gao-dang-gpt",
       "chatgpt-business-gift",
       "chatgpt-codex-reset-card",
+      "chatgpt-enterprise-dots-trial-20261205",
       "chatgpt-free-wang-ye-app-shi-yong-2026-08-06-gpt",
       "chatgpt-plus-1m-free",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
@@ -505,6 +510,7 @@
       "deepseek-harness-deng-lu-ji-ling-6-zeng-deepseek",
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
       "devin-for-startups-15000",
+      "devin-startups-15k-20261205",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
       "devv-ai-dang-an-yue-fa-fang-ji-fen-ji",
@@ -533,10 +539,12 @@
       "epic-mafia-hotel-free-2026-12",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
+      "everybodys-golf-free-weekend-20261205",
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
       "exa-search-api-xin-zhang-hao-song-20-mei-yuan-chu-20-mei-yuan",
       "factory-droid-free-0",
       "fal-ai-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-mian-shen-qing",
+      "fallout76-free-weekend-20261205",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
       "fathom-mian-fei-ban-ai-hui-yi-ji-fathom-ban",
       "fei-shu-miao-ji-ban-mei-ren-300-fen-zhong-yu-yin-300-fen-zhong",
@@ -548,9 +556,11 @@
       "firecrawl-xue-sheng-ji-hua-ren-zheng-xue-firecrawl-xue-sheng-ji",
       "fireworks-ai-zhu-ce-zi-dong-huo-de-1-wu-100-wan-token",
       "fireworks-glimmer-free-finetune-20261207",
+      "fireworks-nexus-pro-trial-20261205",
       "fish-audio-mian-fei-ban-mei-yue-8-fish-audio-ban-000-ji-fen",
       "fish-audio-xin-10000-credits-10000credits",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
+      "fm1993-pro-lifetime-free-20261205",
       "fr-20261205-aws-amplify-basic",
       "fr-20261205-chatgpt-enterprise-trial",
       "fr-20261205-china-mobile-checkin",
@@ -564,6 +574,7 @@
       "framer-dang-guan-fang-ming-ma-10-ge-cms-5mb",
       "free-ai-daily-30k-tokens",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
+      "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
       "gamma-free-yong-hu-yi-ci-xing-400-credits-ke-400credits",
       "gamma-xin-400-credits-400credits",
@@ -662,6 +673,7 @@
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
       "ipv64-ddns",
+      "ipv64-free-ddns-20261205",
       "isaacus-song-100-api",
       "itch-inflation-free-2026-12",
       "itch-islandbar-free-2026-12",
@@ -702,6 +714,7 @@
       "kuai-shou-codeflicker-free-ji-hua-50-ji-kuai-shou-codeflicker",
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
       "leaflow-fleet-free",
+      "leaflow-fleet-free-20261205",
       "leidial-google-pro-simulator",
       "leonardo-ai-dang-fa-fang-150-ge-kuai-su-tokens-24-xiao-shi",
       "leonardo-ai-free-yong-hu-mei-ri-150-token-24-xiao-150token",
@@ -868,6 +881,7 @@
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
       "scaledown-dec-free",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
+      "scanpdf-pro-ios-free-20261205",
       "scispace-dang-guan-fang-san-tiao-ming-ma-mei",
       "screen-slinger-pro-free-2026-12",
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
@@ -885,12 +899,14 @@
       "snowflake-30-tian-shi-yong-400-mei-yuan-snowflake-30-tian-400",
       "somark-oxr-free",
       "sonix-mian-fei-shi-yong-xin-zhang-hao-sonix-30-fen-zhong",
+      "sonohush-ios-free-20261205",
       "sourcegraph-cody-ge-ren-dang-yi-bu-cun-zai-sourcegraph",
       "sourcery-kai-yuan-dang-gong-kai-cang-ku-sourcery-kai-yuan-dang",
       "speechify-api-mian-fei-dang-simba-3-5-speechify-api-dang-50-wan",
       "speechmatics-xin-zhang-hao-zeng-100-e-du-xin-zhang-hao-zeng-100",
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
+      "starship-troopers-free-weekend-20261205",
       "steam-free-weekend-aaero2-20261205",
       "steam-free-weekend-across-the-obelisk-20261205",
       "steam-free-weekend-everybodys-golf-hot-shots-20261205",
@@ -970,6 +986,7 @@
       "vercel-fish-audio-free",
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "videoproc-advent-calendar-2026",
+      "videoproc-christmas-27-giveaway-20261205",
       "videoproc-christmas-advent-27-software-20261205",
       "videoproc-digiarty-videoproc-sheng-dan-jiang-lin-li-27-kuan",
       "vidu-ai-mei-ri-deng-lu-zeng-song-ji-fen",
@@ -993,6 +1010,7 @@
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
+      "wisecleaner-hasleo-wintousb-20261205",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
       "workbuddy-hy4-flash-free",
@@ -1038,15 +1056,17 @@
       "zhi-pu-qing-yan-wang-ye-app-shi-yong-glm-4-7-glm-4-7",
       "zhi-pu-qing-ying-ban-kai-fang-shi-yong-sheng-cheng-xu",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
+      "zoro-ai-trial-20261205",
       "zylora-free-tier-5-gpu-20261205",
       "zz-gongyi-linuxdo-5-credit",
       "zz-gongyi-linuxdo-5-credits",
       "zz-gongyi-linuxdo-5-credits-20261205",
+      "zz-gongyizhan-lottery-20261205",
       "さくらのai-engine-ji-pan-モデル-wu-chang-プラン-ri-ben-ying-hua-hu-lian"
     ]
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T07:24:42.847Z"
+    "freshestAt": "2026-12-05T07:54:36.582Z"
   }
 }
