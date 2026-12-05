@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T05:24:39+08:00",
+  "generatedAt": "2026-12-06T05:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T21:24:23.514Z"
+      "exportedAt": "2026-12-05T21:54:24.095Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-05T21:54:24.604Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T05:24:25.322+08:00"
+      "exportedAt": "2026-12-06T05:54:25.657+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 10,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T21:24:23.514Z",
+    "updatedAt": "2026-12-05T21:54:24.095Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -201,8 +201,8 @@
     "totals": {
       "events": 29,
       "confirmed": 22,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -238,7 +238,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T05:24:25.322+08:00",
+    "updatedAt": "2026-12-06T05:54:25.657+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末福利：1 亿 GLM-5.4 Tokens",
@@ -257,6 +257,14 @@
         "stableId": "trae-minimax-m4-new-user-free-20261206"
       },
       {
+        "title": "TRAE 新号限免 MiniMax M4 至 12 月 6 日",
+        "score": 90,
+        "endsAt": "2026-12-06 23:59",
+        "claimUrl": "https://deals.wooltools.tech",
+        "provider": "TRAE 国内版",
+        "stableId": "trae-minimax-m4-new-user-free-2026-12"
+      },
+      {
         "title": "天翼 AI 开放平台免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
         "score": 90,
         "endsAt": "2026-12-15 23:59",
@@ -271,24 +279,16 @@
         "claimUrl": "https://zcode.z.ai",
         "provider": "智谱 Z.ai / ZCode",
         "stableId": "zcode-weekend-100m"
-      },
-      {
-        "title": "天翼AI开放平台：Xing4.1-Preview 10亿Tokens资源包免费领",
-        "score": 88,
-        "endsAt": "2026-12-15",
-        "claimUrl": "https://www.teleai.com.cn/",
-        "provider": "中国电信 TeleAI / 天翼AI开放平台",
-        "stableId": "teleai-xing41-10b-20261205"
       }
     ],
     "totals": {
-      "offers": 858,
-      "active": 217,
+      "offers": 868,
+      "active": 224,
       "verified": 62,
-      "unverified": 630,
+      "unverified": 634,
       "expired": 5,
       "queue": 459,
-      "expiredExcluded": 5
+      "expiredExcluded": 4
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -354,6 +354,7 @@
       "across-obelisk-free-weekend-20261205",
       "agentrouter-50-usd-free-api-credit-2026-12",
       "agentrouter-50-usd-free-credits-20261206",
+      "agentrouter-daily-25-credits-20261206",
       "agentrouter-xin-50-api-e-du",
       "agnes-flash-free",
       "ai-horde-free-tier-20261205",
@@ -410,6 +411,7 @@
       "asus-google-ai-pro-script",
       "atomgit-atomcode-codingplan-xian-shi-mian-fei-lite-atomgit",
       "audials-one-2024-free-2026-12",
+      "audio-silence-cutter-free-license-20261206",
       "auphonic-mian-fei-dang-ai-yin-pin-hou-auphonic-dang-2-xiao-shi",
       "autoclaw-newuser-200m",
       "autoclaw-upgrade-5000",
@@ -492,6 +494,7 @@
       "claude-usage-reset",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
+      "cloudbase-wechat-growth-plan-20261206",
       "cloudflare-workers-ai-mei-zhang-hao-10000-ge-neurons-free-paid",
       "cloudflare-workers-email",
       "codebuddy-teng-xun-codebuddy-500credits",
@@ -579,6 +582,7 @@
       "fireworks-nexus-pro-trial-20261205",
       "firmable-250-launch-week-20261205",
       "fish-audio-mian-fei-ban-mei-yue-8-fish-audio-ban-000-ji-fen",
+      "fish-audio-s3-pro-free-20261206",
       "fish-audio-xin-10000-credits-10000credits",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-pro-lifetime-free-20261205",
@@ -691,6 +695,7 @@
       "ibm-watsonx-ai-lite-mian-fei-ceng-ibm-watsonx-ai-lite",
       "ideogram-dang-mei-zhou-10-ge-man-su-ji-10-ci",
       "ideogram-free-ban-mei-zhou-yue-10-dian-man-su-40-zhang",
+      "iflytek-10b-tokens-20261206",
       "iflytek-spark-10b-20261205",
       "imagefree-zimage-turbo",
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
@@ -700,6 +705,7 @@
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "ios-free-20261205",
+      "ios-free-apps-20261205-360reader",
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
@@ -815,6 +821,7 @@
       "nebius-builder-125-credits",
       "nero-backitup-2026-1yr-free-20261205",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
+      "nodaroo-free-container-20261206",
       "nodaroo-free-vps-restock-20261206",
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
       "nodaroo-xin-zeng-vps-rong-qi-amd-9950x-2027-nian",
@@ -927,6 +934,7 @@
       "runable-1500-credits-daily-free-2026-12",
       "runable-1500-credits-daily-free-20261206",
       "runable-daily-1500-20261205",
+      "runable-daily-1500-credits-20261206",
       "runable-free-1500",
       "runcrate-weekly-free-inference",
       "runloop-pro-shi-yong-ai-agent-sha-xiang-runloop-pro",
@@ -995,6 +1003,7 @@
       "tencent-lighthouse-1-month-workbuddy-20261206",
       "tencent-lighthouse-workbuddy-20261205",
       "tencent-tokenhub-newuser",
+      "tencent-tokenhub-newuser-1m-20261206",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
       "teng-xun-ima-ji-chu-zhi-shi-ku-ai-sou-suo-31-tian",
       "teng-xun-yuan-bao-hun-yuan-yu-deepseek-shuang-mo-xing-shen",
@@ -1120,6 +1129,7 @@
       "you-com-song-100-api-e-du-100-ci",
       "you-com-sou-suo-api-mian-fei-yong-you-com-sou-suo-api-yong-fa",
       "you-dao-fan-yi-kai-fa-zhe-ce-ming-ma-xin-zhu-50-yuan",
+      "youcom-100-api-credits-20261206",
       "youcom-100-usd-20261205",
       "yun-zhi-sheng-u2-flash-api-xian-shi-qi-2026-09-30-zhi-2026-10",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
@@ -1153,6 +1163,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T21:24:23.514Z"
+    "freshestAt": "2026-12-05T21:54:24.095Z"
   }
 }
