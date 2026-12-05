@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T03:25:03+08:00",
+  "generatedAt": "2026-12-06T03:54:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T19:24:32.537Z"
+      "exportedAt": "2026-12-05T19:54:24.713Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-05T19:54:26.021Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T03:24:33.417+08:00"
+      "exportedAt": "2026-12-06T03:54:26.293+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 19,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T19:24:32.537Z",
+    "updatedAt": "2026-12-05T19:54:24.713Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -201,8 +201,8 @@
     "totals": {
       "events": 29,
       "confirmed": 22,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -238,8 +238,32 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T03:24:33.417+08:00",
+    "updatedAt": "2026-12-06T03:54:26.293+08:00",
     "top": [
+      {
+        "title": "智谱 ZCode 周末福利：1 亿 GLM-5.4 Tokens",
+        "score": 92,
+        "endsAt": "2026-12-07 09:00",
+        "claimUrl": null,
+        "provider": "智谱 ZCode",
+        "stableId": "zcode-glm54-100m-tokens-weekend-20261206"
+      },
+      {
+        "title": "TRAE 新人限免 MiniMax M4（3 天）",
+        "score": 91,
+        "endsAt": "2026-12-06 23:59",
+        "claimUrl": null,
+        "provider": "TRAE（字节跳动）",
+        "stableId": "trae-minimax-m4-new-user-free-20261206"
+      },
+      {
+        "title": "天翼 AI 开放平台免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
+        "score": 90,
+        "endsAt": "2026-12-15 23:59",
+        "claimUrl": null,
+        "provider": "中国电信 TeleAI / 天翼 AI 开放平台",
+        "stableId": "teleai-xing41-1b-tokens-20261206"
+      },
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
         "score": 88,
@@ -255,40 +279,16 @@
         "claimUrl": "https://www.teleai.com.cn/",
         "provider": "中国电信 TeleAI / 天翼AI开放平台",
         "stableId": "teleai-xing41-10b-20261205"
-      },
-      {
-        "title": "无问 AI 月度兑换码兑 4500 万 Tokens",
-        "score": 87,
-        "endsAt": "2026-12-09T11:51:00+08:00",
-        "claimUrl": null,
-        "provider": "无问 AI",
-        "stableId": "wuwen-ai-dec-token-ticket-45m-20261205"
-      },
-      {
-        "title": "微信小程序成长计划 / 腾讯CloudBase：10亿Token＋10万生图",
-        "score": 86,
-        "endsAt": "2026-12-31",
-        "claimUrl": null,
-        "provider": "微信 / 腾讯云 CloudBase",
-        "stableId": "wechat-cloudbase-10b-20261205"
-      },
-      {
-        "title": "阿里云免费试用中心：ECS免费试用（个人新用户最长3个月，学生最长7个月）",
-        "score": 86,
-        "endsAt": null,
-        "claimUrl": "https://free.aliyun.com",
-        "provider": "阿里云",
-        "stableId": "aliyun-ecs-free-trial-20261205"
       }
     ],
     "totals": {
-      "offers": 839,
-      "active": 207,
+      "offers": 858,
+      "active": 217,
       "verified": 62,
-      "unverified": 622,
+      "unverified": 630,
       "expired": 5,
       "queue": 459,
-      "expiredExcluded": 4
+      "expiredExcluded": 5
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -353,6 +353,7 @@
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
       "across-obelisk-free-weekend-20261205",
       "agentrouter-50-usd-free-api-credit-2026-12",
+      "agentrouter-50-usd-free-credits-20261206",
       "agentrouter-xin-50-api-e-du",
       "agnes-flash-free",
       "ai-horde-free-tier-20261205",
@@ -394,6 +395,7 @@
       "anythingllm-zhuo-mian-ban-mit-kai-yuan-wan-quan",
       "aomei-christmas-21-giveaway-20261205",
       "aomei-christmas-carnival-2026",
+      "aomei-christmas-carnival-2026-20261206",
       "aomei-christmas-carnival-21-software-20261205",
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
@@ -463,6 +465,7 @@
       "byteplus-modelark-xin-yong-hu-mian-fei-shi-byteplus-modelark-50",
       "cai-yun-xiao-yi-wang-ye-wen-ben-fan-yi-ji-chu-100-wan-zi-fu",
       "calculator-permille-ios-free-20261205",
+      "calculator-permille-ios-free-20261206",
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
@@ -652,6 +655,7 @@
       "hanzo-5usd",
       "happy-scribe-mian-fei-dang-hui-yi-lu-happy-scribe-dang-10-fen",
       "happycapy-mian-fei-dang-yun-duan-sha-he-happycapy-dang",
+      "hasleo-wintousb-1yr-wisecleaner-20261206",
       "hetzner-inference-api-free-20261208",
       "hetzner-inference-api-shi-yan-qi-mian-fei-hetzner-inference-api",
       "heygen-dang-zui-duo-3-tiao-shi-pin-1080p",
@@ -659,6 +663,7 @@
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
       "hoplite-free-tier-20261205",
       "howtofix-50-usd-signup-credit-2026-12",
+      "howtofix-50-usd-signup-credit-20261206",
       "howtofix-50usd",
       "hpc-ai-2-free-20261205",
       "hua-wei-kai-fa-zhe-kong-jian-mian-hua-wei-kai-fa-zhe-kong-jian",
@@ -763,6 +768,7 @@
       "lumen5-mian-fei-dang-ai-wen-zhang-zhuan-lumen5-dang-0-mei-yuan",
       "macaly-mian-fei-dang-ai-jian-zhan-agent-macaly-dang-100-wan",
       "manus-1000-300",
+      "manus-mexico-app-of-day-100k-credits-20261206",
       "manus-mexico-app-of-the-day-100k-20261205",
       "maritaca-ai-s5-free-xian-shi-mian-fei-maritaca-ai-s5-free-xian",
       "marscode-zi-jie-marscode-2025-nian",
@@ -791,6 +797,7 @@
       "modelscope-daily-moli",
       "modelscope-notebook-free",
       "modelscope-notebook-free-20261205",
+      "modelscope-notebook-free-compute-20261206",
       "monkeycode-mian-fei-yun-duan-ai-bian-cheng-monkeycode",
       "monkeycode-newuser-5000",
       "moonshot-kai-fang-ping-tai-kimi-api-shou-ji-hao-yan-zheng-hou",
@@ -808,6 +815,7 @@
       "nebius-builder-125-credits",
       "nero-backitup-2026-1yr-free-20261205",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
+      "nodaroo-free-vps-restock-20261206",
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
       "nodaroo-xin-zeng-vps-rong-qi-amd-9950x-2027-nian",
       "notebooklm-xian-gemini-notebook-notebooklm-50-ci-gemini",
@@ -843,6 +851,7 @@
       "packet-ai-token-factory-free",
       "paddleocr-guan-wang-mian-fei-api-mei-ri-paddleocr-guan-wang-api",
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
+      "pause-premium-free-december-20261206",
       "perplexity-free-api",
       "perplexity-orchestrator-flash-free-2026-12-15",
       "pgs-ai-bian-cheng-ji-hua-phoenix-grove-pgs-ai-bian-cheng-ji-hua",
@@ -865,6 +874,7 @@
       "prime-gaming-bloodshed-2026-12",
       "prime-gaming-warhammer-space-marine-mce-2026-12",
       "prized-30-usd-new-workspace-2026-12",
+      "prized-30-usd-new-workspace-20261206",
       "prized-30usd",
       "processon-zhang-hao-ke-bian-ji-de-wen-jian",
       "proton-pass-basic-free-team",
@@ -905,6 +915,7 @@
       "retell-ai-yu-yin-agent-ping-tai-zhu-retell-ai-yu-yin-agent-ping",
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
+      "rhymelo-unlock-all-rhymes-free-20261206",
       "rhymelo-unlock-all-rhymes-iap-free-2026-12-05",
       "rhymelo-unlock-all-rhymes-ios-cn",
       "rime-50usd-monthly",
@@ -914,6 +925,7 @@
       "roboflow-mian-fei-dang-ji-suan-ji-shi-roboflow-dang-10credits",
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
       "runable-1500-credits-daily-free-2026-12",
+      "runable-1500-credits-daily-free-20261206",
       "runable-daily-1500-20261205",
       "runable-free-1500",
       "runcrate-weekly-free-inference",
@@ -951,6 +963,7 @@
       "speechify-api-mian-fei-dang-simba-3-5-speechify-api-dang-50-wan",
       "speechmatics-xin-zhang-hao-zeng-100-e-du-xin-zhang-hao-zeng-100",
       "spoilalert-pro-ios-free-2026-12-05",
+      "spoilalert-pro-ios-free-cn-20261206",
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
       "starship-troopers-free-weekend-20261205",
@@ -974,9 +987,12 @@
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
       "teleai-xing41-10b-20261205",
+      "teleai-xing41-1b-tokens-20261206",
       "telnyx-25usd",
+      "tencent-cloudbase-1b-tokens-100k-images-20261206",
       "tencent-hy3d-100",
       "tencent-light-1m",
+      "tencent-lighthouse-1-month-workbuddy-20261206",
       "tencent-lighthouse-workbuddy-20261205",
       "tencent-tokenhub-newuser",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
@@ -1016,6 +1032,7 @@
       "trae-kuka-t-free",
       "trae-minimax-m4",
       "trae-minimax-m4-new-user-free-2026-12",
+      "trae-minimax-m4-new-user-free-20261206",
       "trae-newuser-1500",
       "trae-zi-jie-tiao-dong-trae-000-ci",
       "trickle-mian-fei-dang-ai-jian-zhan-yu-trickle-dang-70credits",
@@ -1044,6 +1061,7 @@
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "videoproc-advent-calendar-2026",
       "videoproc-christmas-27-giveaway-20261205",
+      "videoproc-christmas-advent-2026-20261206",
       "videoproc-christmas-advent-27-software-20261205",
       "videoproc-digiarty-videoproc-sheng-dan-jiang-lin-li-27-kuan",
       "vidu-ai-mei-ri-deng-lu-zeng-song-ji-fen",
@@ -1107,6 +1125,7 @@
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zapier-mcp-free",
       "zcode-glm54-100m-20261205",
+      "zcode-glm54-100m-tokens-weekend-20261206",
       "zcode-newuser-5day",
       "zcode-start-plan-5day-20261205",
       "zcode-weekend-100m",
@@ -1134,6 +1153,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T19:24:32.537Z"
+    "freshestAt": "2026-12-05T19:54:24.713Z"
   }
 }
