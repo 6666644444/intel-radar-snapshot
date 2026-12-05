@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T13:24:55+08:00",
+  "generatedAt": "2026-12-05T13:54:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T05:24:32.724Z"
+      "exportedAt": "2026-12-05T05:54:30.926Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-05T05:24:33.227Z"
+      "exportedAt": "2026-12-05T05:54:31.643Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T13:24:33.881+08:00"
+      "exportedAt": "2026-12-05T13:54:29.978+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 10,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T05:24:32.724Z",
+    "updatedAt": "2026-12-05T05:54:30.926Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -234,7 +234,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T13:24:33.881+08:00",
+    "updatedAt": "2026-12-05T13:54:29.978+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -278,8 +278,8 @@
       }
     ],
     "totals": {
-      "offers": 746,
-      "active": 148,
+      "offers": 756,
+      "active": 152,
       "queue": 458,
       "expiredExcluded": 0
     },
@@ -908,6 +908,16 @@
       "factory-droid-free-0",
       "firecrawl-free-1000",
       "fireworks-glimmer-free-finetune-20261207",
+      "fr-20261205-aws-amplify-basic",
+      "fr-20261205-chatgpt-enterprise-trial",
+      "fr-20261205-china-mobile-checkin",
+      "fr-20261205-fireworks-nexus-pro-trial",
+      "fr-20261205-noxc-free-domain",
+      "fr-20261205-runescape-10day-trial",
+      "fr-20261205-steam-free-weekend",
+      "fr-20261205-stepfun-stepcode-step5",
+      "fr-20261205-wisecleaner-wintousb",
+      "fr-20261205-zoro-ai-trial",
       "free-ai-daily-30k-tokens",
       "freemodel-free-1m-monthly",
       "gcp-300-trial",
@@ -1034,6 +1044,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T05:24:32.724Z"
+    "freshestAt": "2026-12-05T05:54:30.926Z"
   }
 }
