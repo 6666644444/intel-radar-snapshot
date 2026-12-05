@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T23:30:50+08:00",
+  "generatedAt": "2026-12-05T23:55:00+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T15:30:10.259Z"
+      "exportedAt": "2026-12-05T15:54:24.985Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-05T15:54:25.907Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T23:30:18.426+08:00"
+      "exportedAt": "2026-12-05T23:54:26.117+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 17,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T15:30:10.259Z",
+    "updatedAt": "2026-12-05T15:54:24.985Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -199,8 +199,8 @@
     "totals": {
       "events": 29,
       "confirmed": 22,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -236,7 +236,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T23:30:18.426+08:00",
+    "updatedAt": "2026-12-05T23:54:26.117+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -280,10 +280,10 @@
       }
     ],
     "totals": {
-      "offers": 820,
-      "active": 201,
+      "offers": 837,
+      "active": 211,
       "verified": 63,
-      "unverified": 614,
+      "unverified": 621,
       "expired": 3,
       "queue": 459,
       "expiredExcluded": 1
@@ -352,6 +352,7 @@
       "agentrouter-50-usd-free-api-credit-2026-12",
       "agentrouter-xin-50-api-e-du",
       "agnes-flash-free",
+      "ai-horde-free-tier-20261205",
       "ai-ping-xin-ren-li-bao-zhu-ce-ai-ping-li-bao-1-yuan",
       "ai21-labs-xin-zhang-hao-song-10-e-7-tian",
       "ai21-studio-mian-fei-shi-yong-10-e-ai21-studio-7-tian",
@@ -452,6 +453,7 @@
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
       "bria-mian-fei-dang-100-ci-tu-xiang-bria-dang-100-ci",
+      "browsec-vpn-free-20261205",
       "browserbase-free-dang-ai-agent-yun-liu-lan-browserbase-free",
       "browserless-free-dang-ai-agent-yun-liu-lan-browserless-free",
       "builder-io-mian-fei-dang-ai-ke-shi-builder-io-dang",
@@ -479,6 +481,7 @@
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
       "claude-for-open-source",
       "claude-for-open-source-fu-he-tiao-jian-claude-for-open-source",
+      "claude-for-startups-20261205",
       "claude-free-wang-ye-app-shi-yong-yue-mei-5-5-xiao-shi-claude",
       "claude-usage-reset",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
@@ -568,6 +571,7 @@
       "fireworks-glimmer-free-finetune-20261207",
       "fireworks-nexus-pro-free-trial-1w-2026-12",
       "fireworks-nexus-pro-trial-20261205",
+      "firmable-250-launch-week-20261205",
       "fish-audio-mian-fei-ban-mei-yue-8-fish-audio-ban-000-ji-fen",
       "fish-audio-xin-10000-credits-10000credits",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
@@ -649,8 +653,10 @@
       "heygen-dang-zui-duo-3-tiao-shi-pin-1080p",
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
+      "hoplite-free-tier-20261205",
       "howtofix-50-usd-signup-credit-2026-12",
       "howtofix-50usd",
+      "hpc-ai-2-free-20261205",
       "hua-wei-kai-fa-zhe-kong-jian-mian-hua-wei-kai-fa-zhe-kong-jian",
       "hua-wei-xiao-yi-shen-du-yan-jiu-xiao-yi-ji-chu-ban-dui-quan-bu",
       "hua-wei-yun-ma-dao-codearts-dai-ma-hua-wei-yun-ma-dao-codearts",
@@ -742,6 +748,7 @@
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
       "llamaparse-llamacloud-llamaparse-12-5-mei-yuan-llama",
+      "llm-kiwi-free-tier-20261205",
       "llm7-kai-yuan-mian-fei-api-wang-guan-llm7-24-xiao-shi",
       "lm-studio-ke-hu-duan-ben-shen-wu-e-du",
       "loomy-5000",
@@ -755,6 +762,7 @@
       "manus-mexico-app-of-the-day-100k-20261205",
       "maritaca-ai-s5-free-xian-shi-mian-fei-maritaca-ai-s5-free-xian",
       "marscode-zi-jie-marscode-2025-nian",
+      "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "mem0-hobby-dang-ai-ji-yi-ceng-api-mem0-hobby-dang-1-wan-ci",
       "meoo-newuser-5000",
@@ -771,6 +779,7 @@
       "mistral-la-plateforme-experiment-mian-fei-ceng-mistral-la",
       "mistral-le-chat-free-ban-ruan-shang-xian-yue-25-tiao-xiao",
       "mixedbread-mian-fei-dang-yi-ci-xing-5-mixedbread-dang-5-mei-yuan",
+      "mixlayer-free-tier-20261205",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "modal-starter-ji-hua-30-suan-li-e",
@@ -927,6 +936,7 @@
       "siliconflow-guo-ji-zhan-zhu-ce-zeng-1-guo-ji-zhan-xin-zhang-hao",
       "siliconflow-xing41-free",
       "slidesai-mian-fei-ban-mei-yue-200-ai-slidesai-ban",
+      "slowedlab-free-20261205",
       "smallest-ai-yu-yin-api-zhu-ce-song-smallest-ai-yu-yin-api-10",
       "snowflake-30-tian-shi-yong-400-mei-yuan-snowflake-30-tian-400",
       "somark-oxr-free",
@@ -954,6 +964,7 @@
       "supershot-pro-free-unlock-ios-2026-12",
       "supershot-zhang-jie-ping-pro-jie-suo-0-yuan",
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
+      "switched-cloud-free-vps-20261205",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tavily-search-api-1000-ge-api-credits",
@@ -984,7 +995,9 @@
       "tian-yi-yun-ke-yan-zhu-shou-mian-tian-yi-yun-ke-yan-zhu-shou",
       "tian-yi-yun-pan-ai-huang-jin-bo-tian-yi-yun-pan-huang-jin-bo",
       "tianyi-xing41-10b",
+      "tinyfish-student-35-20261205",
       "tl-dv-mian-fei-dang-hui-yi-lu-tl-dv-dang-0-mei-yuan",
+      "today-ai-pro-3m-invite-20261205",
       "today-ai-song-300m-tokens",
       "together-ai-mian-fei-mo-xing-ternary-bonsai-together-ai-mo-xing",
       "together-ai-zhu-ce-zeng-jin-you-xiang-zhu-ce-ji-song-yi-ci-1",
@@ -1015,6 +1028,7 @@
       "unstructured-wen-dang-jie-xi-api-mian-fei-unstructured-wen-dang",
       "upscayl-hou-duan-agplv3-kai-yuan-wan-quan-wu",
       "upstash-vector-mian-fei-dang-xiang-liang-shu-upstash-vector",
+      "uptime-polaris-monitor-20261205",
       "v0-mian-fei-dang-mei-yue-5-e-v0-dang",
       "v0-vercel-v0",
       "valyu-sou-suo-nei-rong-deepresearch-api-zhu-valyu-sou-suo-nei",
@@ -1036,6 +1050,7 @@
       "vmodel-10usd",
       "volcengine-viking-kb-30d",
       "voyage-ai-embedding-rerank-voyage-ai",
+      "vpsfree-io-free-vps-20261205",
       "vyce-cloud-free-vps-mini",
       "warp-zhong-duan-ai-mian-fei-e-du-warp-75credits",
       "weaviate-cloud-yong-jiu-mian-fei-ji-qun-weaviate-cloud-yong-jiu",
@@ -1051,6 +1066,7 @@
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
+      "winxvideo-ai-v35-lifetime-20261205",
       "wisecleaner-hasleo-wintousb-20261205",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
@@ -1063,6 +1079,7 @@
       "xbox-rubber-bandits-we-were-here-forever-2026-12",
       "xcode-26-nei-zhi-chatgpt-mian-deng-lu-xcode-26-nei-zhi-chatgpt",
       "xfyun-maas-spark-1b",
+      "xi-mail-domain-email-20261205",
       "xiao-hong-shu-dots-kai-fang-ping-tai-dots-kai-fang-ping-tai-de",
       "xiao-mi-chao-ji-xiao-ai-2-0-suo-you-xiao-mi-hong-mi-shou-ji",
       "xiaomi-mimo-kai-fang-ping-tai-xin-ke-zhu-ce-xiaomi-mimo-kai",
@@ -1113,6 +1130,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T15:30:10.259Z"
+    "freshestAt": "2026-12-05T15:54:24.985Z"
   }
 }
