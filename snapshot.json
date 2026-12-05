@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T19:24:51+08:00",
+  "generatedAt": "2026-12-05T19:54:52+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T11:24:31.236Z"
+      "exportedAt": "2026-12-05T11:54:24.921Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-05T11:24:32.002Z"
+      "exportedAt": "2026-12-05T11:54:36.883Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T19:24:32.292+08:00"
+      "exportedAt": "2026-12-05T19:54:47.831+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 3,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 16,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T11:24:31.236Z",
+    "updatedAt": "2026-12-05T11:54:24.921Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 92,
+      "platforms": 95,
       "scored": 49,
       "purchasable": 4,
-      "pending": 73
+      "pending": 81
     },
     "allIds": [
       "api-4router",
@@ -108,6 +108,7 @@
       "api-llmapi",
       "api-magpie",
       "api-modelflare",
+      "api-mytoken-api",
       "api-newcodex",
       "api-noonoo-ai",
       "api-novamodelhub",
@@ -123,6 +124,7 @@
       "api-pockyt-shop",
       "api-qcode",
       "api-relay365",
+      "api-relaynest",
       "api-relayswitch",
       "api-rightcode",
       "api-runapi",
@@ -154,6 +156,7 @@
       "api-夯炸了ai",
       "api-小丁ai",
       "api-幻灵ai",
+      "api-星空ai",
       "api-星辰大王",
       "api-智流-fluxlane",
       "api-枢码ai",
@@ -233,7 +236,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T19:24:32.292+08:00",
+    "updatedAt": "2026-12-05T19:54:47.831+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -244,43 +247,43 @@
         "stableId": "zcode-weekend-100m"
       },
       {
+        "title": "天翼AI开放平台：Xing4.1-Preview 10亿Tokens资源包免费领",
+        "score": 88,
+        "endsAt": "2026-12-15",
+        "claimUrl": "https://www.teleai.com.cn/",
+        "provider": "中国电信 TeleAI / 天翼AI开放平台",
+        "stableId": "teleai-xing41-10b-20261205"
+      },
+      {
+        "title": "微信小程序成长计划 / 腾讯CloudBase：10亿Token＋10万生图",
+        "score": 86,
+        "endsAt": "2026-12-31",
+        "claimUrl": null,
+        "provider": "微信 / 腾讯云 CloudBase",
+        "stableId": "wechat-cloudbase-10b-20261205"
+      },
+      {
+        "title": "阿里云免费试用中心：ECS免费试用（个人新用户最长3个月，学生最长7个月）",
+        "score": 86,
+        "endsAt": null,
+        "claimUrl": "https://free.aliyun.com",
+        "provider": "阿里云",
+        "stableId": "aliyun-ecs-free-trial-20261205"
+      },
+      {
         "title": "阶跃星辰 Step Code：Step 5 限时免费至 12 月 8 日，免绑卡",
         "score": 85,
         "endsAt": "2026-12-08",
         "claimUrl": "https://bricksub.com/en/d/stepfun-step-code-step5-free/",
         "provider": "阶跃星辰 StepFun",
         "stableId": "stepfun-step-code-step5-free"
-      },
-      {
-        "title": "Claude 付费用户免费全额用量重置（一次）",
-        "score": 85,
-        "endsAt": "2026-12-11T06:00:00+08:00",
-        "claimUrl": "https://clau.de/reset",
-        "provider": "Anthropic / Claude",
-        "stableId": "claude-usage-reset"
-      },
-      {
-        "title": "Oracle Cloud Always Free 永久免费云服务器",
-        "score": 85,
-        "endsAt": null,
-        "claimUrl": "https://jds5.com/posts/first-cloud-vm-oracle-always-free/",
-        "provider": "Oracle Cloud",
-        "stableId": "oracle-always-free"
-      },
-      {
-        "title": "VideoProc 圣诞 Advent Calendar 2026：27 款正版软件免费领",
-        "score": 83,
-        "endsAt": "2026-12-27",
-        "claimUrl": "https://techno360.in/videoproc-christmas-advent-calendar-2026-free-software-giveaway/",
-        "provider": "Digiarty / VideoProc",
-        "stableId": "videoproc-advent-calendar-2026"
       }
     ],
     "totals": {
-      "offers": 794,
-      "active": 183,
+      "offers": 810,
+      "active": 195,
       "verified": 63,
-      "unverified": 607,
+      "unverified": 611,
       "expired": 2,
       "queue": 459,
       "expiredExcluded": 1
@@ -359,6 +362,7 @@
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alipay-free-1kwh-2026-12",
       "aliyun-bailian-kb-720h",
+      "aliyun-ecs-free-trial-20261205",
       "aliyun-pai-dsw-750",
       "aliyun-pai-eas-500",
       "aliyun-student-300",
@@ -522,6 +526,7 @@
       "dots3-note-free",
       "dou-bao-ai-xue-deng-lu-ji-ke-shi-yong-ju-ti",
       "dou-bao-zi-jie-tiao-dong-dou-bao",
+      "doubao-1000-credits-20261205",
       "doubao-pc-30d",
       "doubao-work-onboarding",
       "doubao-work-onboarding-1000-credit-2026-12",
@@ -595,6 +600,7 @@
       "github-student-pack",
       "gladia-50eur",
       "gladia-yu-yin-zhuan-xie-zhu-ce-zeng-zhu-ce-ji-huo-yi-ci-xing-50",
+      "glm-coding-plan-2000pts-20261205",
       "glm-coding-trial-card",
       "gog-overclocked-a-history-of-violence",
       "google-ai-pro-cloudshell-bypass",
@@ -668,6 +674,7 @@
       "ibm-watsonx-ai-lite-mian-fei-ceng-ibm-watsonx-ai-lite",
       "ideogram-dang-mei-zhou-10-ge-man-su-ji-10-ci",
       "ideogram-free-ban-mei-zhou-yue-10-dian-man-su-40-zhang",
+      "iflytek-spark-10b-20261205",
       "imagefree-zimage-turbo",
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
       "inception-mercury-100m-tokens-20261228",
@@ -675,6 +682,7 @@
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
+      "ios-free-20261205",
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
       "ipv64-ddns",
@@ -763,6 +771,7 @@
       "modal-starter-yue-du-mian-fei-suan-li-modal-starter",
       "modelscope-daily-moli",
       "modelscope-notebook-free",
+      "modelscope-notebook-free-20261205",
       "monkeycode-mian-fei-yun-duan-ai-bian-cheng-monkeycode",
       "monkeycode-newuser-5000",
       "moonshot-kai-fang-ping-tai-kimi-api-shou-ji-hao-yan-zheng-hou",
@@ -788,6 +797,7 @@
       "nous-portal-mian-fei-dang-mian-fei-mo-nous-portal-dang",
       "novita-ai-ling-3-0-flash-fin-xian-novita-ai-30-tian",
       "novita-ai-xin-yong-hu-sandbox-zeng-jin-novita-ai-sandbox-zeng",
+      "nscc-100m-newuser-20261205",
       "nvidia-build-nvidia-com-nim-api-nvidia-build-nvidia-com-000-ci",
       "nvidia-nim-jia-ru-de-nvidia-developer-program-hou-ke-deepseek",
       "ocr-space-mian-fei-ocr-api-mei-yue-ocr-space-ocr-api-25000-ci",
@@ -845,6 +855,7 @@
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
       "qianwen-office-ecommerce",
       "qiniu-conatus-daily",
+      "qiniu-conatus-daily100m-20261205",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
       "qoder-cn-daily-credits",
@@ -852,6 +863,7 @@
       "qoder-dev-pass-ultra-oss",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
       "qoder-newuser-300",
+      "qoder-research-20k-20261205",
       "qoder-research-plan",
       "qoder-research-support-20000-points-2026-12",
       "quillbot-ban-an-dan-ci-shu-ru-xian-zhang",
@@ -881,6 +893,7 @@
       "roboflow-mian-fei-dang-ji-suan-ji-shi-roboflow-dang-10credits",
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
       "runable-1500-credits-daily-free-2026-12",
+      "runable-daily-1500-20261205",
       "runable-free-1500",
       "runcrate-weekly-free-inference",
       "runloop-pro-shi-yong-ai-agent-sha-xiang-runloop-pro",
@@ -936,9 +949,11 @@
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
+      "teleai-xing41-10b-20261205",
       "telnyx-25usd",
       "tencent-hy3d-100",
       "tencent-light-1m",
+      "tencent-lighthouse-workbuddy-20261205",
       "tencent-tokenhub-newuser",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
       "teng-xun-ima-ji-chu-zhi-shi-ku-ai-sou-suo-31-tian",
@@ -1015,6 +1030,7 @@
       "vyce-cloud-free-vps-mini",
       "warp-zhong-duan-ai-mian-fei-e-du-warp-75credits",
       "weaviate-cloud-yong-jiu-mian-fei-ji-qun-weaviate-cloud-yong-jiu",
+      "wechat-cloudbase-10b-20261205",
       "wechat-mini-program-growth",
       "wechat-miniprogram-growth-10b-token-2026-12",
       "wei-ruan-copilot-dang-15-ge-boosts-yong-yu-sheng-cheng-24-xiao",
@@ -1055,10 +1071,13 @@
       "you-com-song-100-api-e-du-100-ci",
       "you-com-sou-suo-api-mian-fei-yong-you-com-sou-suo-api-yong-fa",
       "you-dao-fan-yi-kai-fa-zhe-ce-ming-ma-xin-zhu-50-yuan",
+      "youcom-100-usd-20261205",
       "yun-zhi-sheng-u2-flash-api-xian-shi-qi-2026-09-30-zhi-2026-10",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zapier-mcp-free",
+      "zcode-glm54-100m-20261205",
       "zcode-newuser-5day",
+      "zcode-start-plan-5day-20261205",
       "zcode-weekend-100m",
       "zed-personal-mian-fei-ban-zed-personal-2000-ci",
       "zed-student-pro-1yr",
@@ -1084,6 +1103,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T11:24:31.236Z"
+    "freshestAt": "2026-12-05T11:54:24.921Z"
   }
 }
