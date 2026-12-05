@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T07:25:09+08:00",
+  "generatedAt": "2026-12-06T07:55:06+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T23:24:25.310Z"
+      "exportedAt": "2026-12-05T23:54:26.451Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-05T23:24:25.709Z"
+      "exportedAt": "2026-12-05T23:54:27.418Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T07:24:26.593+08:00"
+      "exportedAt": "2026-12-06T07:54:27.575+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T23:24:25.310Z",
+    "updatedAt": "2026-12-05T23:54:26.451Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -238,7 +238,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T07:24:26.593+08:00",
+    "updatedAt": "2026-12-06T07:54:27.575+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末福利：1 亿 GLM-5.4 Tokens",
@@ -247,14 +247,6 @@
         "claimUrl": null,
         "provider": "智谱 ZCode",
         "stableId": "zcode-glm54-100m-tokens-weekend-20261206"
-      },
-      {
-        "title": "TRAE 新人限免 MiniMax M4（3 天）",
-        "score": 91,
-        "endsAt": "2026-12-06 23:59",
-        "claimUrl": null,
-        "provider": "TRAE（字节跳动）",
-        "stableId": "trae-minimax-m4-new-user-free-20261206"
       },
       {
         "title": "TRAE 新号限免 MiniMax M4 至 12 月 6 日",
@@ -279,13 +271,21 @@
         "claimUrl": "https://zcode.z.ai",
         "provider": "智谱 Z.ai / ZCode",
         "stableId": "zcode-weekend-100m"
+      },
+      {
+        "title": "天翼AI开放平台：Xing4.1-Preview 10亿Tokens资源包免费领",
+        "score": 88,
+        "endsAt": "2026-12-15",
+        "claimUrl": "https://www.teleai.com.cn/",
+        "provider": "中国电信 TeleAI / 天翼AI开放平台",
+        "stableId": "teleai-xing41-10b-20261205"
       }
     ],
     "totals": {
-      "offers": 868,
-      "active": 224,
+      "offers": 882,
+      "active": 236,
       "verified": 62,
-      "unverified": 634,
+      "unverified": 636,
       "expired": 5,
       "queue": 459,
       "expiredExcluded": 4
@@ -450,6 +450,7 @@
       "base44-mian-fei-dang-mei-yue-25-tiao-base44-dang",
       "baseten-zhu-ce-zeng-jin-xin-jian-workspace-yi-ci-xing-huo-zeng",
       "berget-ai-rui-dian-tuo-guan-tui-li-serverless-inference-de",
+      "bero-host-advent-calendar-20261206",
       "bigmodel-glm-flash-free",
       "bilibili-index-translate",
       "bing-image-creator-xian-geng-ming-image-creator-bing-image",
@@ -484,6 +485,7 @@
       "chatgpt-free-wang-ye-app-shi-yong-2026-08-06-gpt",
       "chatgpt-plus-1m-free",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
+      "china-telecom-yearend-phone-credit-20261206",
       "chroma-cloud-xiang-liang-shu-ju-ku-starter-chroma-cloud-xiang",
       "civitai-bai-piao-buzz-de-san-tiao-guan-fang",
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
@@ -542,6 +544,7 @@
       "doubao-1000-credits-20261205",
       "doubao-pc-30d",
       "doubao-work-onboarding",
+      "doubao-work-onboarding-1000-20261213",
       "doubao-work-onboarding-1000-credit-2026-12",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
       "drex-5usd",
@@ -558,6 +561,7 @@
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-mafia-hotel-free-2026-12",
+      "epic-strange-antiquities-free-20261211",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
       "everybodys-golf-free-weekend-20261205",
@@ -583,8 +587,10 @@
       "firmable-250-launch-week-20261205",
       "fish-audio-mian-fei-ban-mei-yue-8-fish-audio-ban-000-ji-fen",
       "fish-audio-s3-pro-free-20261206",
+      "fish-audio-s3-pro-free-20261231",
       "fish-audio-xin-10000-credits-10000credits",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
+      "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
       "fr-20261205-aws-amplify-basic",
       "fr-20261205-chatgpt-enterprise-trial",
@@ -733,6 +739,7 @@
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
       "kimi-for-science",
+      "kimi-for-science-20000-api-20261208",
       "kimi-ppt-zhu-shou-ban-jin-3-ci-sheng-cheng-3-ci-kimi",
       "kimi-wang-ye-app-shi-yong-kimi-k2-shou-kimi",
       "kimi-yue-zhi-an-mian-kimi-49-yuan-kimi",
@@ -815,6 +822,7 @@
       "mubert-render-mian-fei-ban-ai-yin-le-mubert-render-ban-25-ci",
       "mulerun-mian-fei-dang-tong-yong-agent-ping-mulerun-dang",
       "murf-ai-api-mian-fei-shi-yong-zeng-murf-ai-api-10-mei-yuan",
+      "muse-invite-10b-token-nsfukq-20261206",
       "n8n-she-qu-ban-yong-jiu-gong-neng-jin",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
@@ -922,6 +930,7 @@
       "retell-ai-yu-yin-agent-ping-tai-zhu-retell-ai-yu-yin-agent-ping",
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
+      "rhymelo-iap-free-20261206",
       "rhymelo-unlock-all-rhymes-free-20261206",
       "rhymelo-unlock-all-rhymes-iap-free-2026-12-05",
       "rhymelo-unlock-all-rhymes-ios-cn",
@@ -933,6 +942,7 @@
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
       "runable-1500-credits-daily-free-2026-12",
       "runable-1500-credits-daily-free-20261206",
+      "runable-1500-credits-daily-nocard-20261206",
       "runable-daily-1500-20261205",
       "runable-daily-1500-credits-20261206",
       "runable-free-1500",
@@ -976,12 +986,14 @@
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
       "starship-troopers-free-weekend-20261205",
       "steam-free-weekend-aaero2-20261205",
+      "steam-free-weekend-aaero2-speed-freeks-20261207",
       "steam-free-weekend-across-the-obelisk-20261205",
       "steam-free-weekend-everybodys-golf-hot-shots-20261205",
       "steam-free-weekend-speed-freeks-20261205",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
       "stepfun-step-code-step5-free",
       "streamlake-wanqing-20",
+      "subq-15-free-api-first10000-20261206",
       "subq-savant-15-usd-newuser-20261205",
       "suno-dang-shua-xin-50-ji-fen-guan-fang-50-ji-fen",
       "suno-mian-fei-dang-mei-ri-50-credits-suno-dang-50credits",
@@ -1130,6 +1142,7 @@
       "you-com-sou-suo-api-mian-fei-yong-you-com-sou-suo-api-yong-fa",
       "you-dao-fan-yi-kai-fa-zhe-ce-ming-ma-xin-zhu-50-yuan",
       "youcom-100-api-credits-20261206",
+      "youcom-100-free-api-20261206",
       "youcom-100-usd-20261205",
       "yun-zhi-sheng-u2-flash-api-xian-shi-qi-2026-09-30-zhi-2026-10",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
@@ -1139,6 +1152,7 @@
       "zcode-newuser-5day",
       "zcode-start-plan-5day-20261205",
       "zcode-weekend-100m",
+      "zcode-weekend-100m-glm54-20261207",
       "zed-personal-mian-fei-ban-zed-personal-2000-ci",
       "zed-student-pro-1yr",
       "zed-trial-5usd",
@@ -1163,6 +1177,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T23:24:25.310Z"
+    "freshestAt": "2026-12-05T23:54:26.451Z"
   }
 }
