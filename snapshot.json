@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T16:54:48+08:00",
+  "generatedAt": "2026-12-05T17:24:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T08:54:24.367Z"
+      "exportedAt": "2026-12-05T09:24:27.151Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-05T09:24:27.669Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T16:54:25.731+08:00"
+      "exportedAt": "2026-12-05T17:24:28.487+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T08:54:24.367Z",
+    "updatedAt": "2026-12-05T09:24:27.151Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -198,8 +198,8 @@
     "totals": {
       "events": 29,
       "confirmed": 22,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -235,7 +235,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T16:54:25.731+08:00",
+    "updatedAt": "2026-12-05T17:24:28.487+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -1068,6 +1068,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T08:54:24.367Z"
+    "freshestAt": "2026-12-05T09:24:27.151Z"
   }
 }
