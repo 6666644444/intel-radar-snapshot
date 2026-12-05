@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T11:54:42+08:00",
+  "generatedAt": "2026-12-05T12:24:45+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T03:54:26.640Z"
+      "exportedAt": "2026-12-05T04:24:25.379Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T11:54:27.394+08:00"
+      "exportedAt": "2026-12-05T12:24:26.215+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 1,
+    "api": 24,
     "reset": 0,
-    "free": 12,
-    "total": 13,
+    "free": 0,
+    "total": 24,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T03:54:26.640Z",
+    "updatedAt": "2026-12-05T04:24:25.379Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,16 +64,18 @@
       }
     ],
     "totals": {
-      "platforms": 69,
+      "platforms": 93,
       "scored": 51,
       "purchasable": 4,
-      "pending": 54
+      "pending": 60
     },
     "allIds": [
+      "api-4router",
       "api-59api",
       "api-88code",
       "api-aicodewith",
       "api-aihubmix",
+      "api-aiide",
       "api-ailink",
       "api-aimyria",
       "api-api-快连",
@@ -83,11 +85,19 @@
       "api-bestrelay",
       "api-bmcca",
       "api-boxying",
+      "api-buzz",
       "api-bytecat",
+      "api-ccsub",
+      "api-code0-ai",
       "api-code2ai-codex",
       "api-codexzh",
+      "api-codimixa",
+      "api-cooper-api",
       "api-corecode",
+      "api-crazyrouter",
+      "api-cubence",
       "api-dmxapi",
+      "api-eirouter-ai",
       "api-flashcoding",
       "api-flyrouter",
       "api-foxrouter",
@@ -97,12 +107,15 @@
       "api-layso",
       "api-linkai",
       "api-linksapi",
+      "api-llmapi",
       "api-magpie",
       "api-modelflare",
       "api-newcodex",
       "api-noonoo-ai",
       "api-novamodelhub",
       "api-ohmygpt",
+      "api-omniakey",
+      "api-openmodel",
       "api-openox",
       "api-openrouter",
       "api-opusvip",
@@ -120,24 +133,35 @@
       "api-sudocode",
       "api-teamorouter",
       "api-token2u",
+      "api-tokenmix",
       "api-tokenpapa",
+      "api-tokensmind",
       "api-uu-api",
       "api-v-api",
       "api-vx-api",
       "api-wokey",
       "api-xcli-si",
+      "api-xcode",
       "api-xiuai",
+      "api-xycai",
       "api-yescode",
       "api-ylscode",
       "api-yomi-api",
       "api-zashmodel",
       "api-zenmux",
+      "api-zivv",
       "api-克劳德",
       "api-可乐ai",
+      "api-夯炸了ai",
       "api-小丁ai",
       "api-幻灵ai",
+      "api-星辰大王",
       "api-智流-fluxlane",
       "api-枢码ai",
+      "api-灵眸ai",
+      "api-皮卡丘token商店",
+      "api-维塔斯-ai",
+      "api-蜂巢api",
       "api-速蹬"
     ]
   },
@@ -210,7 +234,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T11:54:27.394+08:00",
+    "updatedAt": "2026-12-05T12:24:26.215+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -1010,6 +1034,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T03:54:26.640Z"
+    "freshestAt": "2026-12-05T04:24:25.379Z"
   }
 }
