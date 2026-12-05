@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T15:55:11+08:00",
+  "generatedAt": "2026-12-05T16:25:37+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T07:54:36.582Z"
+      "exportedAt": "2026-12-05T08:24:49.638Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T15:54:37.257+08:00"
+      "exportedAt": "2026-12-05T16:24:50.516+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 20,
-    "total": 20,
+    "free": 0,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T07:54:36.582Z",
+    "updatedAt": "2026-12-05T08:24:49.638Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 93,
+      "platforms": 94,
       "scored": 51,
       "purchasable": 4,
-      "pending": 60
+      "pending": 73
     },
     "allIds": [
       "api-4router",
@@ -150,6 +150,7 @@
       "api-zashmodel",
       "api-zenmux",
       "api-zivv",
+      "api-云渡",
       "api-克劳德",
       "api-可乐ai",
       "api-夯炸了ai",
@@ -234,7 +235,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T15:54:37.257+08:00",
+    "updatedAt": "2026-12-05T16:24:50.516+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -1067,6 +1068,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T07:54:36.582Z"
+    "freshestAt": "2026-12-05T08:24:49.638Z"
   }
 }
