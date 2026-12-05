@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T09:25:00+08:00",
+  "generatedAt": "2026-12-05T09:55:38+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T01:24:34.766Z"
+      "exportedAt": "2026-12-05T01:54:36.711Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-05T09:24:35.578+08:00"
+      "exportedAt": "2026-12-05T09:54:37.649+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 18,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T01:24:34.766Z",
+    "updatedAt": "2026-12-05T01:54:36.711Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -209,7 +209,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-05T09:24:35.578+08:00",
+    "updatedAt": "2026-12-05T09:54:37.649+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -244,17 +244,17 @@
         "stableId": "oracle-always-free"
       },
       {
-        "title": "JetBrains Junie Lite：任意 JetBrains 账号免费用的 AI 编码代理（GPT-6 Luna 驱动，至 12 月 31 日）",
+        "title": "VideoProc 圣诞 Advent Calendar 2026：27 款正版软件免费领",
         "score": 83,
-        "endsAt": "2026-12-31",
-        "claimUrl": "https://junie.jetbrains.com/docs/junie-lite.html?ref=aiposthub.com",
-        "provider": "JetBrains",
-        "stableId": "jetbrains-junie-lite-free"
+        "endsAt": "2026-12-27",
+        "claimUrl": "https://techno360.in/videoproc-christmas-advent-calendar-2026-free-software-giveaway/",
+        "provider": "Digiarty / VideoProc",
+        "stableId": "videoproc-advent-calendar-2026"
       }
     ],
     "totals": {
-      "offers": 711,
-      "active": 135,
+      "offers": 729,
+      "active": 137,
       "queue": 453,
       "expiredExcluded": 0
     },
@@ -827,11 +827,13 @@
       "aliyun-pai-dsw-750",
       "aliyun-pai-eas-500",
       "aliyun-student-300",
+      "altare-always-free",
       "altare-free-tier-2026-12",
       "amd-token-factory-daily",
       "ant-ling-daily-500k",
       "ant-ling-monthly-10",
       "antigravity-science-10k-waitlist",
+      "aomei-christmas-carnival-2026",
       "aomei-christmas-carnival-21-software-20261205",
       "arena-ai-50-starter",
       "asus-google-ai-pro-script",
@@ -839,6 +841,7 @@
       "autoclaw-upgrade-5000",
       "aws-free-tier-200-nocard-2026-12",
       "aws-new-free-plan-200-credits-20261205",
+      "aws-new-free-tier-200",
       "aws-quick-lite",
       "baidu-aistudio-gpu-daily",
       "baidu-aistudio-llm-api-1m",
@@ -855,12 +858,14 @@
       "cloudflare-workers-email",
       "coursera-google-ai-pro",
       "ctyun-research-gpu-7d",
+      "devin-for-startups-15000",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
       "dots3-note-free",
       "doubao-pc-30d",
       "doubao-work-onboarding",
       "drex-5usd",
+      "e2b-hobby-100-credits",
       "edgeone-makers-500k",
       "ekhos-daily-transcribe",
       "elevenlabs-free-1usd",
@@ -868,6 +873,7 @@
       "esim-almond-privjet",
       "factory-droid-free-0",
       "firecrawl-free-1000",
+      "fireworks-glimmer-free-finetune-20261207",
       "free-ai-daily-30k-tokens",
       "freemodel-free-1m-monthly",
       "gcp-300-trial",
@@ -883,15 +889,19 @@
       "grok-build-hobby",
       "haimian-music-daily",
       "hanzo-5usd",
+      "hetzner-inference-api-free-20261208",
       "howtofix-50usd",
       "huawei-codearts-credits",
       "huawei-codearts-skill-contest",
       "huawei-dev-space-180h",
       "imagefree-zimage-turbo",
+      "inception-mercury-100m-tokens-20261228",
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
       "ipv64-ddns",
       "jetbrains-junie-lite-free",
+      "kamatera-100-trial-30d",
+      "keenable-search-api-100k",
       "kimi-for-science",
       "kiro-free-50",
       "ksyun-starflow-newuser",
@@ -927,8 +937,12 @@
       "qoder-research-plan",
       "qwenwork-desktop-30d",
       "rev-ai-5h",
+      "rhymelo-unlock-all-rhymes-ios-cn",
       "rime-50usd-monthly",
+      "river-25-api-credits",
       "runable-free-1500",
+      "runcrate-weekly-free-inference",
+      "sandscale-100-vcpu-hours",
       "scaledown-dec-free",
       "siliconflow-16-coupon",
       "siliconflow-free",
@@ -953,12 +967,15 @@
       "trae-newuser-1500",
       "unisound-u2-decision-free",
       "unisound-uplan-weekly",
+      "unstructured-10000-pages-free",
       "vercel-fish-audio-free",
+      "videoproc-advent-calendar-2026",
       "videoproc-christmas-advent-27-software-20261205",
       "viktor-code-free-100",
       "visa-travelgoogoo-esim",
       "vmodel-10usd",
       "volcengine-viking-kb-30d",
+      "vyce-cloud-free-vps-mini",
       "wechat-mini-program-growth",
       "workbuddy-hy4-flash-free",
       "xfyun-maas-spark-1b",
@@ -969,11 +986,12 @@
       "zed-trial-5usd",
       "zylora-free-tier-5-gpu-20261205",
       "zz-gongyi-linuxdo-5-credit",
+      "zz-gongyi-linuxdo-5-credits",
       "zz-gongyi-linuxdo-5-credits-20261205"
     ]
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T01:24:34.766Z"
+    "freshestAt": "2026-12-05T01:54:36.711Z"
   }
 }
