@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T01:24:50+08:00",
+  "generatedAt": "2026-12-06T01:55:19+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-05T17:24:30.602Z"
+      "exportedAt": "2026-12-05T17:54:36.595Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T01:24:31.749+08:00"
+      "exportedAt": "2026-12-06T01:54:36.678+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 2,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-05T17:24:30.602Z",
+    "updatedAt": "2026-12-05T17:54:36.595Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -238,7 +238,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T01:24:31.749+08:00",
+    "updatedAt": "2026-12-06T01:54:36.678+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -282,10 +282,10 @@
       }
     ],
     "totals": {
-      "offers": 837,
-      "active": 206,
+      "offers": 839,
+      "active": 207,
       "verified": 63,
-      "unverified": 621,
+      "unverified": 622,
       "expired": 3,
       "queue": 459,
       "expiredExcluded": 6
@@ -334,6 +334,7 @@
       "848",
       "849",
       "85",
+      "953",
       "a-li-yun-bai-lian-guo-ji-zhan-shou-ci-kai-tong-a-li-yun-bai-100",
       "a-li-yun-bai-lian-managed-agents-mian-a-li-yun-bai-lian-managed",
       "a-li-yun-bai-lian-model-studio-kai-tong-ji-song-yue-7000-wan",
@@ -590,6 +591,7 @@
       "fr-20261205-zoro-ai-trial",
       "framer-dang-guan-fang-ming-ma-10-ge-cms-5mb",
       "free-ai-daily-30k-tokens",
+      "free-radar-2026-12-06-manus-mexico-100k",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
@@ -1132,6 +1134,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-05T17:24:30.602Z"
+    "freshestAt": "2026-12-05T17:54:36.595Z"
   }
 }
