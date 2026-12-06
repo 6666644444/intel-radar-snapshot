@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T05:24:47+08:00",
+  "generatedAt": "2026-12-07T05:55:02+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T21:24:22.315Z"
+      "exportedAt": "2026-12-06T21:54:23.558Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T05:24:23.401+08:00"
+      "exportedAt": "2026-12-07T05:54:25.121+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T21:24:22.315Z",
+    "updatedAt": "2026-12-06T21:54:23.558Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,7 +244,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T05:24:23.401+08:00",
+    "updatedAt": "2026-12-07T05:54:25.121+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -288,10 +288,10 @@
       }
     ],
     "totals": {
-      "offers": 969,
-      "active": 247,
+      "offers": 981,
+      "active": 260,
       "verified": 58,
-      "unverified": 689,
+      "unverified": 690,
       "expired": 16,
       "queue": 463,
       "expiredExcluded": 3
@@ -312,8 +312,6 @@
       "1023",
       "1024",
       "1024proxy-free-cdk-20261205",
-      "1025",
-      "1026",
       "1027",
       "1028",
       "1029",
@@ -399,6 +397,7 @@
       "across-obelisk-free-weekend-20261205",
       "agentbarn-10-usd-free-credits-20261206",
       "agentrouter-50-credits-20261206",
+      "agentrouter-50-free-api-credits",
       "agentrouter-50-usd-free-api-credit-2026-12",
       "agentrouter-50-usd-free-credits-20261206",
       "agentrouter-daily-25-credits-20261206",
@@ -523,6 +522,7 @@
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
+      "ccode-10-monthly-glm54-kimi",
       "ccode-10-usd-monthly-20261206",
       "ccode-free-10-usd-monthly-2026-12",
       "ccode-free-10usd",
@@ -565,6 +565,7 @@
       "contextual-ai-rag-zhi-neng-ti-ping-tai-on-demand-dang-ye-mian",
       "continue-apache-2-0-kai-yuan-vs-code-jetbrains-mistral",
       "coursera-google-ai-pro",
+      "coze-daily-120-points-dec15",
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
       "ctyun-research-gpu-7d",
       "cursor-hobby-tab-bu-quan-shao-liang-agent-qing-qiu",
@@ -584,6 +585,7 @@
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
       "devin-for-startups-15000",
       "devin-for-startups-15000-credit-2026-12",
+      "devin-indie-game-dev-1337",
       "devin-indie-game-devs-20261206",
       "devin-startups-15k-20261205",
       "devin-swe2-flash-medium",
@@ -596,6 +598,7 @@
       "dou-bao-ai-xue-deng-lu-ji-ke-shi-yong-ju-ti",
       "dou-bao-zi-jie-tiao-dong-dou-bao",
       "doubao-1000-credits-20261205",
+      "doubao-gongzuo-ruzhili-1000",
       "doubao-pc-30d",
       "doubao-work-1000-credits-20261213",
       "doubao-work-onboarding",
@@ -713,6 +716,7 @@
       "greptile-starter-mian-fei-dang-mei-yue-50-greptile-starter-dang",
       "grok-build-hobby",
       "grok-for-builders-20261206",
+      "grok-for-builders-ultra",
       "grok-x-nei-mian-fei-ceng-grok-2-xiao-shi",
       "grok-xai-grok",
       "groq-api-ceng-mei-ji-gou-30-rpm-ri-qing-14400-ci-llama",
@@ -736,6 +740,7 @@
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
       "hoplite-free-tier-20261205",
       "hotcar-pro-ios-free-cn-20261206",
+      "howtofix-50-grok47-deepseek",
       "howtofix-50-usd-free-credits-20261206",
       "howtofix-50-usd-signup-credit-2026-12",
       "howtofix-50-usd-signup-credit-20261206",
@@ -783,6 +788,8 @@
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
+      "ios-horizon-calendar-free",
+      "ios-nanoflick-vip-lifetime-20261207",
       "ipv64-ddns",
       "ipv64-free-ddns-20261205",
       "isaacus-song-100-api",
@@ -875,12 +882,14 @@
       "mistral-le-chat-free-ban-ruan-shang-xian-yue-25-tiao-xiao",
       "mixedbread-mian-fei-dang-yi-ci-xing-5-mixedbread-dang-5-mei-yuan",
       "mixlayer-free-tier-20261205",
+      "mlh-open-source-week-x-premium",
       "mlh-open-source-week-x-premium-1mo-20261206",
       "mlh-x-premium-1mo-20261210",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "modal-starter-ji-hua-30-suan-li-e",
       "modal-starter-yue-du-mian-fei-suan-li-modal-starter",
+      "modelscope-amd-100h-gpu",
       "modelscope-amd-100h-gpu-20261231",
       "modelscope-daily-moli",
       "modelscope-notebook-free",
@@ -1016,6 +1025,7 @@
       "rime-50usd-monthly",
       "rime-yu-yin-he-cheng-api-xin-zhang-starter-dang-xin-zhang-hao",
       "river-25-api-credits",
+      "river-25-signup-api-credit",
       "riverside-mian-fei-ban-bo-ke-shi-pin-riverside-ban-2-xiao-shi",
       "roboflow-mian-fei-dang-ji-suan-ji-shi-roboflow-dang-10credits",
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
@@ -1034,6 +1044,7 @@
       "sambanova-cloud-wei-bang-ding-zhi-fu-fang-shi-zi-20-ci",
       "sandscale-100-vcpu-hours",
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
+      "scaledown-5-models-dec-free",
       "scaledown-5-models-free-dec-20261231",
       "scaledown-dec-free",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
@@ -1189,6 +1200,7 @@
       "wechat-cloudbase-10b-20261205",
       "wechat-mini-program-growth",
       "wechat-miniprogram-growth-10b-token-2026-12",
+      "wechat-miniprogram-growth-10b-tokens",
       "wei-ruan-copilot-dang-15-ge-boosts-yong-yu-sheng-cheng-24-xiao",
       "wei-xin-xiao-cheng-xu-cheng-zhang-ji-cheng-gong-bao-ming-xiao",
       "wen-xin-kuai-ma-comate-ge-ren-kai-fa-zhe-biao-zhun-ban",
@@ -1270,6 +1282,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T21:24:22.315Z"
+    "freshestAt": "2026-12-06T21:54:23.558Z"
   }
 }
