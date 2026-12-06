@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T23:55:29+08:00",
+  "generatedAt": "2026-12-07T00:25:46+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T15:54:24.596Z"
+      "exportedAt": "2026-12-06T16:24:42.190Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-06T16:24:42.613Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T23:54:25.486+08:00"
+      "exportedAt": "2026-12-07T00:24:43.362+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 12,
-    "total": 12,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T15:54:24.596Z",
+    "updatedAt": "2026-12-06T16:24:42.190Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 101,
       "scored": 39,
       "purchasable": 4,
-      "pending": 92
+      "pending": 95
     },
     "allIds": [
       "api-4router",
@@ -205,8 +205,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -243,16 +243,8 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T23:54:25.486+08:00",
+    "updatedAt": "2026-12-07T00:24:43.362+08:00",
     "top": [
-      {
-        "title": "TRAE 新号限免 MiniMax 模型（M4）——今日截止",
-        "score": 91,
-        "endsAt": "2026-12-06 23:59:59",
-        "claimUrl": null,
-        "provider": "TRAE（国内版）",
-        "stableId": "trae-minimax-m4-new-user-20261206"
-      },
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
         "score": 90,
@@ -284,16 +276,24 @@
         "claimUrl": "https://www.teleai.com.cn/",
         "provider": "中国电信 TeleAI",
         "stableId": "teleai-xing41-1b-tokens-20261206"
+      },
+      {
+        "title": "Fish Audio S3 Pro 免费版 s3-pro-free：旗舰 TTS 模型 $0 调用至 12 月 31 日",
+        "score": 88,
+        "endsAt": "2026-12-31T23:59:59+08:00",
+        "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
+        "provider": "Fish Audio",
+        "stableId": "fish-audio-s3-pro-free-20261231"
       }
     ],
     "totals": {
       "offers": 969,
-      "active": 256,
+      "active": 247,
       "verified": 61,
       "unverified": 689,
       "expired": 9,
       "queue": 463,
-      "expiredExcluded": 0
+      "expiredExcluded": 9
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1269,6 +1269,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T15:54:24.596Z"
+    "freshestAt": "2026-12-06T16:24:42.190Z"
   }
 }
