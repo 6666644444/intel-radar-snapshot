@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T19:24:46+08:00",
+  "generatedAt": "2026-12-06T19:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T11:24:21.789Z"
+      "exportedAt": "2026-12-06T11:54:24.094Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-06T11:24:32.288Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T19:24:38.041+08:00"
+      "exportedAt": "2026-12-06T19:54:25.995+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 2,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T11:24:21.789Z",
+    "updatedAt": "2026-12-06T11:54:24.094Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 99,
-      "scored": 40,
+      "platforms": 101,
+      "scored": 39,
       "purchasable": 4,
-      "pending": 91
+      "pending": 92
     },
     "allIds": [
       "api-4router",
@@ -88,6 +88,7 @@
       "api-buzz",
       "api-bytecat",
       "api-ccsub",
+      "api-cheapai",
       "api-code0-ai",
       "api-code2ai-codex",
       "api-codexzh",
@@ -156,6 +157,7 @@
       "api-云渡",
       "api-克劳德",
       "api-可乐ai",
+      "api-天枢",
       "api-夯炸了ai",
       "api-小丁ai",
       "api-幻灵ai",
@@ -203,8 +205,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -241,7 +243,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T19:24:38.041+08:00",
+    "updatedAt": "2026-12-06T19:54:25.995+08:00",
     "top": [
       {
         "title": "TRAE 新号限免 MiniMax 模型（M4）——今日截止",
@@ -285,10 +287,10 @@
       }
     ],
     "totals": {
-      "offers": 943,
-      "active": 255,
+      "offers": 957,
+      "active": 257,
       "verified": 61,
-      "unverified": 664,
+      "unverified": 676,
       "expired": 9,
       "queue": 463,
       "expiredExcluded": 0
@@ -394,6 +396,7 @@
       "ace-music-daily",
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
       "across-obelisk-free-weekend-20261205",
+      "agentbarn-10-usd-free-credits-20261206",
       "agentrouter-50-credits-20261206",
       "agentrouter-50-usd-free-api-credit-2026-12",
       "agentrouter-50-usd-free-credits-20261206",
@@ -411,6 +414,7 @@
       "aiva-mian-fei-ban-ai-zuo-qu-mei-aiva-ban-3-ci",
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alipay-free-1kwh-2026-12",
+      "alipayhk-esim-5gb-2-2hkd-20261206",
       "aliyun-bailian-kb-720h",
       "aliyun-ecs-free-trial-20261205",
       "aliyun-pai-dsw-750",
@@ -434,6 +438,7 @@
       "ant-ling-monthly-10",
       "ante-gong-ju-ben-shen-bu-she-e-du",
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
+      "antigravity-gemini-quota-reset-20261206",
       "antigravity-science-10k-waitlist",
       "anyscale-xin-yong-hu-100-e-du-ray-anyscale-100-e-du",
       "anyscale-xin-zhang-hao-song-100-suan-li",
@@ -594,6 +599,7 @@
       "doubao-work-onboarding-1000-credit-2026-12",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
       "drex-5usd",
+      "drivermax-18-pro-free-1yr-20261206",
       "duckduckgo-ai-chat-duck-ai-mian-zhu-ce-duckduckgo-ai-chat-claude",
       "e2b-hobby-100-credits",
       "e2b-hobby-dang-ai-agent-dai-ma-sha-e2b-hobby-dang-1-xiao-shi",
@@ -608,6 +614,7 @@
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-mafia-hotel-free-2026-12",
+      "epic-mystery-game-1-holiday-2026-20261206",
       "epic-strange-antiquities-free-20261211",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
@@ -692,6 +699,7 @@
       "google-gemini-dang-an-suan-li-yong-liang-ji-liang-5-xiao-shi",
       "google-imagefx-zhang-hao-mei-ri-yue-ke-sheng-cheng-80-zhang",
       "google-jules-mian-fei-dang-mei-24-xiao-google-jules-dang-24",
+      "gpt-image-2-6-weekend-free-50-20261206",
       "gptzero-dang-10-000-ci-dan-ci-sao-miao-000-zi-fu-gpt",
       "gptzero-mian-fei-ban-ai-wen-ben-jian-gptzero-ban-1-ci-gpt",
       "grammarly-dang-100-ci-sheng-cheng-shi-ai-prompts-100-ci",
@@ -758,10 +766,12 @@
       "inception-mercury-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
+      "infinall-fable-5-2-1000-credits-20261206",
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "invisible-friend-ios-free-20261206",
       "ios-free-20261205",
+      "ios-free-apps-2026-12-06-360reader",
       "ios-free-apps-20261205-360reader",
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
@@ -846,16 +856,19 @@
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
       "mimo-tts-v25-free",
+      "mind-games-pro-free-google-play-20261206",
       "minicpm-ocr-free",
       "minicpm-v47-free",
       "minimax-agent-ti-gong-gao-xiao-mo-shi-ling-you-39-yuan-minimax",
       "minimax-kai-fang-ping-tai-wan-cheng-ge-ren-shi-ming-ren-zheng",
       "minimax-m4-feedback-mplan-build-20261205",
+      "minimax-m4-weekend-checkin-reset-card-20261206",
       "mistral-ai-api-dang-zhen-shi-cun-zai-qie-fu-1-ci-mistral",
       "mistral-la-plateforme-experiment-mian-fei-ceng-mistral-la",
       "mistral-le-chat-free-ban-ruan-shang-xian-yue-25-tiao-xiao",
       "mixedbread-mian-fei-dang-yi-ci-xing-5-mixedbread-dang-5-mei-yuan",
       "mixlayer-free-tier-20261205",
+      "mlh-open-source-week-x-premium-1mo-20261206",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "modal-starter-ji-hua-30-suan-li-e",
@@ -943,6 +956,7 @@
       "priime-ios-free-20261206",
       "prime-gaming-bloodshed-2026-12",
       "prime-gaming-warhammer-space-marine-mce-2026-12",
+      "prior-labs-tabpfn-4-plus-free-api-20261206",
       "prized-30-usd-new-workspace-2026-12",
       "prized-30-usd-new-workspace-20261206",
       "prized-30usd",
@@ -1117,11 +1131,13 @@
       "trae-zi-jie-tiao-dong-trae-000-ci",
       "trickle-mian-fei-dang-ai-jian-zhan-yu-trickle-dang-70credits",
       "tripo-3d-mian-fei-dang-mei-yue-200-tripo-3d-dang-200credits",
+      "tt-voice-60-days-game-boost-20261206",
       "ttsmaker-dang-mei-zhou-20-000-zi-fu-bu-000-zi-fu",
       "tu-si-ai-she-qu-duan-ke-zai-xian-chu-tu-0-01-yuan",
       "turboscribe-mian-fei-dang-mei-tian-zhuan-xie-turboscribe-dang",
       "udio-dang-10-ji-fen-yong-wan-hou-ke-10-ji-fen",
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
+      "ulzix-deepseek-v4-1-flash-free-unlimited-20261206",
       "unhackme-1890-lifetime-free-20261206",
       "unisound-u2-decision-free",
       "unisound-uplan-weekly",
@@ -1241,6 +1257,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T11:24:21.789Z"
+    "freshestAt": "2026-12-06T11:54:24.094Z"
   }
 }
