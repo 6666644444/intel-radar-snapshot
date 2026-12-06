@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T22:55:11+08:00",
+  "generatedAt": "2026-12-06T23:24:52+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T14:54:29.694Z"
+      "exportedAt": "2026-12-06T15:24:23.581Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-06T14:54:29.174Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T22:54:30.731+08:00"
+      "exportedAt": "2026-12-06T23:24:25.117+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T14:54:29.694Z",
+    "updatedAt": "2026-12-06T15:24:23.581Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -205,8 +205,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -243,7 +243,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T22:54:30.731+08:00",
+    "updatedAt": "2026-12-06T23:24:25.117+08:00",
     "top": [
       {
         "title": "TRAE 新号限免 MiniMax 模型（M4）——今日截止",
@@ -1257,6 +1257,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T14:54:29.694Z"
+    "freshestAt": "2026-12-06T15:24:23.581Z"
   }
 }
