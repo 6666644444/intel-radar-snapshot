@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T13:25:09+08:00",
+  "generatedAt": "2026-12-06T13:55:11+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T05:24:28.173Z"
+      "exportedAt": "2026-12-06T05:54:28.689Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-06T05:24:27.697Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T13:24:29.091+08:00"
+      "exportedAt": "2026-12-06T13:54:30.101+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T05:24:28.173Z",
+    "updatedAt": "2026-12-06T05:54:28.689Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -203,8 +203,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -241,15 +241,15 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T13:24:29.091+08:00",
+    "updatedAt": "2026-12-06T13:54:30.101+08:00",
     "top": [
       {
-        "title": "智谱 ZCode 周末福利：1 亿 GLM-5.4 Tokens",
-        "score": 92,
-        "endsAt": "2026-12-07 09:00",
+        "title": "TRAE 新号限免 MiniMax 模型（M4）——今日截止",
+        "score": 91,
+        "endsAt": "2026-12-06 23:59:59",
         "claimUrl": null,
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-glm54-100m-tokens-weekend-20261206"
+        "provider": "TRAE（国内版）",
+        "stableId": "trae-minimax-m4-new-user-20261206"
       },
       {
         "title": "TRAE 新号限免 MiniMax M4 至 12 月 6 日",
@@ -260,12 +260,12 @@
         "stableId": "trae-minimax-m4-new-user-free-2026-12"
       },
       {
-        "title": "天翼 AI 开放平台免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
+        "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
         "score": 90,
-        "endsAt": "2026-12-15 23:59",
+        "endsAt": "2026-12-17 12:00",
         "claimUrl": null,
-        "provider": "中国电信 TeleAI / 天翼 AI 开放平台",
-        "stableId": "teleai-xing41-1b-tokens-20261206"
+        "provider": "TRAE 中国版（字节跳动）",
+        "stableId": "trae-kuka-t-free-20261203"
       },
       {
         "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
@@ -285,10 +285,10 @@
       }
     ],
     "totals": {
-      "offers": 910,
-      "active": 238,
+      "offers": 924,
+      "active": 239,
       "verified": 61,
-      "unverified": 648,
+      "unverified": 661,
       "expired": 9,
       "queue": 463,
       "expiredExcluded": 0
@@ -375,6 +375,7 @@
       "ace-music-daily",
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
       "across-obelisk-free-weekend-20261205",
+      "agentrouter-50-credits-20261206",
       "agentrouter-50-usd-free-api-credit-2026-12",
       "agentrouter-50-usd-free-credits-20261206",
       "agentrouter-daily-25-credits-20261206",
@@ -515,6 +516,7 @@
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
       "claude-for-open-source",
       "claude-for-open-source-fu-he-tiao-jian-claude-for-open-source",
+      "claude-for-oss-6m-ultra-20261206",
       "claude-for-startups-20261205",
       "claude-free-wang-ye-app-shi-yong-yue-mei-5-5-xiao-shi-claude",
       "claude-usage-reset",
@@ -584,6 +586,7 @@
       "elicit-basic-mian-fei-dang-ai-wen-xian-elicit-basic-dang-0-mei",
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
+      "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-mafia-hotel-free-2026-12",
       "epic-strange-antiquities-free-20261211",
@@ -613,6 +616,7 @@
       "fish-audio-mian-fei-ban-mei-yue-8-fish-audio-ban-000-ji-fen",
       "fish-audio-s3-pro-free-20261206",
       "fish-audio-s3-pro-free-20261231",
+      "fish-audio-s3-pro-free-month-20261206",
       "fish-audio-xin-10000-credits-10000credits",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
@@ -633,6 +637,7 @@
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
+      "gamma-400-credits-new-user-20261206",
       "gamma-free-yong-hu-yi-ci-xing-400-credits-ke-400credits",
       "gamma-xin-400-credits-400credits",
       "gao-ding-ai-zai-xian-she-ji-yu-bian-ji-gong",
@@ -786,6 +791,7 @@
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
       "leaflow-fleet-free",
       "leaflow-fleet-free-20261205",
+      "leawo-dvd-copy-1y-free-20261215",
       "leidial-google-pro-simulator",
       "leonardo-ai-dang-fa-fang-150-ge-kuai-su-tokens-24-xiao-shi",
       "leonardo-ai-free-yong-hu-mei-ri-150-token-24-xiao-150token",
@@ -835,6 +841,7 @@
       "mobile-cloud-moma-25m-tokens-20261205",
       "modal-starter-ji-hua-30-suan-li-e",
       "modal-starter-yue-du-mian-fei-suan-li-modal-starter",
+      "modelscope-amd-100h-gpu-20261231",
       "modelscope-daily-moli",
       "modelscope-notebook-free",
       "modelscope-notebook-free-20261205",
@@ -914,6 +921,7 @@
       "pollinations-ai-mian-fei-wen-sheng-tu-wen-pollinations-ai",
       "ppio-pai-ou-yun-zhu-ce-zeng-song-jin-5-yuan",
       "presentations-ai-mian-fei-starter-dang-ai-zuo-presentations-ai",
+      "priime-ios-free-20261206",
       "prime-gaming-bloodshed-2026-12",
       "prime-gaming-warhammer-space-marine-mce-2026-12",
       "prized-30-usd-new-workspace-2026-12",
@@ -1038,10 +1046,12 @@
       "teleai-xing41-1b-tokens-20261206",
       "telnyx-25usd",
       "tencent-cloudbase-1b-tokens-100k-images-20261206",
+      "tencent-cloudbase-1b-tokens-20261231",
       "tencent-hy3d-100",
       "tencent-light-1m",
       "tencent-lighthouse-1-month-workbuddy-20261206",
       "tencent-lighthouse-workbuddy-20261205",
+      "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
@@ -1079,7 +1089,9 @@
       "trae-daily-checkin",
       "trae-invite-500",
       "trae-kuka-t-free",
+      "trae-kuka-t-free-20261203",
       "trae-minimax-m4",
+      "trae-minimax-m4-new-user-20261206",
       "trae-minimax-m4-new-user-free-2026-12",
       "trae-minimax-m4-new-user-free-20261206",
       "trae-newuser-1500",
@@ -1136,6 +1148,7 @@
       "wen-xin-yi-yan-bai-du-wen-xin-yi-yan",
       "windsurf-dang-25-ge-prompt-credits-tab-bu-quan-25credits",
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
+      "winxdvd-christmas-2026-22-free",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
@@ -1146,6 +1159,7 @@
       "workbuddy-hy4-flash-free",
       "wps-ai-zhu-ce-yong-hu-mei-ri-xiang-ai",
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
+      "wuwen-ai-45m-tokens-dec-20261209",
       "wuwen-ai-dec-token-ticket-45m-20261205",
       "xai-grok-api-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-ji-song-yue",
       "xbox-diablo-iv-free-play-days-2026-12",
@@ -1208,6 +1222,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T05:24:28.173Z"
+    "freshestAt": "2026-12-06T05:54:28.689Z"
   }
 }
