@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T15:24:47+08:00",
+  "generatedAt": "2026-12-06T15:54:38+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T07:24:25.814Z"
+      "exportedAt": "2026-12-06T07:54:21.986Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-06T07:54:22.498Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T15:24:25.972+08:00"
+      "exportedAt": "2026-12-06T15:54:23.442+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 19,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T07:24:25.814Z",
+    "updatedAt": "2026-12-06T07:54:21.986Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -203,8 +203,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -241,7 +241,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T15:24:25.972+08:00",
+    "updatedAt": "2026-12-06T15:54:23.442+08:00",
     "top": [
       {
         "title": "TRAE 新号限免 MiniMax 模型（M4）——今日截止",
@@ -285,10 +285,10 @@
       }
     ],
     "totals": {
-      "offers": 924,
-      "active": 239,
+      "offers": 943,
+      "active": 255,
       "verified": 61,
-      "unverified": 661,
+      "unverified": 664,
       "expired": 9,
       "queue": 463,
       "expiredExcluded": 0
@@ -316,6 +316,25 @@
       "1029",
       "1030",
       "1031",
+      "1046",
+      "1047",
+      "1048",
+      "1049",
+      "1050",
+      "1051",
+      "1052",
+      "1053",
+      "1054",
+      "1055",
+      "1056",
+      "1057",
+      "1058",
+      "1059",
+      "1060",
+      "1061",
+      "1062",
+      "1063",
+      "1064",
       "193",
       "276",
       "277",
@@ -1222,6 +1241,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T07:24:25.814Z"
+    "freshestAt": "2026-12-06T07:54:21.986Z"
   }
 }
