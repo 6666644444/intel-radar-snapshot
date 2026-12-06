@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T03:54:55+08:00",
+  "generatedAt": "2026-12-07T04:24:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T19:54:25.601Z"
+      "exportedAt": "2026-12-06T20:24:23.086Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-06T19:54:26.204Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T03:54:26.364+08:00"
+      "exportedAt": "2026-12-07T04:24:24.263+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
     "free": 0,
-    "total": 0,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T19:54:25.601Z",
+    "updatedAt": "2026-12-06T20:24:23.086Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 101,
+      "platforms": 102,
       "scored": 39,
       "purchasable": 4,
-      "pending": 95
+      "pending": 97
     },
     "allIds": [
       "api-4router",
@@ -154,6 +154,7 @@
       "api-zashmodel",
       "api-zenmux",
       "api-zivv",
+      "api-znb-ai",
       "api-云渡",
       "api-克劳德",
       "api-可乐ai",
@@ -205,8 +206,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -243,7 +244,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T03:54:26.364+08:00",
+    "updatedAt": "2026-12-07T04:24:24.263+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -1269,6 +1270,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T19:54:25.601Z"
+    "freshestAt": "2026-12-06T20:24:23.086Z"
   }
 }
