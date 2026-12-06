@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T11:25:02+08:00",
+  "generatedAt": "2026-12-06T11:55:07+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T03:24:25.391Z"
+      "exportedAt": "2026-12-06T03:54:30.384Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T11:24:27.062+08:00"
+      "exportedAt": "2026-12-06T11:54:31.893+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 20,
+    "total": 21,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T03:24:25.391Z",
+    "updatedAt": "2026-12-06T03:54:30.384Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 97,
+      "platforms": 98,
       "scored": 42,
       "purchasable": 4,
       "pending": 87
@@ -166,7 +166,8 @@
       "api-皮卡丘token商店",
       "api-维塔斯-ai",
       "api-蜂巢api",
-      "api-速蹬"
+      "api-速蹬",
+      "api-酷站ai"
     ]
   },
   "reset": {
@@ -239,7 +240,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T11:24:27.062+08:00",
+    "updatedAt": "2026-12-06T11:54:31.893+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末福利：1 亿 GLM-5.4 Tokens",
@@ -283,17 +284,37 @@
       }
     ],
     "totals": {
-      "offers": 890,
-      "active": 236,
+      "offers": 910,
+      "active": 238,
       "verified": 61,
-      "unverified": 644,
+      "unverified": 648,
       "expired": 9,
-      "queue": 459,
+      "queue": 463,
       "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
+      "1012",
+      "1013",
+      "1014",
+      "1015",
+      "1016",
+      "1017",
+      "1018",
+      "1019",
+      "1020",
+      "1021",
+      "1022",
+      "1023",
+      "1024",
       "1024proxy-free-cdk-20261205",
+      "1025",
+      "1026",
+      "1027",
+      "1028",
+      "1029",
+      "1030",
+      "1031",
       "193",
       "276",
       "277",
@@ -1186,6 +1207,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T03:24:25.391Z"
+    "freshestAt": "2026-12-06T03:54:30.384Z"
   }
 }
