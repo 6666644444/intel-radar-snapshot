@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T23:24:52+08:00",
+  "generatedAt": "2026-12-06T23:55:29+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T15:24:23.581Z"
+      "exportedAt": "2026-12-06T15:54:24.596Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T23:24:25.117+08:00"
+      "exportedAt": "2026-12-06T23:54:25.486+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T15:24:23.581Z",
+    "updatedAt": "2026-12-06T15:54:24.596Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -243,7 +243,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T23:24:25.117+08:00",
+    "updatedAt": "2026-12-06T23:54:25.486+08:00",
     "top": [
       {
         "title": "TRAE 新号限免 MiniMax 模型（M4）——今日截止",
@@ -252,14 +252,6 @@
         "claimUrl": null,
         "provider": "TRAE（国内版）",
         "stableId": "trae-minimax-m4-new-user-20261206"
-      },
-      {
-        "title": "TRAE 新号限免 MiniMax M4 至 12 月 6 日",
-        "score": 90,
-        "endsAt": "2026-12-06 23:59",
-        "claimUrl": "https://deals.wooltools.tech",
-        "provider": "TRAE 国内版",
-        "stableId": "trae-minimax-m4-new-user-free-2026-12"
       },
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -284,13 +276,21 @@
         "claimUrl": "https://www.teleai.com.cn/",
         "provider": "中国电信 TeleAI / 天翼AI开放平台",
         "stableId": "teleai-xing41-10b-20261205"
+      },
+      {
+        "title": "天翼AI开放平台免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
+        "score": 88,
+        "endsAt": "2026-12-15 23:59",
+        "claimUrl": "https://www.teleai.com.cn/",
+        "provider": "中国电信 TeleAI",
+        "stableId": "teleai-xing41-1b-tokens-20261206"
       }
     ],
     "totals": {
-      "offers": 957,
-      "active": 257,
+      "offers": 969,
+      "active": 256,
       "verified": 61,
-      "unverified": 676,
+      "unverified": 689,
       "expired": 9,
       "queue": 463,
       "expiredExcluded": 0
@@ -462,6 +462,7 @@
       "audials-one-2024-free-2026-12",
       "audio-silence-cutter-free-license-20261206",
       "auphonic-mian-fei-dang-ai-yin-pin-hou-auphonic-dang-2-xiao-shi",
+      "autoclaw-220-5000-credits-20261206",
       "autoclaw-newuser-200m",
       "autoclaw-upgrade-5000",
       "aws-bedrock-xin-zhang-hao-tong-yong-zeng-aws-bedrock",
@@ -521,6 +522,7 @@
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
+      "ccode-10-usd-monthly-20261206",
       "ccode-free-10-usd-monthly-2026-12",
       "ccode-free-10usd",
       "cerebras-inference-free-trial-zeng-jin-cerebras-inference-5-mei",
@@ -594,6 +596,7 @@
       "dou-bao-zi-jie-tiao-dong-dou-bao",
       "doubao-1000-credits-20261205",
       "doubao-pc-30d",
+      "doubao-work-1000-credits-20261213",
       "doubao-work-onboarding",
       "doubao-work-onboarding-1000-20261213",
       "doubao-work-onboarding-1000-credit-2026-12",
@@ -679,6 +682,7 @@
       "github-student-pack",
       "gladia-50eur",
       "gladia-yu-yin-zhuan-xie-zhu-ce-zeng-zhu-ce-ji-huo-yi-ci-xing-50",
+      "glm-coding-plan-2000-7d-20261206",
       "glm-coding-plan-2000pts-20261205",
       "glm-coding-trial-card",
       "gog-overclocked-a-history-of-violence",
@@ -730,6 +734,8 @@
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
       "hoplite-free-tier-20261205",
+      "hotcar-pro-ios-free-cn-20261206",
+      "howtofix-50-usd-free-credits-20261206",
       "howtofix-50-usd-signup-credit-2026-12",
       "howtofix-50-usd-signup-credit-20261206",
       "howtofix-50usd",
@@ -869,6 +875,7 @@
       "mixedbread-mian-fei-dang-yi-ci-xing-5-mixedbread-dang-5-mei-yuan",
       "mixlayer-free-tier-20261205",
       "mlh-open-source-week-x-premium-1mo-20261206",
+      "mlh-x-premium-1mo-20261210",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "modal-starter-ji-hua-30-suan-li-e",
@@ -936,6 +943,7 @@
       "pause-premium-free-december-20261206",
       "perplexity-free-api",
       "perplexity-orchestrator-flash-free-2026-12-15",
+      "perplexity-orchestrator-flash-free-20261215",
       "pgs-ai-bian-cheng-ji-hua-phoenix-grove-pgs-ai-bian-cheng-ji-hua",
       "phanthywork-newuser-3000",
       "phind-guan-fang-wei-gong-bu-zhui-bu-dao-5-ci",
@@ -957,6 +965,7 @@
       "prime-gaming-bloodshed-2026-12",
       "prime-gaming-warhammer-space-marine-mce-2026-12",
       "prior-labs-tabpfn-4-plus-free-api-20261206",
+      "prized-30-usd-cloud-dev-20261206",
       "prized-30-usd-new-workspace-2026-12",
       "prized-30-usd-new-workspace-20261206",
       "prized-30usd",
@@ -1009,6 +1018,7 @@
       "riverside-mian-fei-ban-bo-ke-shi-pin-riverside-ban-2-xiao-shi",
       "roboflow-mian-fei-dang-ji-suan-ji-shi-roboflow-dang-10credits",
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
+      "runable-1500-credits-daily-20261206",
       "runable-1500-credits-daily-free-2026-12",
       "runable-1500-credits-daily-free-20261206",
       "runable-1500-credits-daily-nocard-20261206",
@@ -1023,6 +1033,7 @@
       "sambanova-cloud-wei-bang-ding-zhi-fu-fang-shi-zi-20-ci",
       "sandscale-100-vcpu-hours",
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
+      "scaledown-5-models-free-dec-20261231",
       "scaledown-dec-free",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
       "scanpdf-pro-ios-free-20261205",
@@ -1084,6 +1095,7 @@
       "tencent-light-1m",
       "tencent-lighthouse-1-month-workbuddy-20261206",
       "tencent-lighthouse-workbuddy-20261205",
+      "tencent-openclaw-free-1mo-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
@@ -1257,6 +1269,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T15:24:23.581Z"
+    "freshestAt": "2026-12-06T15:54:24.596Z"
   }
 }
