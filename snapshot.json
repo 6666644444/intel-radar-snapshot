@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T10:54:58+08:00",
+  "generatedAt": "2026-12-06T11:25:02+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T02:54:26.081Z"
+      "exportedAt": "2026-12-06T03:24:25.391Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-06T10:54:27.692+08:00"
+      "exportedAt": "2026-12-06T11:24:27.062+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T02:54:26.081Z",
+    "updatedAt": "2026-12-06T03:24:25.391Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -239,7 +239,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-06T10:54:27.692+08:00",
+    "updatedAt": "2026-12-06T11:24:27.062+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末福利：1 亿 GLM-5.4 Tokens",
@@ -1186,6 +1186,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T02:54:26.081Z"
+    "freshestAt": "2026-12-06T03:24:25.391Z"
   }
 }
