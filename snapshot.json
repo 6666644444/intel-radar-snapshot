@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T04:55:02+08:00",
+  "generatedAt": "2026-12-07T05:24:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-06T20:54:29.792Z"
+      "exportedAt": "2026-12-06T21:24:22.315Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T04:54:37.454+08:00"
+      "exportedAt": "2026-12-07T05:24:23.401+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-06T20:54:29.792Z",
+    "updatedAt": "2026-12-06T21:24:22.315Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,7 +244,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T04:54:37.454+08:00",
+    "updatedAt": "2026-12-07T05:24:23.401+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -1270,6 +1270,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-06T20:54:29.792Z"
+    "freshestAt": "2026-12-06T21:24:22.315Z"
   }
 }
