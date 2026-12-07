@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T15:24:54+08:00",
+  "generatedAt": "2026-12-07T15:55:01+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T07:24:24.527Z"
+      "exportedAt": "2026-12-07T07:54:28.198Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-07T07:24:25.179Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T15:24:26.515+08:00"
+      "exportedAt": "2026-12-07T15:54:29.858+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T07:24:24.527Z",
+    "updatedAt": "2026-12-07T07:54:28.198Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -206,8 +206,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -244,8 +244,16 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T15:24:26.515+08:00",
+    "updatedAt": "2026-12-07T15:54:29.858+08:00",
     "top": [
+      {
+        "title": "天翼AI Xing4.1-Preview 10亿 Tokens 资源包 0元领",
+        "score": 91,
+        "endsAt": "2026-12-15",
+        "claimUrl": "https://www.teleai.com.cn/",
+        "provider": "中国电信 TeleAI / 天翼AI开放平台",
+        "stableId": "teleai-xing41-10b-20261207"
+      },
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
         "score": 90,
@@ -253,6 +261,14 @@
         "claimUrl": null,
         "provider": "TRAE 中国版（字节跳动）",
         "stableId": "trae-kuka-t-free-20261203"
+      },
+      {
+        "title": "硅基流动 Xing4.1-Preview API 限时免费调用至12月15日",
+        "score": 89,
+        "endsAt": "2026-12-15",
+        "claimUrl": "https://cloud.siliconflow.cn",
+        "provider": "硅基流动 SiliconFlow",
+        "stableId": "siliconflow-xing41-free-20261207"
       },
       {
         "title": "天翼AI开放平台：Xing4.1-Preview 10亿Tokens资源包免费领",
@@ -263,38 +279,22 @@
         "stableId": "teleai-xing41-10b-20261205"
       },
       {
-        "title": "Fish Audio S3 Pro 免费版 s3-pro-free：旗舰 TTS 模型 $0 调用至 12 月 31 日",
+        "title": "腾讯云 OpenClaw 云服务器免费领1个月，迁移成功再续3个月",
         "score": 88,
-        "endsAt": "2026-12-31T23:59:59+08:00",
-        "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
-        "provider": "Fish Audio",
-        "stableId": "fish-audio-s3-pro-free-20261231"
-      },
-      {
-        "title": "无问 AI 月度兑换码兑 4500 万 Tokens",
-        "score": 87,
-        "endsAt": "2026-12-09T11:51:00+08:00",
-        "claimUrl": null,
-        "provider": "无问 AI",
-        "stableId": "wuwen-ai-dec-token-ticket-45m-20261205"
-      },
-      {
-        "title": "腾讯云 OpenClaw 云服务器免费领 1 个月，迁移成功再续 3 个月",
-        "score": 87,
         "endsAt": "2026-12-24",
-        "claimUrl": null,
+        "claimUrl": "https://jidan.si/c/credit",
         "provider": "腾讯云",
         "stableId": "tencent-qclaw-openclaw-server-free-20261206"
       }
     ],
     "totals": {
-      "offers": 1013,
-      "active": 271,
+      "offers": 1026,
+      "active": 278,
       "verified": 57,
-      "unverified": 707,
+      "unverified": 712,
       "expired": 23,
       "queue": 466,
-      "expiredExcluded": 0
+      "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -399,6 +399,7 @@
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
       "across-obelisk-free-weekend-20261205",
       "agentbarn-10-usd-free-credits-20261206",
+      "agentrouter-50-api-credits-20261207",
       "agentrouter-50-credits-20261206",
       "agentrouter-50-free-api-credits",
       "agentrouter-50-usd-free-api-credit-2026-12",
@@ -437,6 +438,7 @@
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
       "amd-token-factory-daily",
+      "analog-video-1-professional-free-20261207",
       "anchor-browser-free-dang-ai-agent-yun-liu-anchor-browser-free",
       "ant-ling-daily-500k",
       "ant-ling-monthly-10",
@@ -466,6 +468,7 @@
       "atomgit-atomcode-codingplan-xian-shi-mian-fei-lite-atomgit",
       "audials-one-2024-free-2026-12",
       "audio-silence-cutter-free-license-20261206",
+      "audio-silence-cutter-lifetime-20261207",
       "auphonic-mian-fei-dang-ai-yin-pin-hou-auphonic-dang-2-xiao-shi",
       "autoclaw-220-5000-credits-20261206",
       "autoclaw-newuser-200m",
@@ -659,6 +662,7 @@
       "fish-audio-s3-pro-free-20261231",
       "fish-audio-s3-pro-free-month-20261206",
       "fish-audio-xin-10000-credits-10000credits",
+      "fishaudio-s3pro-free-month-20261207",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
@@ -728,6 +732,7 @@
       "google-gemini-dang-an-suan-li-yong-liang-ji-liang-5-xiao-shi",
       "google-imagefx-zhang-hao-mei-ri-yue-ke-sheng-cheng-80-zhang",
       "google-jules-mian-fei-dang-mei-24-xiao-google-jules-dang-24",
+      "gotd-thundersoft-pc-optimizer-20261207",
       "gpt-image-2-6-weekend-free-50-20261206",
       "gpt-image-free-key-gpt4c-20261207",
       "gptzero-dang-10-000-ci-dan-ci-sao-miao-000-zi-fu-gpt",
@@ -797,6 +802,7 @@
       "iflytek-spark-10b-20261205",
       "imagefree-zimage-turbo",
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
+      "inception-mercury-100m-20261207",
       "inception-mercury-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
@@ -999,6 +1005,7 @@
       "ppio-pai-ou-yun-zhu-ce-zeng-song-jin-5-yuan",
       "presentations-ai-mian-fei-starter-dang-ai-zuo-presentations-ai",
       "priime-ios-free-20261206",
+      "priime-ios-free-20261207",
       "prime-gaming-bloodshed-2026-12",
       "prime-gaming-warhammer-space-marine-mce-2026-12",
       "prior-labs-tabpfn-4-plus-free-api-20261206",
@@ -1062,6 +1069,7 @@
       "runable-1500-credits-daily-nocard-20261206",
       "runable-daily-1500-20261205",
       "runable-daily-1500-credits-20261206",
+      "runable-daily-1500-credits-20261207",
       "runable-free-1500",
       "runcrate-weekly-free-inference",
       "runloop-pro-shi-yong-ai-agent-sha-xiang-runloop-pro",
@@ -1089,6 +1097,7 @@
       "siliconflow-free",
       "siliconflow-guo-ji-zhan-zhu-ce-zeng-1-guo-ji-zhan-xin-zhang-hao",
       "siliconflow-xing41-free",
+      "siliconflow-xing41-free-20261207",
       "slidesai-mian-fei-ban-mei-yue-200-ai-slidesai-ban",
       "slowedlab-free-20261205",
       "smallest-ai-yu-yin-api-zhu-ce-song-smallest-ai-yu-yin-api-10",
@@ -1128,8 +1137,10 @@
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
       "teleai-xing41-10b-20261205",
+      "teleai-xing41-10b-20261207",
       "teleai-xing41-1b-tokens-20261206",
       "telnyx-25usd",
+      "tencent-cloudbase-10b-tokens-20261207",
       "tencent-cloudbase-1b-tokens-100k-images-20261206",
       "tencent-cloudbase-1b-tokens-20261231",
       "tencent-hy3d-100",
@@ -1240,11 +1251,13 @@
       "windsurf-dang-25-ge-prompt-credits-tab-bu-quan-25credits",
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
       "winxdvd-christmas-2026-22-free",
+      "winxdvd-christmas-22-apps-20261207",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-hasleo-wintousb-20261205",
+      "wisecleaner-magic-recovery-key-20261207",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
       "workbuddy-hy4-flash-free",
@@ -1314,6 +1327,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T07:24:24.527Z"
+    "freshestAt": "2026-12-07T07:54:28.198Z"
   }
 }
