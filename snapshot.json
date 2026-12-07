@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T19:24:42+08:00",
+  "generatedAt": "2026-12-07T19:54:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T11:24:23.876Z"
+      "exportedAt": "2026-12-07T11:54:22.067Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T19:24:25.368+08:00"
+      "exportedAt": "2026-12-07T19:54:23.668+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 9,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T11:24:23.876Z",
+    "updatedAt": "2026-12-07T11:54:22.067Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 103,
       "scored": 37,
       "purchasable": 4,
-      "pending": 106
+      "pending": 107
     },
     "allIds": [
       "api-4router",
@@ -246,7 +246,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T19:24:25.368+08:00",
+    "updatedAt": "2026-12-07T19:54:23.668+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿 Tokens 资源包 0元领",
@@ -281,19 +281,19 @@
         "stableId": "teleai-xing41-10b-20261205"
       },
       {
-        "title": "腾讯云 OpenClaw 云服务器免费领1个月，迁移成功再续3个月",
+        "title": "天翼 AI 开放平台免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
         "score": 88,
-        "endsAt": "2026-12-24",
+        "endsAt": "2026-12-15",
         "claimUrl": "https://jidan.si/c/credit",
-        "provider": "腾讯云",
-        "stableId": "tencent-qclaw-openclaw-server-free-20261206"
+        "provider": "中国电信 TeleAI",
+        "stableId": "teleai-xing41-1b-tokens-20261206"
       }
     ],
     "totals": {
-      "offers": 1034,
-      "active": 281,
+      "offers": 1043,
+      "active": 291,
       "verified": 57,
-      "unverified": 715,
+      "unverified": 714,
       "expired": 23,
       "queue": 466,
       "expiredExcluded": 3
@@ -446,6 +446,7 @@
       "ant-ling-monthly-10",
       "ante-gong-ju-ben-shen-bu-she-e-du",
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
+      "anthropic-claude-oss-6mo-ultra-2026-12",
       "antigravity-gemini-quota-reset-20261206",
       "antigravity-science-10k-waitlist",
       "anyscale-xin-yong-hu-100-e-du-ray-anyscale-100-e-du",
@@ -559,6 +560,7 @@
       "claude-for-startups-20261205",
       "claude-free-wang-ye-app-shi-yong-yue-mei-5-5-xiao-shi-claude",
       "claude-usage-reset",
+      "claude-usage-reset-2026-12",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
       "cloudbase-wechat-growth-plan-20261206",
@@ -613,6 +615,7 @@
       "doubao-1000-credits-20261205",
       "doubao-gongzuo-ruzhili-1000",
       "doubao-pc-30d",
+      "doubao-teacher-6mo-2026-12",
       "doubao-teacher-6mo-20261207",
       "doubao-work-1000-credits-20261213",
       "doubao-work-onboarding",
@@ -632,6 +635,7 @@
       "elicit-basic-mian-fei-dang-ai-wen-xian-elicit-basic-dang-0-mei",
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
+      "enzonic-free-vps-2026-12",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-mafia-hotel-free-2026-12",
@@ -749,6 +753,7 @@
       "grok-build-hobby",
       "grok-for-builders-20261206",
       "grok-for-builders-ultra",
+      "grok-for-builders-ultra-2026-12",
       "grok-x-nei-mian-fei-ceng-grok-2-xiao-shi",
       "grok-xai-grok",
       "groq-api-ceng-mei-ji-gou-30-rpm-ri-qing-14400-ci-llama",
@@ -861,6 +866,7 @@
       "kombai-mian-fei-dang-mei-yue-300-credits-kombai-dang-300credits",
       "kou-zi-coze-guo-nei-ban-kou-zi-coze-1500-ji-fen",
       "kou-zi-coze-zi-jie-kou-zi-coze",
+      "kouzi-daily-120-points-2026-12",
       "krea-ai-dang-wei-mei-ri-bu-chong-de-suan",
       "krea-mian-fei-dang-mei-ri-100-compute-krea-dang",
       "ksyun-starflow-newuser",
@@ -1074,6 +1080,7 @@
       "runable-1500-credits-daily-free-2026-12",
       "runable-1500-credits-daily-free-20261206",
       "runable-1500-credits-daily-nocard-20261206",
+      "runable-1500-daily-2026-12",
       "runable-daily-1500-20261205",
       "runable-daily-1500-credits-20261206",
       "runable-daily-1500-credits-20261207",
@@ -1087,6 +1094,7 @@
       "sandscale-100-vcpu-hours",
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
       "scaledown-5-models-dec-free",
+      "scaledown-5-models-dec-free-2026-12",
       "scaledown-5-models-free-dec-20261231",
       "scaledown-dec-free",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
@@ -1155,6 +1163,7 @@
       "tencent-light-1m",
       "tencent-lighthouse-1-month-workbuddy-20261206",
       "tencent-lighthouse-workbuddy-20261205",
+      "tencent-lighthouse-workbuddy-free-1mo-2026-12",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-newuser",
@@ -1337,6 +1346,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T11:24:23.876Z"
+    "freshestAt": "2026-12-07T11:54:22.067Z"
   }
 }
