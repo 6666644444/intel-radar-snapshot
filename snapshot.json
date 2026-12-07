@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T07:25:24+08:00",
+  "generatedAt": "2026-12-08T07:55:16+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T23:24:35.175Z"
+      "exportedAt": "2026-12-07T23:54:26.948Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-08T07:24:36.550+08:00"
+      "exportedAt": "2026-12-08T07:54:28.862+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T23:24:35.175Z",
+    "updatedAt": "2026-12-07T23:54:26.948Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -258,7 +258,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-08T07:24:36.550+08:00",
+    "updatedAt": "2026-12-08T07:54:28.862+08:00",
     "top": [
       {
         "title": "天翼AI开放平台免费领星辰Xing4.1-Preview 10亿Tokens资源包",
@@ -302,10 +302,10 @@
       }
     ],
     "totals": {
-      "offers": 1097,
-      "active": 292,
+      "offers": 1109,
+      "active": 300,
       "verified": 57,
-      "unverified": 742,
+      "unverified": 747,
       "expired": 33,
       "queue": 466,
       "expiredExcluded": 4
@@ -466,6 +466,7 @@
       "amazon-transcribe-yu-yin-zhuan-wen-zi-mian-amazon-transcribe-yu",
       "amazon-translate-mian-fei-ceng-biao-zhun-wen-amazon-translate",
       "amd-adp-w7900d-points-20261207",
+      "amd-dev-program-w7900d-20261208",
       "amd-developer-cloud-ai-developer-program-zeng-jin-amd-developer",
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
@@ -598,6 +599,7 @@
       "cloudbase-wechat-growth-plan-20261206",
       "cloudflare-workers-ai-mei-zhang-hao-10000-ge-neurons-free-paid",
       "cloudflare-workers-email",
+      "coarena-daily-free-api-20261208",
       "coarena-free-api-daily-20261206",
       "codebuddy-teng-xun-codebuddy-500credits",
       "codegeex-dai-ma-sheng-cheng-mei-ri-50-ci-50-ci",
@@ -675,6 +677,7 @@
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-mafia-hotel-free-2026-12",
       "epic-mystery-game-1-holiday-2026-20261206",
+      "epic-strange-antiquities-free-20261208",
       "epic-strange-antiquities-free-20261211",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
@@ -880,12 +883,15 @@
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
+      "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
       "ios-horizon-calendar-free",
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
+      "ios-pxl-mosaic-free-20261208",
+      "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
       "ipv64-ddns",
       "ipv64-free-ddns-20261205",
@@ -905,6 +911,7 @@
       "jing-dong-yun-joycode-tuan-dui-ban-xian-joycode-tuan-dui-ban",
       "kaggle-notebooks-mian-fei-gpu-tpu-shi-zhang-kaggle-notebooks-30",
       "kamatera-100-trial-30d",
+      "kamatera-100-usd-vps-trial-20261208",
       "ke-ling-ai-fei-hui-yuan-mei-ri-ke-sheng-cheng",
       "ke-ling-ai-kuai-shou-ke-ling-ai",
       "keenable-search-api-100k",
@@ -986,6 +993,7 @@
       "mlh-grok-1mo-free-20261207",
       "mlh-open-source-week-x-premium",
       "mlh-open-source-week-x-premium-1mo-20261206",
+      "mlh-x-premium-1m-20261208",
       "mlh-x-premium-1mo-20261210",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
@@ -1108,6 +1116,7 @@
       "qwen-code-cli-guan-fang-qwen-oauth-yi-yu-2026-04-2000-ci-qwen",
       "qwennote-biao-zhun-hui-yuan-yong-jiu-mian-qwennote-biao-zhun",
       "qwenwork-desktop-30d",
+      "qwenwork-ecommerce-1m-free-20261208",
       "ragflow-apache-2-0-kai-yuan-zi-tuo-guan-1gb",
       "railway-5-usd-monthly-credits-20261205",
       "read-ai-mian-fei-dang-mei-yue-5-read-ai-dang",
@@ -1210,6 +1219,7 @@
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
       "switched-cloud-free-vps-20261205",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
+      "synthmaster-2-free-20261214",
       "synthmaster-2-ipad-free-20261207",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tavily-search-api-1000-ge-api-credits",
@@ -1230,6 +1240,7 @@
       "tencent-lighthouse-workbuddy-free-1mo-2026-12",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
+      "tencent-tokenhub-1m-per-model-20261208",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
@@ -1343,6 +1354,7 @@
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-hasleo-wintousb-20261205",
       "wisecleaner-magic-recovery-key-20261207",
+      "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
       "workbuddy-hy4-flash-free",
@@ -1412,6 +1424,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T23:24:35.175Z"
+    "freshestAt": "2026-12-07T23:54:26.948Z"
   }
 }
