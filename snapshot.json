@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T08:54:59+08:00",
+  "generatedAt": "2026-12-07T09:24:57+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T00:54:31.003Z"
+      "exportedAt": "2026-12-07T01:24:30.430Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-07T00:54:30.612Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T08:54:31.845+08:00"
+      "exportedAt": "2026-12-07T09:24:31.642+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T00:54:31.003Z",
+    "updatedAt": "2026-12-07T01:24:30.430Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -206,8 +206,8 @@
     "totals": {
       "events": 30,
       "confirmed": 23,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -244,7 +244,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T08:54:31.845+08:00",
+    "updatedAt": "2026-12-07T09:24:31.642+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -253,14 +253,6 @@
         "claimUrl": null,
         "provider": "TRAE 中国版（字节跳动）",
         "stableId": "trae-kuka-t-free-20261203"
-      },
-      {
-        "title": "智谱 ZCode 周末限免：免费领 1 亿 GLM-5.4 Tokens",
-        "score": 88,
-        "endsAt": "2026-12-07T09:00:00+08:00",
-        "claimUrl": "https://zcode.z.ai",
-        "provider": "智谱 Z.ai / ZCode",
-        "stableId": "zcode-weekend-100m"
       },
       {
         "title": "天翼AI开放平台：Xing4.1-Preview 10亿Tokens资源包免费领",
@@ -285,16 +277,24 @@
         "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
         "provider": "Fish Audio",
         "stableId": "fish-audio-s3-pro-free-20261231"
+      },
+      {
+        "title": "无问 AI 月度兑换码兑 4500 万 Tokens",
+        "score": 87,
+        "endsAt": "2026-12-09T11:51:00+08:00",
+        "claimUrl": null,
+        "provider": "无问 AI",
+        "stableId": "wuwen-ai-dec-token-ticket-45m-20261205"
       }
     ],
     "totals": {
       "offers": 981,
-      "active": 260,
+      "active": 257,
       "verified": 58,
       "unverified": 690,
       "expired": 19,
       "queue": 463,
-      "expiredExcluded": 0
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1282,6 +1282,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T00:54:31.003Z"
+    "freshestAt": "2026-12-07T01:24:30.430Z"
   }
 }
