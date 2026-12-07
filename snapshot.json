@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T17:24:42+08:00",
+  "generatedAt": "2026-12-07T17:55:05+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T09:24:23.008Z"
+      "exportedAt": "2026-12-07T09:54:25.175Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T17:24:25.030+08:00"
+      "exportedAt": "2026-12-07T17:54:27.167+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 8,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T09:24:23.008Z",
+    "updatedAt": "2026-12-07T09:54:25.175Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -205,8 +205,8 @@
       }
     ],
     "totals": {
-      "events": 30,
-      "confirmed": 23,
+      "events": 31,
+      "confirmed": 24,
       "pending": null,
       "products": null
     },
@@ -215,6 +215,7 @@
       "28",
       "29",
       "36",
+      "37",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -245,7 +246,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T17:24:25.030+08:00",
+    "updatedAt": "2026-12-07T17:54:27.167+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿 Tokens 资源包 0元领",
@@ -289,13 +290,13 @@
       }
     ],
     "totals": {
-      "offers": 1026,
-      "active": 278,
+      "offers": 1034,
+      "active": 281,
       "verified": 57,
-      "unverified": 712,
+      "unverified": 715,
       "expired": 23,
       "queue": 466,
-      "expiredExcluded": 1
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -567,6 +568,7 @@
       "codegeex-dai-ma-sheng-cheng-mei-ri-50-ci-50-ci",
       "codegpt-mian-fei-dang-vs-code-jetbrains-bian-codegpt-dang-10-ci",
       "coderabbit-kai-yuan-ban-gong-kai-cang-ku-coderabbit-kai-yuan-ban",
+      "codex-for-open-source-6mo-pro-20261207",
       "cohere-trial-api-key-zhu-ce-zi-dong-fa-fang-trial-key-1000-ci",
       "cohere-trialapi-key-1-000-ci-diao-yong-zhu-000-ci",
       "composio-hobby-dang-agent-gong-ju-ji-cheng-composio-hobby-dang",
@@ -704,6 +706,7 @@
       "gemini-cli-free",
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
       "genspark-ban-mei-ri-100-200-credits-he-xin-200credits",
+      "german-advent-calendar-door-7-20261207",
       "gitee-ai-mo-li-fang-zhou-serverless-api-mei-ri-100-ci-api-diao",
       "github-copilot-free",
       "github-models-yong-liang-an-mo-xing-fen-dang-xian-150-ci-gpt-4",
@@ -733,6 +736,7 @@
       "google-gemini-dang-an-suan-li-yong-liang-ji-liang-5-xiao-shi",
       "google-imagefx-zhang-hao-mei-ri-yue-ke-sheng-cheng-80-zhang",
       "google-jules-mian-fei-dang-mei-24-xiao-google-jules-dang-24",
+      "gotd-minitool-video-converter-61-20261207",
       "gotd-thundersoft-pc-optimizer-20261207",
       "gpt-image-2-6-weekend-free-50-20261206",
       "gpt-image-free-key-gpt4c-20261207",
@@ -874,6 +878,7 @@
       "liblibai-li-bu-li-bu-deng-lu-hou-mei-ri-ke-20-ji-20-ji-fen",
       "lightning-ai-mian-fei-gpu-studio-shi-zhang-lightning-ai-80-xiao",
       "linkup-sou-suo-api-zhu-ce-song-20-linkup-sou-suo-api-20-mei",
+      "linuxdo-gpt-free-pool-4000-20261207",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
       "llamaparse-llamacloud-llamaparse-12-5-mei-yuan-llama",
@@ -1064,6 +1069,7 @@
       "riverside-mian-fei-ban-bo-ke-shi-pin-riverside-ban-2-xiao-shi",
       "roboflow-mian-fei-dang-ji-suan-ji-shi-roboflow-dang-10credits",
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
+      "rrkg-free-domain-3-20261207",
       "runable-1500-credits-daily-20261206",
       "runable-1500-credits-daily-free-2026-12",
       "runable-1500-credits-daily-free-20261206",
@@ -1093,6 +1099,7 @@
       "serper-google-search-api-serper-2500-ci",
       "shang-tang-ri-xin-sensenova-token-plan-gong-ce-qi-token-plan-zi",
       "shang-tang-xiao-huan-xiong-mian-fei-ban-shang-tang-xiao-huan",
+      "sharewareonsale-100off-bundle-20261207",
       "sightengine-mian-fei-dang-tu-xiang-wen-ben-sightengine-dang",
       "siliconflow-16-coupon",
       "siliconflow-free",
@@ -1232,6 +1239,7 @@
       "viktor-code-free-100",
       "visa-travelgoogoo-esim",
       "vizard-mian-fei-dang-zhang-shi-pin-yi-vizard-dang-60-ji-fen",
+      "vmake-free-20-credits-daily-20261207",
       "vmodel-10usd",
       "volcengine-viking-kb-30d",
       "voyage-ai-embedding-rerank-voyage-ai",
@@ -1256,6 +1264,7 @@
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
+      "wise-care-365-pro-lifetime-winningpc-20261207",
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-hasleo-wintousb-20261205",
       "wisecleaner-magic-recovery-key-20261207",
@@ -1328,6 +1337,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T09:24:23.008Z"
+    "freshestAt": "2026-12-07T09:54:25.175Z"
   }
 }
