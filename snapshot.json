@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T23:24:48+08:00",
+  "generatedAt": "2026-12-07T23:54:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T15:24:23.524Z"
+      "exportedAt": "2026-12-07T15:54:23.446Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-07T15:24:24.311Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T23:24:24.895+08:00"
+      "exportedAt": "2026-12-07T23:54:24.942+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 4,
+    "reset": 2,
+    "free": 13,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T15:24:23.524Z",
+    "updatedAt": "2026-12-07T15:54:23.446Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,15 +64,16 @@
       }
     ],
     "totals": {
-      "platforms": 103,
+      "platforms": 107,
       "scored": 37,
       "purchasable": 4,
-      "pending": 107
+      "pending": 111
     },
     "allIds": [
       "api-4router",
       "api-59api",
       "api-88code",
+      "api-a6api",
       "api-ai-router",
       "api-aicodewith",
       "api-aihubmix",
@@ -97,6 +98,7 @@
       "api-corecode",
       "api-crazyrouter",
       "api-cubence",
+      "api-cun-ai",
       "api-dmxapi",
       "api-eirouter-ai",
       "api-flashcoding",
@@ -106,6 +108,7 @@
       "api-fun123-ai",
       "api-h-api",
       "api-kuaiapi",
+      "api-kuaiapi-net",
       "api-kukuai",
       "api-layso",
       "api-linksapi",
@@ -140,6 +143,7 @@
       "api-tokenmix",
       "api-tokenpapa",
       "api-tokensmind",
+      "api-topapi-io",
       "api-uu-api",
       "api-v-api",
       "api-vx-api",
@@ -205,10 +209,10 @@
       }
     ],
     "totals": {
-      "events": 32,
-      "confirmed": 24,
-      "pending": 14,
-      "products": 20
+      "events": 34,
+      "confirmed": 25,
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -217,6 +221,8 @@
       "36",
       "37",
       "38",
+      "39",
+      "40",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -247,7 +253,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T23:24:24.895+08:00",
+    "updatedAt": "2026-12-07T23:54:24.942+08:00",
     "top": [
       {
         "title": "天翼AI开放平台 Xing4.1-Preview 10亿Tokens资源包券0元领",
@@ -256,6 +262,14 @@
         "claimUrl": "https://www.teleai.com.cn/",
         "provider": "中国电信·天翼AI开放平台 TeleAI",
         "stableId": "teleai-xing41-10b-tokens-free-20261215"
+      },
+      {
+        "title": "天翼AI开放平台免费领星辰Xing4.1-Preview 10亿Tokens资源包",
+        "score": 91,
+        "endsAt": "2026-12-15",
+        "claimUrl": "https://jidan.si/c/credit",
+        "provider": "中国电信天翼AI开放平台",
+        "stableId": "teleai-xing41-1b-tokens-20261206"
       },
       {
         "title": "天翼AI Xing4.1-Preview 10亿 Tokens 资源包 0元领",
@@ -280,21 +294,13 @@
         "claimUrl": "https://cloud.siliconflow.cn",
         "provider": "硅基流动 SiliconFlow",
         "stableId": "siliconflow-xing41-free-20261207"
-      },
-      {
-        "title": "天翼AI开放平台：Xing4.1-Preview 10亿Tokens资源包免费领",
-        "score": 88,
-        "endsAt": "2026-12-15",
-        "claimUrl": "https://www.teleai.com.cn/",
-        "provider": "中国电信 TeleAI / 天翼AI开放平台",
-        "stableId": "teleai-xing41-10b-20261205"
       }
     ],
     "totals": {
-      "offers": 1057,
-      "active": 296,
+      "offers": 1070,
+      "active": 303,
       "verified": 57,
-      "unverified": 722,
+      "unverified": 728,
       "expired": 26,
       "queue": 466,
       "expiredExcluded": 1
@@ -687,6 +693,19 @@
       "fr-20261205-stepfun-stepcode-step5",
       "fr-20261205-wisecleaner-wintousb",
       "fr-20261205-zoro-ai-trial",
+      "fr-20261207-binzzz",
+      "fr-20261207-doubao-teacher",
+      "fr-20261207-iflytek-spark",
+      "fr-20261207-ios-free-1207",
+      "fr-20261207-leaflow",
+      "fr-20261207-runable-daily",
+      "fr-20261207-subq-savant",
+      "fr-20261207-telecom-topup",
+      "fr-20261207-videoproc-xmas",
+      "fr-20261207-wechat-aicloud",
+      "fr-20261207-winxdvd-xmas",
+      "fr-20261207-wisecleaner-xmas",
+      "fr-20261207-xingchi",
       "framer-dang-guan-fang-ming-ma-10-ge-cms-5mb",
       "free-ai-daily-30k-tokens",
       "free-radar-2026-12-06-manus-mexico-100k",
@@ -1361,6 +1380,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T15:24:23.524Z"
+    "freshestAt": "2026-12-07T15:54:23.446Z"
   }
 }
