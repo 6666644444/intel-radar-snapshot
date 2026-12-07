@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T13:24:40+08:00",
+  "generatedAt": "2026-12-07T13:54:58+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T05:24:23.213Z"
+      "exportedAt": "2026-12-07T05:54:25.661Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-07T05:24:23.843Z"
+      "exportedAt": "2026-12-07T05:54:26.330Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T13:24:25.219+08:00"
+      "exportedAt": "2026-12-07T13:54:27.528+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T05:24:23.213Z",
+    "updatedAt": "2026-12-07T05:54:25.661Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,7 +244,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T13:24:25.219+08:00",
+    "updatedAt": "2026-12-07T13:54:27.528+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -288,10 +288,10 @@
       }
     ],
     "totals": {
-      "offers": 1005,
+      "offers": 1013,
       "active": 271,
       "verified": 58,
-      "unverified": 699,
+      "unverified": 707,
       "expired": 19,
       "queue": 466,
       "expiredExcluded": 4
@@ -432,6 +432,7 @@
       "amazon-textract-wen-zi-shi-bie-mian-fei-amazon-textract-wen-zi",
       "amazon-transcribe-yu-yin-zhuan-wen-zi-mian-amazon-transcribe-yu",
       "amazon-translate-mian-fei-ceng-biao-zhun-wen-amazon-translate",
+      "amd-adp-w7900d-points-20261207",
       "amd-developer-cloud-ai-developer-program-zeng-jin-amd-developer",
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
@@ -451,6 +452,7 @@
       "aomei-christmas-carnival-2026-20261206",
       "aomei-christmas-carnival-21-software-20261205",
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
+      "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
@@ -508,6 +510,7 @@
       "bilibili-index-translate",
       "bing-image-creator-xian-geng-ming-image-creator-bing-image",
       "bing-tu-xiang-chuang-zuo-guan-fang-bang-zhu-ye-kou-jing-15-15-ci",
+      "binzzz-10-usd-promo-20261207",
       "blink-mian-fei-dang-ai-quan-zhan-ying-blink-dang-0-mei-yuan",
       "blueservers-she-hui-zhi-chi-ji-hua-tuan-1gb",
       "boc-15rmb-wechat-coupon-20261207",
@@ -804,6 +807,7 @@
       "ios-free-20261205",
       "ios-free-apps-2026-12-06-360reader",
       "ios-free-apps-20261205-360reader",
+      "ios-free-apps-20261207-360reader",
       "ios-free-apps-20261207-todayiosfree",
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
@@ -932,6 +936,7 @@
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
       "nebius-builder-125-credits",
+      "nerdconf-merry-shipmas-100-openai-20261207",
       "nero-backitup-2026-1yr-free-20261205",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
       "nodaroo-free-container-20261206",
@@ -949,6 +954,7 @@
       "nvidia-build-nvidia-com-nim-api-nvidia-build-nvidia-com-000-ci",
       "nvidia-nim-jia-ru-de-nvidia-developer-program-hou-ke-deepseek",
       "ocr-space-mian-fei-ocr-api-mei-yue-ocr-space-ocr-api-25000-ci",
+      "ojingjing-12000-usd-codes-20261207",
       "ollama-wu-ren-he-e-du-gai-nian-mit",
       "openai-academic-researchers-50k",
       "openai-chatgpt-business-zhuang-cha-jian-song-gong-zuo-gpt",
@@ -1117,6 +1123,7 @@
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
       "switched-cloud-free-vps-20261205",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
+      "synthmaster-2-ipad-free-20261207",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
@@ -1254,6 +1261,7 @@
       "xiao-hong-shu-dots-kai-fang-ping-tai-dots-kai-fang-ping-tai-de",
       "xiao-mi-chao-ji-xiao-ai-2-0-suo-you-xiao-mi-hong-mi-shou-ji",
       "xiaomi-mimo-kai-fang-ping-tai-xin-ke-zhu-ce-xiaomi-mimo-kai",
+      "xingchi-1000-daily300-20261207",
       "xun-fei-kai-fang-ping-tai-ji-qi-xun-fei-kai-fang-ping-tai-ji-qi",
       "xun-fei-kai-fang-ping-tai-tong-sheng-xun-fei-kai-fang-ping-tai",
       "xun-fei-kai-fang-ping-tai-tong-yong-ge-ren-kai-fa-zhe-he-qi-ye",
@@ -1306,6 +1314,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T05:24:23.213Z"
+    "freshestAt": "2026-12-07T05:54:25.661Z"
   }
 }
