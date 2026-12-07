@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T03:54:58+08:00",
+  "generatedAt": "2026-12-08T04:24:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T19:54:24.466Z"
+      "exportedAt": "2026-12-07T20:24:30.400Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-07T19:54:31.222Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-08T03:54:52.821+08:00"
+      "exportedAt": "2026-12-08T04:24:32.411+08:00"
     }
   },
   "spaces": {
@@ -31,21 +31,21 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 1,
-    "free": 17,
-    "total": 18,
+    "api": 2,
+    "reset": 0,
+    "free": 0,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T19:54:24.466Z",
+    "updatedAt": "2026-12-07T20:24:30.400Z",
     "top": [
       {
         "id": "api-modelflare",
         "name": "Modelflare",
         "score": 63,
-        "url": "https://modelflare.dev",
+        "url": "https://cf.modelflare.dev/pricing/claude-opus-5-5",
         "basis": "探针一致性 99.9%（689/690）；支付五通道含支付宝/微信；Havenbyte LLC 主体、24h 退款；已执"
       },
       {
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 107,
+      "platforms": 109,
       "scored": 37,
       "purchasable": 4,
       "pending": 111
@@ -130,6 +130,7 @@
       "api-patewayai",
       "api-pockyt-shop",
       "api-qcode",
+      "api-qora-api",
       "api-relay365",
       "api-relaynest",
       "api-relayswitch",
@@ -171,6 +172,7 @@
       "api-星辰大王",
       "api-智流-fluxlane",
       "api-枢码ai",
+      "api-灵渠ai网关",
       "api-灵眸ai",
       "api-皮卡丘token商店",
       "api-维塔斯-ai",
@@ -211,8 +213,8 @@
     "totals": {
       "events": 35,
       "confirmed": 25,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -254,7 +256,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-08T03:54:52.821+08:00",
+    "updatedAt": "2026-12-08T04:24:32.411+08:00",
     "top": [
       {
         "title": "天翼AI开放平台免费领星辰Xing4.1-Preview 10亿Tokens资源包",
@@ -1399,6 +1401,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T19:54:24.466Z"
+    "freshestAt": "2026-12-07T20:24:30.400Z"
   }
 }
