@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T09:24:57+08:00",
+  "generatedAt": "2026-12-07T09:54:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T01:24:30.430Z"
+      "exportedAt": "2026-12-07T01:54:26.354Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T09:24:31.642+08:00"
+      "exportedAt": "2026-12-07T09:54:27.924+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T01:24:30.430Z",
+    "updatedAt": "2026-12-07T01:54:26.354Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,7 +244,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T09:24:31.642+08:00",
+    "updatedAt": "2026-12-07T09:54:27.924+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -263,14 +263,6 @@
         "stableId": "teleai-xing41-10b-20261205"
       },
       {
-        "title": "天翼AI开放平台免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
-        "score": 88,
-        "endsAt": "2026-12-15 23:59",
-        "claimUrl": "https://www.teleai.com.cn/",
-        "provider": "中国电信 TeleAI",
-        "stableId": "teleai-xing41-1b-tokens-20261206"
-      },
-      {
         "title": "Fish Audio S3 Pro 免费版 s3-pro-free：旗舰 TTS 模型 $0 调用至 12 月 31 日",
         "score": 88,
         "endsAt": "2026-12-31T23:59:59+08:00",
@@ -285,11 +277,19 @@
         "claimUrl": null,
         "provider": "无问 AI",
         "stableId": "wuwen-ai-dec-token-ticket-45m-20261205"
+      },
+      {
+        "title": "腾讯云 OpenClaw 云服务器免费领 1 个月，迁移成功再续 3 个月",
+        "score": 87,
+        "endsAt": "2026-12-24",
+        "claimUrl": null,
+        "provider": "腾讯云",
+        "stableId": "tencent-qclaw-openclaw-server-free-20261206"
       }
     ],
     "totals": {
-      "offers": 981,
-      "active": 257,
+      "offers": 992,
+      "active": 268,
       "verified": 58,
       "unverified": 690,
       "expired": 19,
@@ -667,6 +667,17 @@
       "framer-dang-guan-fang-ming-ma-10-ge-cms-5mb",
       "free-ai-daily-30k-tokens",
       "free-radar-2026-12-06-manus-mexico-100k",
+      "free-radar-20261207-autoclaw-5000",
+      "free-radar-20261207-claude-oss-ultra-6m",
+      "free-radar-20261207-coze-daily-120",
+      "free-radar-20261207-enzonic-free-nodejs",
+      "free-radar-20261207-kimi-science-20000",
+      "free-radar-20261207-mlh-x-premium-1m",
+      "free-radar-20261207-qoder-research-20000",
+      "free-radar-20261207-surething-500",
+      "free-radar-20261207-tencent-lighthouse-workbuddy-1m",
+      "free-radar-20261207-tencent-openclaw-1m",
+      "free-radar-20261207-wisecleaner-magic-key",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
@@ -1282,6 +1293,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T01:24:30.430Z"
+    "freshestAt": "2026-12-07T01:54:26.354Z"
   }
 }
