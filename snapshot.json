@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T13:54:58+08:00",
+  "generatedAt": "2026-12-07T14:24:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T05:54:25.661Z"
+      "exportedAt": "2026-12-07T06:24:26.637Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-07T05:54:26.330Z"
+      "exportedAt": "2026-12-07T06:24:27.335Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T13:54:27.528+08:00"
+      "exportedAt": "2026-12-07T14:24:28.582+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 8,
-    "total": 8,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T05:54:25.661Z",
+    "updatedAt": "2026-12-07T06:24:26.637Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,7 +244,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T13:54:27.528+08:00",
+    "updatedAt": "2026-12-07T14:24:28.582+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -290,11 +290,11 @@
     "totals": {
       "offers": 1013,
       "active": 271,
-      "verified": 58,
+      "verified": 57,
       "unverified": 707,
-      "expired": 19,
+      "expired": 23,
       "queue": 466,
-      "expiredExcluded": 4
+      "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1314,6 +1314,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T05:54:25.661Z"
+    "freshestAt": "2026-12-07T06:24:26.637Z"
   }
 }
