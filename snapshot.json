@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T21:24:45+08:00",
+  "generatedAt": "2026-12-07T21:54:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T13:24:26.403Z"
+      "exportedAt": "2026-12-07T13:54:29.523Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-07T21:24:27.258+08:00"
+      "exportedAt": "2026-12-07T21:54:31.099+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 14,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T13:24:26.403Z",
+    "updatedAt": "2026-12-07T13:54:29.523Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -205,7 +205,7 @@
       }
     ],
     "totals": {
-      "events": 31,
+      "events": 32,
       "confirmed": 24,
       "pending": null,
       "products": null
@@ -216,6 +216,7 @@
       "29",
       "36",
       "37",
+      "38",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -246,8 +247,16 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-07T21:24:27.258+08:00",
+    "updatedAt": "2026-12-07T21:54:31.099+08:00",
     "top": [
+      {
+        "title": "天翼AI开放平台 Xing4.1-Preview 10亿Tokens资源包券0元领",
+        "score": 92,
+        "endsAt": "2026-12-15 23:59",
+        "claimUrl": "https://www.teleai.com.cn/",
+        "provider": "中国电信·天翼AI开放平台 TeleAI",
+        "stableId": "teleai-xing41-10b-tokens-free-20261215"
+      },
       {
         "title": "天翼AI Xing4.1-Preview 10亿 Tokens 资源包 0元领",
         "score": 91,
@@ -279,21 +288,13 @@
         "claimUrl": "https://www.teleai.com.cn/",
         "provider": "中国电信 TeleAI / 天翼AI开放平台",
         "stableId": "teleai-xing41-10b-20261205"
-      },
-      {
-        "title": "天翼 AI 开放平台免费领星辰 Xing4.1-Preview 10 亿 Tokens 资源包",
-        "score": 88,
-        "endsAt": "2026-12-15",
-        "claimUrl": "https://jidan.si/c/credit",
-        "provider": "中国电信 TeleAI",
-        "stableId": "teleai-xing41-1b-tokens-20261206"
       }
     ],
     "totals": {
-      "offers": 1043,
-      "active": 291,
+      "offers": 1057,
+      "active": 297,
       "verified": 57,
-      "unverified": 714,
+      "unverified": 722,
       "expired": 26,
       "queue": 466,
       "expiredExcluded": 0
@@ -422,6 +423,7 @@
       "alipay-free-1kwh-2026-12",
       "alipayhk-esim-5gb-2-2hkd-20261206",
       "aliyun-bailian-kb-720h",
+      "aliyun-double12-free-tokens-20261230",
       "aliyun-ecs-free-trial-20261205",
       "aliyun-pai-dsw-750",
       "aliyun-pai-eas-500",
@@ -535,6 +537,7 @@
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
+      "ccb-shanghai-wechat-30-3305901",
       "ccode-10-monthly-glm54-kimi",
       "ccode-10-usd-monthly-20261206",
       "ccode-free-10-usd-monthly-2026-12",
@@ -636,6 +639,7 @@
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
       "enzonic-free-vps-2026-12",
+      "enzonic-free-vps-512mb",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-mafia-hotel-free-2026-12",
@@ -717,6 +721,7 @@
       "github-student-pack",
       "gladia-50eur",
       "gladia-yu-yin-zhuan-xie-zhu-ce-zeng-zhu-ce-ji-huo-yi-ci-xing-50",
+      "glary-utilities-pro-1year-free-20270108",
       "glary-utilities-pro-1yr-free-20261207",
       "glm-coding-plan-2000-7d-20261206",
       "glm-coding-plan-2000pts-20261205",
@@ -725,6 +730,7 @@
       "gog-overclocked-a-history-of-violence",
       "google-ai-pro-cloudshell-bypass",
       "google-ai-pro-student-us",
+      "google-ai-pro-tr-3305788",
       "google-ai-studio-gemini-api-google-ai-studio-1500-ci-gemini",
       "google-ai-ultra-tw",
       "google-antigravity-free",
@@ -828,8 +834,12 @@
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
       "ios-free-percentage-calculator-20261205",
+      "ios-habit-tracker-widget-free-cn-20261206",
       "ios-horizon-calendar-free",
       "ios-nanoflick-vip-lifetime-20261207",
+      "ios-nomo-widgets-free-20261207",
+      "ios-pxl-mosaic-art-free-cn-20261206",
+      "ios-zhougongjiemeng-free-cn-20261206",
       "ipv64-ddns",
       "ipv64-free-ddns-20261205",
       "isaacus-song-100-api",
@@ -884,6 +894,7 @@
       "liblibai-li-bu-li-bu-deng-lu-hou-mei-ri-ke-20-ji-20-ji-fen",
       "lightning-ai-mian-fei-gpu-studio-shi-zhang-lightning-ai-80-xiao",
       "linkup-sou-suo-api-zhu-ce-song-20-linkup-sou-suo-api-20-mei",
+      "linuxdo-gpt-api-free-3rd-3307935",
       "linuxdo-gpt-free-pool-4000-20261207",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
@@ -1084,6 +1095,7 @@
       "runable-daily-1500-20261205",
       "runable-daily-1500-credits-20261206",
       "runable-daily-1500-credits-20261207",
+      "runable-daily-1500-credits-free",
       "runable-free-1500",
       "runcrate-weekly-free-inference",
       "runloop-pro-shi-yong-ai-agent-sha-xiang-runloop-pro",
@@ -1139,6 +1151,7 @@
       "stepfun-step-code-step5-free",
       "streamlake-wanqing-20",
       "subq-15-free-api-first10000-20261206",
+      "subq-savant-14-free-20261213",
       "subq-savant-15-usd-newuser-20261205",
       "suno-dang-shua-xin-50-ji-fen-guan-fang-50-ji-fen",
       "suno-mian-fei-dang-mei-ri-50-credits-suno-dang-50credits",
@@ -1154,6 +1167,7 @@
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
       "teleai-xing41-10b-20261205",
       "teleai-xing41-10b-20261207",
+      "teleai-xing41-10b-tokens-free-20261215",
       "teleai-xing41-1b-tokens-20261206",
       "telnyx-25usd",
       "tencent-cloudbase-10b-tokens-20261207",
@@ -1220,6 +1234,7 @@
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
       "ulzix-deepseek-v4-1-flash-free-unlimited-20261206",
       "unhackme-1890-lifetime-free-20261206",
+      "unhackme-1890-lifetime-free-20261207",
       "unisound-u2-decision-free",
       "unisound-uplan-weekly",
       "unreal-speech-mian-fei-dang-wen-ben-zhuan-unreal-speech-dang-25",
@@ -1346,6 +1361,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T13:24:26.403Z"
+    "freshestAt": "2026-12-07T13:54:29.523Z"
   }
 }
