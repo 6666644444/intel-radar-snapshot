@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T07:24:48+08:00",
+  "generatedAt": "2026-12-09T07:54:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T23:24:30.201Z"
+      "exportedAt": "2026-12-08T23:54:26.937Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T07:24:31.220+08:00"
+      "exportedAt": "2026-12-09T07:54:28.288+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 3,
+    "free": 10,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T23:24:30.201Z",
+    "updatedAt": "2026-12-08T23:54:26.937Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -225,7 +225,7 @@
       }
     ],
     "totals": {
-      "events": 54,
+      "events": 57,
       "confirmed": 28,
       "pending": null,
       "products": null
@@ -259,6 +259,9 @@
       "58",
       "59",
       "60",
+      "61",
+      "62",
+      "63",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -289,7 +292,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T07:24:31.220+08:00",
+    "updatedAt": "2026-12-09T07:54:28.288+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -333,8 +336,8 @@
       }
     ],
     "totals": {
-      "offers": 1204,
-      "active": 345,
+      "offers": 1213,
+      "active": 351,
       "verified": 57,
       "unverified": 776,
       "expired": 44,
@@ -387,7 +390,6 @@
       "1193",
       "1194",
       "1195",
-      "1196",
       "1197",
       "1198",
       "1199",
@@ -589,6 +591,7 @@
       "baidu-aistudio-llm-api-1m",
       "baidu-miaoda-points",
       "baidu-qianfan-newuser",
+      "bailian-student-300-20261209",
       "base44-mian-fei-dang-mei-yue-25-tiao-base44-dang",
       "baseten-zhu-ce-zeng-jin-xin-jian-workspace-yi-ci-xing-huo-zeng",
       "berget-ai-rui-dian-tuo-guan-tui-li-serverless-inference-de",
@@ -688,6 +691,7 @@
       "deepseek-guan-fang-app-wang-ye-wang-ye-app-xiao-cheng-xu-shi",
       "deepseek-harness-deng-lu-ji-ling-6-zeng-deepseek",
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
+      "devin-cli-swe21-free-20261209",
       "devin-for-startups-15000",
       "devin-for-startups-15000-credit-2026-12",
       "devin-indie-game-dev-1337",
@@ -712,6 +716,7 @@
       "doubao-teacher-6mo-20261207",
       "doubao-work-1000-credits-20261213",
       "doubao-work-entry-gift-2026-12-13",
+      "doubao-work-gift-1000-20261130",
       "doubao-work-gift-1000-20261208",
       "doubao-work-onboarding",
       "doubao-work-onboarding-1000-20261213",
@@ -1098,6 +1103,7 @@
       "mlh-open-source-week-x-premium-1mo-20261206",
       "mlh-x-premium-1m-20261208",
       "mlh-x-premium-1mo-20261210",
+      "mlh-x-premium-free-20261208",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "modal-starter-ji-hua-30-suan-li-e",
@@ -1206,6 +1212,7 @@
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
       "qianwen-office-ecommerce",
       "qiniu-conatus-daily",
+      "qiniu-conatus-daily-100m-20261208",
       "qiniu-conatus-daily100m-20261205",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
@@ -1223,6 +1230,7 @@
       "quillbot-ban-an-dan-ci-shu-ru-xian-zhang",
       "qwen-code-cli-guan-fang-qwen-oauth-yi-yu-2026-04-2000-ci-qwen",
       "qwen-work-30d-free-20261209",
+      "qwen-work-30d-newuser-20261208",
       "qwennote-biao-zhun-hui-yuan-yong-jiu-mian-qwennote-biao-zhun",
       "qwenwork-desktop-30d",
       "qwenwork-ecommerce-1m-free-20261208",
@@ -1317,6 +1325,7 @@
       "steam-free-weekend-everybodys-golf-hot-shots-20261205",
       "steam-free-weekend-speed-freeks-20261205",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
+      "step5-opencode-free-20261208",
       "stepfun-step-code-step5-free",
       "stepfun-step-code-step5-free-20261208",
       "stepfun-step5-free-2w-20261209",
@@ -1340,6 +1349,7 @@
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
       "teleai-10b-token-20261208",
+      "teleai-10b-tokens-20261203",
       "teleai-xing-10b-tokens-2026-12-15",
       "teleai-xing41-10b-20261205",
       "teleai-xing41-10b-20261207",
@@ -1408,6 +1418,7 @@
       "trae-zi-jie-tiao-dong-trae-000-ci",
       "trickle-mian-fei-dang-ai-jian-zhan-yu-trickle-dang-70credits",
       "tripo-3d-mian-fei-dang-mei-yue-200-tripo-3d-dang-200credits",
+      "tripzip-ios-free-20261209",
       "tt-voice-60-days-game-boost-20261206",
       "ttsmaker-dang-mei-zhou-20-000-zi-fu-bu-000-zi-fu",
       "tu-si-ai-she-qu-duan-ke-zai-xian-chu-tu-0-01-yuan",
@@ -1521,6 +1532,7 @@
       "zapier-mcp-free",
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-tokens-weekend-20261206",
+      "zcode-newuser-5d-20261209",
       "zcode-newuser-5day",
       "zcode-start-plan-5day-20261205",
       "zcode-weekend-100m",
@@ -1550,6 +1562,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T23:24:30.201Z"
+    "freshestAt": "2026-12-08T23:54:26.937Z"
   }
 }
