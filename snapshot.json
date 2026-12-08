@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T03:24:47+08:00",
+  "generatedAt": "2026-12-09T03:55:03+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T19:24:28.457Z"
+      "exportedAt": "2026-12-08T19:54:22.317Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-08T19:24:29.361Z"
+      "exportedAt": "2026-12-08T19:54:22.898Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T03:24:29.771+08:00"
+      "exportedAt": "2026-12-09T03:54:24.132+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T19:24:28.457Z",
+    "updatedAt": "2026-12-08T19:54:22.317Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -286,7 +286,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T03:24:29.771+08:00",
+    "updatedAt": "2026-12-09T03:54:24.132+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -330,13 +330,13 @@
       }
     ],
     "totals": {
-      "offers": 1181,
-      "active": 328,
+      "offers": 1196,
+      "active": 340,
       "verified": 57,
-      "unverified": 773,
+      "unverified": 776,
       "expired": 44,
       "queue": 469,
-      "expiredExcluded": 6
+      "expiredExcluded": 7
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -497,6 +497,7 @@
       "aliyun-bailian-kb-720h",
       "aliyun-double12-free-tokens-20261230",
       "aliyun-ecs-free-trial-20261205",
+      "aliyun-free-trial-center-20261209",
       "aliyun-pai-dsw-750",
       "aliyun-pai-eas-500",
       "aliyun-student-300",
@@ -541,6 +542,7 @@
       "arena-ai-50-starter",
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
+      "ashampoo-backup-pro-26-free-20261209",
       "ashampoo-undeleter-free-2026-12",
       "assemblyai-yu-yin-zhuan-xie-mian-fei-ceng-assemblyai-yu-yin",
       "asus-google-ai-pro-script",
@@ -670,6 +672,7 @@
       "cutout-9-free-2026-12",
       "d-id-zeng-song-12-ge-ji-fen-mei-ge-3-fen-zhong",
       "dahl-inference-100m-20261208",
+      "dahl-inference-100m-tokens-20261209",
       "databricks-mian-fei-shi-yong-zui-gao-400-databricks-400-mei-yuan",
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
@@ -728,6 +731,7 @@
       "epic-mafia-hotel-free-2026-12",
       "epic-mystery-game-1-holiday-2026-20261206",
       "epic-strange-antiquities-free-20261208",
+      "epic-strange-antiquities-free-20261209",
       "epic-strange-antiquities-free-20261211",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
@@ -969,6 +973,7 @@
       "ios-free-apps-20261207-todayiosfree",
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
+      "ios-free-cn-3-apps-20261206",
       "ios-free-percentage-calculator-20261205",
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
@@ -1201,12 +1206,14 @@
       "qoder-dev-pass-ultra-oss",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
       "qoder-minimax-m4-free-20261208",
+      "qoder-minimax-m4-free-5d-20261209",
       "qoder-newuser-300",
       "qoder-research-20k-20261205",
       "qoder-research-plan",
       "qoder-research-support-20000-points-2026-12",
       "quillbot-ban-an-dan-ci-shu-ru-xian-zhang",
       "qwen-code-cli-guan-fang-qwen-oauth-yi-yu-2026-04-2000-ci-qwen",
+      "qwen-work-30d-free-20261209",
       "qwennote-biao-zhun-hui-yuan-yong-jiu-mian-qwennote-biao-zhun",
       "qwenwork-desktop-30d",
       "qwenwork-ecommerce-1m-free-20261208",
@@ -1275,6 +1282,7 @@
       "sightengine-mian-fei-dang-tu-xiang-wen-ben-sightengine-dang",
       "siliconflow-16-coupon",
       "siliconflow-free",
+      "siliconflow-free-until-1215-20261209",
       "siliconflow-guo-ji-zhan-zhu-ce-zeng-1-guo-ji-zhan-xin-zhang-hao",
       "siliconflow-xing41-free",
       "siliconflow-xing41-free-20261207",
@@ -1302,8 +1310,10 @@
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
       "stepfun-step-code-step5-free",
       "stepfun-step-code-step5-free-20261208",
+      "stepfun-step5-free-2w-20261209",
       "streamlake-wanqing-20",
       "subq-15-free-api-first10000-20261206",
+      "subq-savant-14-free-20261209",
       "subq-savant-14-free-20261213",
       "subq-savant-15-usd-newuser-20261205",
       "suno-dang-shua-xin-50-ji-fen-guan-fang-50-ji-fen",
@@ -1326,6 +1336,7 @@
       "teleai-xing41-10b-tokens-20261215",
       "teleai-xing41-10b-tokens-free-20261215",
       "teleai-xing41-1b-tokens-20261206",
+      "teleai-xing41-1b-tokens-20261209",
       "telnyx-25usd",
       "tencent-cloudbase-10b-tokens-20261207",
       "tencent-cloudbase-1b-tokens-100k-images-20261206",
@@ -1339,6 +1350,7 @@
       "tencent-openclaw-free-1mo-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-1m-per-model-20261208",
+      "tencent-tokenhub-1m-per-model-20261209",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
@@ -1413,6 +1425,7 @@
       "vercel-fish-audio-free-2026-12-31",
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "verizon-google-ai-pro-6mo-20261207",
+      "videoproc-advent-27-apps-20261209",
       "videoproc-advent-calendar-2026",
       "videoproc-christmas-27-giveaway-20261205",
       "videoproc-christmas-advent-2026-20261206",
@@ -1446,6 +1459,7 @@
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
       "winxdvd-christmas-2026-22-free",
       "winxdvd-christmas-22-apps-20261207",
+      "winxdvd-christmas-22-apps-20261209",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
@@ -1453,6 +1467,7 @@
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-hasleo-wintousb-20261205",
       "wisecleaner-magic-recovery-key-20261207",
+      "wisecleaner-magic-recovery-key-20261209",
       "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
@@ -1524,6 +1539,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T19:24:28.457Z"
+    "freshestAt": "2026-12-08T19:54:22.317Z"
   }
 }
