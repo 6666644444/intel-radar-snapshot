@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T09:24:48+08:00",
+  "generatedAt": "2026-12-08T09:54:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T01:24:25.028Z"
+      "exportedAt": "2026-12-08T01:54:24.580Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-08T09:24:26.527+08:00"
+      "exportedAt": "2026-12-08T09:54:25.690+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 2,
+    "free": 7,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T01:24:25.028Z",
+    "updatedAt": "2026-12-08T01:54:24.580Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -211,8 +211,8 @@
       }
     ],
     "totals": {
-      "events": 37,
-      "confirmed": 25,
+      "events": 39,
+      "confirmed": 26,
       "pending": null,
       "products": null
     },
@@ -228,6 +228,8 @@
       "41",
       "42",
       "43",
+      "44",
+      "45",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -258,7 +260,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-08T09:24:26.527+08:00",
+    "updatedAt": "2026-12-08T09:54:25.690+08:00",
     "top": [
       {
         "title": "天翼AI开放平台免费领星辰Xing4.1-Preview 10亿Tokens资源包",
@@ -302,10 +304,10 @@
       }
     ],
     "totals": {
-      "offers": 1109,
-      "active": 300,
+      "offers": 1116,
+      "active": 305,
       "verified": 57,
-      "unverified": 747,
+      "unverified": 749,
       "expired": 39,
       "queue": 466,
       "expiredExcluded": 0
@@ -581,6 +583,7 @@
       "chatgpt-enterprise-dots-trial-20261205",
       "chatgpt-free-wang-ye-app-shi-yong-2026-08-06-gpt",
       "chatgpt-plus-1m-free",
+      "chatgpt-pro-first-month-20-20261208",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
       "china-telecom-yearend-phone-credit-20261206",
       "chroma-cloud-xiang-liang-shu-ju-ku-starter-chroma-cloud-xiang",
@@ -599,6 +602,7 @@
       "cloudbase-wechat-growth-plan-20261206",
       "cloudflare-workers-ai-mei-zhang-hao-10000-ge-neurons-free-paid",
       "cloudflare-workers-email",
+      "cmb-digital-rmb-18-20261208",
       "coarena-daily-free-api-20261208",
       "coarena-free-api-daily-20261206",
       "codebuddy-teng-xun-codebuddy-500credits",
@@ -760,8 +764,10 @@
       "gemini-app-free-wang-ye-app-shi-yong-shen-du-si-gemini",
       "gemini-cli-free",
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
+      "gemini-decisions-api-free-tier-20261208",
       "genspark-ban-mei-ri-100-200-credits-he-xin-200credits",
       "german-advent-calendar-door-7-20261207",
+      "gigsky-visa-free-esim-20261208",
       "gitee-ai-mo-li-fang-zhou-serverless-api-mei-ri-100-ci-api-diao",
       "github-copilot-free",
       "github-models-yong-liang-an-mo-xing-fen-dang-xian-150-ci-gpt-4",
@@ -876,6 +882,7 @@
       "invisible-friend-ios-free-20261206",
       "ios-apps-just-went-free-rfs-20261208",
       "ios-free-20261205",
+      "ios-free-20261207-batch",
       "ios-free-apps-2026-12-06-360reader",
       "ios-free-apps-20261205-360reader",
       "ios-free-apps-20261207-360reader",
@@ -1028,6 +1035,7 @@
       "nodaroo-free-vps-restock-20261206",
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
       "nodaroo-xin-zeng-vps-rong-qi-amd-9950x-2027-nian",
+      "northwest-first-domain-free-20261208",
       "notebooklm-xian-gemini-notebook-notebooklm-50-ci-gemini",
       "notion-ai-yu-plus-ji-hua-de-gong-zuo-qu-20-ci",
       "notion-jiao-yu-ban-mian-fei-xue-sheng-notion-jiao-yu-ban-30-tian",
@@ -1327,6 +1335,7 @@
       "vizard-mian-fei-dang-zhang-shi-pin-yi-vizard-dang-60-ji-fen",
       "vmake-free-20-credits-daily-20261207",
       "vmodel-10usd",
+      "vmpal-free-forever-mac-20261208",
       "volcengine-viking-kb-30d",
       "voyage-ai-embedding-rerank-voyage-ai",
       "vpsfree-io-free-vps-20261205",
@@ -1424,6 +1433,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T01:24:25.028Z"
+    "freshestAt": "2026-12-08T01:54:24.580Z"
   }
 }
