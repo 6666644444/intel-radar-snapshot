@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T09:54:47+08:00",
+  "generatedAt": "2026-12-08T10:24:37+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T01:54:24.580Z"
+      "exportedAt": "2026-12-08T02:24:25.994Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-08T02:24:26.501Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-08T09:54:25.690+08:00"
+      "exportedAt": "2026-12-08T10:24:26.524+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 2,
-    "free": 7,
-    "total": 9,
+    "free": 0,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T01:54:24.580Z",
+    "updatedAt": "2026-12-08T02:24:25.994Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -211,10 +211,10 @@
       }
     ],
     "totals": {
-      "events": 39,
+      "events": 41,
       "confirmed": 26,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -230,6 +230,8 @@
       "43",
       "44",
       "45",
+      "46",
+      "47",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -260,7 +262,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-08T09:54:25.690+08:00",
+    "updatedAt": "2026-12-08T10:24:26.524+08:00",
     "top": [
       {
         "title": "天翼AI开放平台免费领星辰Xing4.1-Preview 10亿Tokens资源包",
@@ -1433,6 +1435,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T01:54:24.580Z"
+    "freshestAt": "2026-12-08T02:24:25.994Z"
   }
 }
