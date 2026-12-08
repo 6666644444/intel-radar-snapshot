@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T23:55:07+08:00",
+  "generatedAt": "2026-12-09T00:24:53+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T15:54:26.661Z"
+      "exportedAt": "2026-12-08T16:24:30.725Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-08T16:24:31.530Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-08T23:54:27.961+08:00"
+      "exportedAt": "2026-12-09T00:24:32.113+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 9,
     "reset": 0,
-    "free": 8,
-    "total": 8,
+    "free": 0,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T15:54:26.661Z",
+    "updatedAt": "2026-12-08T16:24:30.725Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 111,
-      "scored": 31,
+      "platforms": 120,
+      "scored": 29,
       "purchasable": 4,
-      "pending": 116
+      "pending": 125
     },
     "allIds": [
       "api-4router",
@@ -80,6 +80,7 @@
       "api-aiide",
       "api-ailink",
       "api-aimyria",
+      "api-aliapi",
       "api-api-快连",
       "api-apimaster",
       "api-apinebula",
@@ -95,6 +96,7 @@
       "api-code2ai-codex",
       "api-codexzh",
       "api-codimixa",
+      "api-codingpass",
       "api-cooper-api",
       "api-corecode",
       "api-crazyrouter",
@@ -102,6 +104,7 @@
       "api-cun-ai",
       "api-dmxapi",
       "api-eirouter-ai",
+      "api-emoai",
       "api-flashcoding",
       "api-fluxlane",
       "api-fluxo",
@@ -119,6 +122,7 @@
       "api-modelflare",
       "api-mytoken-api",
       "api-newcodex",
+      "api-nexotoken",
       "api-noonoo-ai",
       "api-novamodelhub",
       "api-ohmygpt",
@@ -128,6 +132,7 @@
       "api-openrouter",
       "api-opusvip",
       "api-orbis",
+      "api-orbit1-lat",
       "api-packycode",
       "api-patewayai",
       "api-pockyt-shop",
@@ -141,6 +146,7 @@
       "api-sidrune-ai",
       "api-sssaicode",
       "api-sudocode",
+      "api-swiftrelay",
       "api-teamorouter",
       "api-token2u",
       "api-tokenmix",
@@ -163,8 +169,10 @@
       "api-zenmux",
       "api-zivv",
       "api-znb-ai",
+      "api-云梦",
       "api-云渡",
       "api-克劳德",
+      "api-北辰-api",
       "api-可乐ai",
       "api-天枢",
       "api-夯炸了ai",
@@ -179,6 +187,7 @@
       "api-皮卡丘token商店",
       "api-维塔斯-ai",
       "api-蜂巢api",
+      "api-超稳",
       "api-速蹬",
       "api-酷站ai"
     ]
@@ -215,8 +224,8 @@
     "totals": {
       "events": 50,
       "confirmed": 28,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -273,7 +282,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-08T23:54:27.961+08:00",
+    "updatedAt": "2026-12-09T00:24:32.113+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -318,12 +327,12 @@
     ],
     "totals": {
       "offers": 1168,
-      "active": 325,
+      "active": 316,
       "verified": 57,
       "unverified": 771,
       "expired": 40,
       "queue": 469,
-      "expiredExcluded": 1
+      "expiredExcluded": 10
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1498,6 +1507,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T15:54:26.661Z"
+    "freshestAt": "2026-12-08T16:24:30.725Z"
   }
 }
