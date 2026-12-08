@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T23:24:48+08:00",
+  "generatedAt": "2026-12-08T23:55:07+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T15:24:24.089Z"
+      "exportedAt": "2026-12-08T15:54:26.661Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-08T23:24:25.176+08:00"
+      "exportedAt": "2026-12-08T23:54:27.961+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T15:24:24.089Z",
+    "updatedAt": "2026-12-08T15:54:26.661Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -273,7 +273,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-08T23:24:25.176+08:00",
+    "updatedAt": "2026-12-08T23:54:27.961+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -317,13 +317,13 @@
       }
     ],
     "totals": {
-      "offers": 1160,
-      "active": 315,
+      "offers": 1168,
+      "active": 325,
       "verified": 57,
-      "unverified": 772,
+      "unverified": 771,
       "expired": 40,
       "queue": 469,
-      "expiredExcluded": 0
+      "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -643,6 +643,7 @@
       "cursor-xian-kan-ni-shi-na-lei-zhang-hu",
       "cutout-9-free-2026-12",
       "d-id-zeng-song-12-ge-ji-fen-mei-ge-3-fen-zhong",
+      "dahl-inference-100m-20261208",
       "databricks-mian-fei-shi-yong-zui-gao-400-databricks-400-mei-yuan",
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
@@ -671,6 +672,7 @@
       "doubao-1000-credits-20261205",
       "doubao-gongzuo-ruzhili-1000",
       "doubao-pc-30d",
+      "doubao-teacher-6m-20261208",
       "doubao-teacher-6mo-2026-12",
       "doubao-teacher-6mo-20261207",
       "doubao-work-1000-credits-20261213",
@@ -931,6 +933,7 @@
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "invisible-friend-ios-free-20261206",
       "ios-apps-just-went-free-rfs-20261208",
+      "ios-free-100-apps-20261208",
       "ios-free-20261205",
       "ios-free-20261207-batch",
       "ios-free-3-apps-smzdm-20261208",
@@ -1028,10 +1031,12 @@
       "manus-mexico-app-of-the-day-100k-20261205",
       "maritaca-ai-s5-free-xian-shi-mian-fei-maritaca-ai-s5-free-xian",
       "marscode-zi-jie-marscode-2025-nian",
+      "maxlayer-100-20261208",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "mem0-hobby-dang-ai-ji-yi-ceng-api-mem0-hobby-dang-1-wan-ci",
       "meoo-newuser-5000",
+      "merry-shipmas-100-openai-20261208",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
@@ -1106,6 +1111,7 @@
       "openai-chatgpt-team-wang-ye-duan-yi-ge-yue-gpt",
       "openai-codex-da-xue-sheng-ji-hua-mei-openai-codex-da-xue-sheng",
       "openai-codex-xue-sheng-fu-li-ling-100-2500credits",
+      "openai-oss-maintainer-pro-20261208",
       "opencode-free-models",
       "opencode-zen-mian-fei-mo-xing-opencode-zen-mo-xing",
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
@@ -1168,6 +1174,7 @@
       "qoder-cn-newbie-giftcard-2026-12",
       "qoder-dev-pass-ultra-oss",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
+      "qoder-minimax-m4-free-20261208",
       "qoder-newuser-300",
       "qoder-research-20k-20261205",
       "qoder-research-plan",
@@ -1286,6 +1293,7 @@
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
+      "teleai-10b-token-20261208",
       "teleai-xing41-10b-20261205",
       "teleai-xing41-10b-20261207",
       "teleai-xing41-10b-tokens-20261208",
@@ -1490,6 +1498,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T15:24:24.089Z"
+    "freshestAt": "2026-12-08T15:54:26.661Z"
   }
 }
