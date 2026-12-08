@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T05:24:41+08:00",
+  "generatedAt": "2026-12-09T05:54:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T21:24:23.840Z"
+      "exportedAt": "2026-12-08T21:54:23.855Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T05:24:25.239+08:00"
+      "exportedAt": "2026-12-09T05:54:25.373+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T21:24:23.840Z",
+    "updatedAt": "2026-12-08T21:54:23.855Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -289,7 +289,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T05:24:25.239+08:00",
+    "updatedAt": "2026-12-09T05:54:25.373+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -333,8 +333,8 @@
       }
     ],
     "totals": {
-      "offers": 1196,
-      "active": 340,
+      "offers": 1204,
+      "active": 345,
       "verified": 57,
       "unverified": 776,
       "expired": 44,
@@ -642,6 +642,7 @@
       "claude-for-oss-6m-ultra-20261206",
       "claude-for-startups-20261205",
       "claude-free-wang-ye-app-shi-yong-yue-mei-5-5-xiao-shi-claude",
+      "claude-full-usage-reset-2026-12-10",
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
       "claude-usage-reset-20261211",
@@ -692,6 +693,7 @@
       "devin-indie-game-dev-1337",
       "devin-indie-game-devs-20261206",
       "devin-startups-15k-20261205",
+      "devin-swe-2-1-free-2026-12-09",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
       "devv-ai-dang-an-yue-fa-fang-ji-fen-ji",
@@ -704,10 +706,12 @@
       "doubao-1000-credits-20261205",
       "doubao-gongzuo-ruzhili-1000",
       "doubao-pc-30d",
+      "doubao-teacher-6-months-2026-12-08",
       "doubao-teacher-6m-20261208",
       "doubao-teacher-6mo-2026-12",
       "doubao-teacher-6mo-20261207",
       "doubao-work-1000-credits-20261213",
+      "doubao-work-entry-gift-2026-12-13",
       "doubao-work-gift-1000-20261208",
       "doubao-work-onboarding",
       "doubao-work-onboarding-1000-20261213",
@@ -857,6 +861,7 @@
       "github-copilot-free",
       "github-models-yong-liang-an-mo-xing-fen-dang-xian-150-ci-gpt-4",
       "github-student-pack",
+      "gladia-50-eur-stt-2026-12-08",
       "gladia-50eur",
       "gladia-yu-yin-zhuan-xie-zhu-ce-zeng-zhu-ce-ji-huo-yi-ci-xing-50",
       "glary-utilities-pro-1year-free-20270108",
@@ -1208,6 +1213,7 @@
       "qoder-cn-newbie-giftcard-2026-12",
       "qoder-dev-pass-ultra-oss",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
+      "qoder-minimax-m4-free-2026-12-12",
       "qoder-minimax-m4-free-20261208",
       "qoder-minimax-m4-free-5d-20261209",
       "qoder-newuser-300",
@@ -1328,11 +1334,13 @@
       "switched-cloud-free-vps-20261205",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
       "synthmaster-2-free-20261214",
+      "synthmaster-2-free-week-2026-12-14",
       "synthmaster-2-ipad-free-20261207",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
       "teleai-10b-token-20261208",
+      "teleai-xing-10b-tokens-2026-12-15",
       "teleai-xing41-10b-20261205",
       "teleai-xing41-10b-20261207",
       "teleai-xing41-10b-tokens-20261208",
@@ -1542,6 +1550,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T21:24:23.840Z"
+    "freshestAt": "2026-12-08T21:54:23.855Z"
   }
 }
