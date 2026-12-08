@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T07:55:16+08:00",
+  "generatedAt": "2026-12-08T08:25:00+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-07T23:54:26.948Z"
+      "exportedAt": "2026-12-08T00:24:28.395Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-08T00:24:28.925Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-08T07:54:28.862+08:00"
+      "exportedAt": "2026-12-08T08:24:30.069+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 12,
-    "total": 12,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-07T23:54:26.948Z",
+    "updatedAt": "2026-12-08T00:24:28.395Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 109,
       "scored": 37,
       "purchasable": 4,
-      "pending": 111
+      "pending": 113
     },
     "allIds": [
       "api-4router",
@@ -213,8 +213,8 @@
     "totals": {
       "events": 37,
       "confirmed": 25,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -258,7 +258,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-08T07:54:28.862+08:00",
+    "updatedAt": "2026-12-08T08:24:30.069+08:00",
     "top": [
       {
         "title": "天翼AI开放平台免费领星辰Xing4.1-Preview 10亿Tokens资源包",
@@ -306,9 +306,9 @@
       "active": 300,
       "verified": 57,
       "unverified": 747,
-      "expired": 33,
+      "expired": 39,
       "queue": 466,
-      "expiredExcluded": 4
+      "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1424,6 +1424,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-07T23:54:26.948Z"
+    "freshestAt": "2026-12-08T00:24:28.395Z"
   }
 }
