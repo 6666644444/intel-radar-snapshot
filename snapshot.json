@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T03:55:03+08:00",
+  "generatedAt": "2026-12-09T04:24:51+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T19:54:22.317Z"
+      "exportedAt": "2026-12-08T20:24:28.883Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-08T19:54:22.898Z"
+      "exportedAt": "2026-12-08T20:24:29.608Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T03:54:24.132+08:00"
+      "exportedAt": "2026-12-09T04:24:30.107+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 3,
     "reset": 0,
-    "free": 15,
-    "total": 15,
+    "free": 0,
+    "total": 3,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T19:54:22.317Z",
+    "updatedAt": "2026-12-08T20:24:28.883Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -59,15 +59,15 @@
         "id": "api-v-api",
         "name": "V-API",
         "score": 58,
-        "url": "https://api.gpt.ge",
+        "url": "https://gpt.ge/en",
         "basis": "微信支付 + 发票 + 退款条款齐全，运营满三年，14 个分组倍率与 580 个模型倍率全公开。注意：自建状态页 Cla"
       }
     ],
     "totals": {
-      "platforms": 120,
-      "scored": 29,
+      "platforms": 123,
+      "scored": 25,
       "purchasable": 4,
-      "pending": 125
+      "pending": 128
     },
     "allIds": [
       "api-4router",
@@ -86,6 +86,7 @@
       "api-apinebula",
       "api-apione",
       "api-bestrelay",
+      "api-bmcca",
       "api-boxying",
       "api-buzz",
       "api-bytecat",
@@ -142,6 +143,7 @@
       "api-relaynest",
       "api-relayswitch",
       "api-rightcode",
+      "api-routemux-com",
       "api-runapi",
       "api-sidrune-ai",
       "api-sssaicode",
@@ -152,6 +154,7 @@
       "api-tokenmix",
       "api-tokenpapa",
       "api-tokensmind",
+      "api-toolcode-cc",
       "api-topapi-io",
       "api-uu-api",
       "api-v-api",
@@ -286,7 +289,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T03:54:24.132+08:00",
+    "updatedAt": "2026-12-09T04:24:30.107+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -1539,6 +1542,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T19:54:22.317Z"
+    "freshestAt": "2026-12-08T20:24:28.883Z"
   }
 }
