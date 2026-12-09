@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T03:58:11+08:00",
+  "generatedAt": "2026-12-10T04:25:05+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T19:56:56.171Z"
+      "exportedAt": "2026-12-09T20:24:25.560Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T03:57:54.785+08:00"
+      "exportedAt": "2026-12-10T04:24:27.387+08:00"
     }
   },
   "spaces": {
@@ -32,20 +32,20 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 3,
-    "free": 12,
-    "total": 15,
+    "reset": 1,
+    "free": 0,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T19:56:56.171Z",
+    "updatedAt": "2026-12-09T20:24:25.560Z",
     "top": [
       {
         "id": "api-modelflare",
         "name": "Modelflare",
         "score": 63,
-        "url": "https://modelflare.dev",
+        "url": "https://modelflare.dev/pricing",
         "basis": "探针一致性 99.9%（689/690）；支付五通道含支付宝/微信；Havenbyte LLC 主体、24h 退款；已执"
       },
       {
@@ -59,15 +59,15 @@
         "id": "api-v-api",
         "name": "V-API",
         "score": 58,
-        "url": "https://v-api.de5.net",
+        "url": "https://api.v3.cm/",
         "basis": "微信支付 + 发票 + 退款条款齐全，运营满三年，14 个分组倍率与 580 个模型倍率全公开。注意：自建状态页 Cla"
       }
     ],
     "totals": {
       "platforms": 133,
-      "scored": 28,
+      "scored": 25,
       "purchasable": 4,
-      "pending": 144
+      "pending": 148
     },
     "allIds": [
       "api-108-186-180-92",
@@ -235,7 +235,7 @@
       }
     ],
     "totals": {
-      "events": 67,
+      "events": 68,
       "confirmed": 33,
       "pending": null,
       "products": null
@@ -282,6 +282,7 @@
       "71",
       "72",
       "73",
+      "74",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -312,7 +313,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T03:57:54.785+08:00",
+    "updatedAt": "2026-12-10T04:24:27.387+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -1699,6 +1700,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T19:56:56.171Z"
+    "freshestAt": "2026-12-09T20:24:25.560Z"
   }
 }
