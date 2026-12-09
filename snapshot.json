@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T07:24:45+08:00",
+  "generatedAt": "2026-12-10T07:54:38+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T23:24:25.860Z"
+      "exportedAt": "2026-12-09T23:54:24.982Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T07:24:26.361+08:00"
+      "exportedAt": "2026-12-10T07:54:26.414+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T23:24:25.860Z",
+    "updatedAt": "2026-12-09T23:54:24.982Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -314,7 +314,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T07:24:26.361+08:00",
+    "updatedAt": "2026-12-10T07:54:26.414+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -358,13 +358,13 @@
       }
     ],
     "totals": {
-      "offers": 1347,
-      "active": 415,
+      "offers": 1360,
+      "active": 419,
       "verified": 57,
-      "unverified": 814,
+      "unverified": 822,
       "expired": 59,
       "queue": 472,
-      "expiredExcluded": 5
+      "expiredExcluded": 6
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -629,6 +629,7 @@
       "baidu-aistudio-llm-api-1m",
       "baidu-miaoda-points",
       "baidu-qianfan-newuser",
+      "baidu-qianfan-realname-20yuan-coupon-20261210",
       "bailian-student-300-20261209",
       "base44-mian-fei-dang-mei-yue-25-tiao-base44-dang",
       "baseten-zhu-ce-zeng-jin-xin-jian-workspace-yi-ci-xing-huo-zeng",
@@ -670,6 +671,7 @@
       "chatanywhere-gpt-api-free-github-mian-fei-zhong-chatanywhere",
       "chatflowsai-opus-daily-cdk-20261208",
       "chatgpt-2026-08-06-guan-fang-gong-gao-dang-gpt",
+      "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
       "chatgpt-business-plugin-credits-20261209",
       "chatgpt-codex-reset-card",
@@ -763,6 +765,7 @@
       "dou-bao-ai-xue-deng-lu-ji-ke-shi-yong-ju-ti",
       "dou-bao-zi-jie-tiao-dong-dou-bao",
       "doubao-1000-credits-20261205",
+      "doubao-desktop-checkin-200-daily-20261210",
       "doubao-gongzuo-ruzhili-1000",
       "doubao-pc-30d",
       "doubao-teacher-6-months-2026-12-08",
@@ -951,6 +954,7 @@
       "google-ai-studio-gemini-api-google-ai-studio-1500-ci-gemini",
       "google-ai-ultra-tw",
       "google-antigravity-free",
+      "google-cloud-gemini-express-mode-90d-20261210",
       "google-cloud-natural-language-api-mei-yue-mian-google-cloud",
       "google-cloud-speech-to-text-mei-yue-mian-google-cloud-speech-to",
       "google-cloud-text-to-speech-mei-yue-mian-google-cloud-text-to",
@@ -1067,12 +1071,14 @@
       "ios-horizon-calendar-free",
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
+      "ios-paid-apps-gone-free-20261209",
       "ios-poca-pro-lifetime-free-20261209",
       "ios-pulsedrive-free-20261209",
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
       "ios-tripzip-free-20261209",
+      "ios-vector-z-free-099-20261210",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
       "ipv64-ddns",
@@ -1263,6 +1269,7 @@
       "oracle-always-free",
       "orcarouter-glm-5-4-economy-20261209",
       "otter-ai-ji-chu-ban-mian-fei-mei-otter-ai-ji-chu-ban-300-fen",
+      "outsystems-aws-cert-exam-draw-20261213",
       "ovhcloud-ai-endpoints-mian-zhu-ce-ni-ming-ovhcloud-ai-endpoints",
       "packet-ai-token-factory-free",
       "paddleocr-guan-wang-mian-fei-api-mei-ri-paddleocr-guan-wang-api",
@@ -1402,6 +1409,7 @@
       "scnet-daily-30m-tokens-20261208",
       "scnet-maas-10m-glm53-flash-20261207",
       "scnet-new-user-100m-token-20261231",
+      "scnet-newcomer-gpu-200-card-hours-20261210",
       "screen-slinger-pro-free-2026-12",
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
@@ -1435,6 +1443,7 @@
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
       "starship-troopers-free-weekend-20261205",
+      "steam-call-of-juarez-gunslinger-free-20261211",
       "steam-free-weekend-aaero2-20261205",
       "steam-free-weekend-aaero2-speed-freeks-20261207",
       "steam-free-weekend-across-the-obelisk-20261205",
@@ -1541,6 +1550,7 @@
       "tong-yi-qian-wen-kai-fa-zhe-ce-guan-fang-ming-ma-2025-nian",
       "tong-yi-ting-wu-90-tian-shi-ji-lu-48-xiao-shi-48-xiao-shi",
       "tong-yi-wan-xiang-a-li-yun-bai-lian-yue-50-zhang-50-zhang",
+      "toolstone-ssd-agent-se-free-1yr-20261210",
       "tothost-vps-trial",
       "trae-cn-minimax-m4-free-20261209",
       "trae-daily-checkin",
@@ -1608,6 +1618,7 @@
       "vmpal-free-forever-20261210",
       "vmpal-free-forever-mac-20261208",
       "vmpal-permanently-free-20261208",
+      "volcengine-ark-newuser-500k-per-model-20261210",
       "volcengine-viking-kb-30d",
       "voyage-ai-embedding-rerank-voyage-ai",
       "vpsfree-io-free-vps-20261205",
@@ -1706,6 +1717,8 @@
       "zhi-pu-qing-ying-ban-kai-fang-shi-yong-sheng-cheng-xu",
       "zhipu-autoclaw-2-2-0-upgrade-5000-points-2026-12",
       "zhipu-autoclaw-5000-credits-20261208",
+      "zhipu-autoclaw-xiaohongshu-1000-points-20261210",
+      "zhipu-zcode-newuser-5day-8m-daily-20261210",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
       "zoro-ai-trial-20261205",
       "zylora-free-tier-5-gpu-20261205",
@@ -1718,6 +1731,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T23:24:25.860Z"
+    "freshestAt": "2026-12-09T23:54:24.982Z"
   }
 }
