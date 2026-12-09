@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T13:24:38+08:00",
+  "generatedAt": "2026-12-09T13:54:40+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T05:24:25.726Z"
+      "exportedAt": "2026-12-09T05:54:27.088Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-09T05:54:27.689Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T13:24:27.248+08:00"
+      "exportedAt": "2026-12-09T13:54:28.897+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T05:24:25.726Z",
+    "updatedAt": "2026-12-09T05:54:27.088Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -235,8 +235,8 @@
     "totals": {
       "events": 62,
       "confirmed": 30,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -305,7 +305,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T13:24:27.248+08:00",
+    "updatedAt": "2026-12-09T13:54:28.897+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -349,10 +349,10 @@
       }
     ],
     "totals": {
-      "offers": 1236,
-      "active": 356,
-      "verified": 56,
-      "unverified": 784,
+      "offers": 1244,
+      "active": 359,
+      "verified": 57,
+      "unverified": 781,
       "expired": 52,
       "queue": 472,
       "expiredExcluded": 3
@@ -521,6 +521,7 @@
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alipay-free-1kwh-2026-12",
       "alipayhk-esim-5gb-2-2hkd-20261206",
+      "aliyun-bailian-70m-20261207",
       "aliyun-bailian-kb-720h",
       "aliyun-double12-free-tokens-20261230",
       "aliyun-ecs-free-trial-20261205",
@@ -745,6 +746,7 @@
       "doubao-work-onboarding",
       "doubao-work-onboarding-1000-20261213",
       "doubao-work-onboarding-1000-credit-2026-12",
+      "doubao-work-onboarding-20261130",
       "doubao-work-welcome-1000-20261213",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
       "drex-5usd",
@@ -1220,6 +1222,7 @@
       "pixverse-60-credits-zhi-hou-30-credits-60credits",
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
       "playground-mian-fei-dang-mei-3-xiao-shi-playground-dang-3-xiao",
+      "poca-pro-lifetime-ios-20261209",
       "poca-pro-lifetime-ios-free-20261209",
       "poe-guan-fang-wei-gong-bu-dang-de-ju-24-xiao-shi",
       "poe-mian-fei-mei-ri-ji-fen-yi-poe-mei-ri-ji-fen-gpt",
@@ -1238,6 +1241,7 @@
       "processon-zhang-hao-ke-bian-ji-de-wen-jian",
       "proton-pass-basic-free-team",
       "public-ai-inference-utility-xin-zhang-hao-2-mei-ge-xin-zhang",
+      "pulsedrive-ios-free-20261209",
       "puter-js-mian-fei-diao-yong-gpt-claude-puter-js-gpt",
       "qdrant-cloud-mian-fei-ji-qun-xiang-liang-qdrant-cloud-ji-qun-1gb",
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
@@ -1428,6 +1432,7 @@
       "teng-xun-yun-zhi-neng-ti-kai-fa-teng-xun-yun-guan-fang-ji-fei",
       "tian-yi-yun-ke-yan-zhu-shou-mian-tian-yi-yun-ke-yan-zhu-shou",
       "tian-yi-yun-pan-ai-huang-jin-bo-tian-yi-yun-pan-huang-jin-bo",
+      "tianyi-ai-10b-202612",
       "tianyi-xing41-10b",
       "tinyfish-student-35-20261205",
       "tl-dv-mian-fei-dang-hui-yi-lu-tl-dv-dang-0-mei-yuan",
@@ -1483,6 +1488,7 @@
       "vercel-fish-audio-free-2026-12-31",
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "verizon-google-ai-pro-6mo-20261207",
+      "videoproc-advent-2026",
       "videoproc-advent-27-apps-20261209",
       "videoproc-advent-calendar-2026",
       "videoproc-christmas-27-giveaway-20261205",
@@ -1515,12 +1521,14 @@
       "wen-xin-yi-yan-bai-du-wen-xin-yi-yan",
       "windsurf-dang-25-ge-prompt-credits-tab-bu-quan-25credits",
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
+      "winxdvd-christmas-2026",
       "winxdvd-christmas-2026-22-free",
       "winxdvd-christmas-22-apps-20261207",
       "winxdvd-christmas-22-apps-20261209",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
+      "wiro-student-200-202612",
       "wise-care-365-pro-lifetime-winningpc-20261207",
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-hasleo-wintousb-20261205",
@@ -1598,6 +1606,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T05:24:25.726Z"
+    "freshestAt": "2026-12-09T05:54:27.088Z"
   }
 }
