@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T17:24:51+08:00",
+  "generatedAt": "2026-12-09T17:55:00+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T09:24:25.264Z"
+      "exportedAt": "2026-12-09T09:54:29.002Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-09T09:24:24.644Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T17:24:26.165+08:00"
+      "exportedAt": "2026-12-09T17:54:29.440+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 16,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T09:24:25.264Z",
+    "updatedAt": "2026-12-09T09:54:29.002Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -234,10 +234,10 @@
       }
     ],
     "totals": {
-      "events": 62,
-      "confirmed": 30,
-      "pending": 14,
-      "products": 20
+      "events": 63,
+      "confirmed": 31,
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -276,6 +276,7 @@
       "66",
       "67",
       "68",
+      "69",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -306,7 +307,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T17:24:26.165+08:00",
+    "updatedAt": "2026-12-09T17:54:29.440+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -350,8 +351,8 @@
       }
     ],
     "totals": {
-      "offers": 1259,
-      "active": 367,
+      "offers": 1274,
+      "active": 363,
       "verified": 57,
       "unverified": 788,
       "expired": 54,
@@ -421,7 +422,6 @@
       "1239",
       "1240",
       "1290",
-      "1291",
       "1292",
       "1293",
       "1294",
@@ -700,9 +700,11 @@
       "contextual-ai-rag-zhi-neng-ti-ping-tai-on-demand-dang-ye-mian",
       "continue-apache-2-0-kai-yuan-vs-code-jetbrains-mistral",
       "coursera-google-ai-pro",
+      "coze-daily-120-credits-20261215",
       "coze-daily-120-points-20261215",
       "coze-daily-120-points-dec15",
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
+      "ctyun-ai-10b-tokens-20261215",
       "ctyun-research-gpu-7d",
       "cursor-hobby-tab-bu-quan-shao-liang-agent-qing-qiu",
       "cursor-xian-kan-ni-shi-na-lei-zhang-hu",
@@ -734,6 +736,7 @@
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
       "docker-sandboxes-250-sha-xiang-suan-li",
+      "donemax-recorder-mac-lifetime-20261212",
       "dots3-note-free",
       "dou-bao-ai-xue-deng-lu-ji-ke-shi-yong-ju-ti",
       "dou-bao-zi-jie-tiao-dong-dou-bao",
@@ -744,6 +747,7 @@
       "doubao-teacher-6m-20261208",
       "doubao-teacher-6mo-2026-12",
       "doubao-teacher-6mo-20261207",
+      "doubao-teacher-6months-20261208",
       "doubao-work-1000-credits-20261213",
       "doubao-work-entry-gift-2026-12-13",
       "doubao-work-gift-1000-20261130",
@@ -891,6 +895,7 @@
       "gemini-cli-free",
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
       "gemini-decisions-api-free-tier-20261208",
+      "gemini-nano-banana-3-free-20261209",
       "genspark-ban-mei-ri-100-200-credits-he-xin-200credits",
       "german-advent-calendar-door-7-20261207",
       "gigsky-visa-free-esim-20261208",
@@ -1028,9 +1033,11 @@
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
       "ios-poca-pro-lifetime-free-20261209",
+      "ios-pulsedrive-free-20261209",
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
+      "ios-tripzip-free-20261209",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
       "ipv64-ddns",
@@ -1109,6 +1116,7 @@
       "magicshot-free-ai-tools-20261209",
       "manus-1000-300",
       "manus-free-plan-300-daily-20261206",
+      "manus-hk-100k-credits-20261210",
       "manus-hk-100k-points-20261210",
       "manus-mexico-app-of-day-100k-credits-20261206",
       "manus-mexico-app-of-the-day-100k-20261205",
@@ -1259,6 +1267,7 @@
       "qianwen-office-ecommerce",
       "qiniu-conatus-daily",
       "qiniu-conatus-daily-100m-20261208",
+      "qiniu-conatus-daily-100m-20261231",
       "qiniu-conatus-daily100m-20261205",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
@@ -1269,6 +1278,7 @@
       "qoder-minimax-m4-free-2026-12-12",
       "qoder-minimax-m4-free-20261208",
       "qoder-minimax-m4-free-5d-20261209",
+      "qoder-minimax-m4-free-5days-20261212",
       "qoder-newuser-300",
       "qoder-research-20k-20261205",
       "qoder-research-plan",
@@ -1379,6 +1389,7 @@
       "stepfun-step-code-step5-free",
       "stepfun-step-code-step5-free-20261208",
       "stepfun-step5-free-2w-20261209",
+      "stepfun-step5-opencode-free-20261208",
       "streamlake-wanqing-20",
       "subq-15-free-api-first10000-20261206",
       "subq-savant-1-4-free-20261213",
@@ -1391,6 +1402,7 @@
       "supershot-pro-free-unlock-ios-2026-12",
       "supershot-zhang-jie-ping-pro-jie-suo-0-yuan",
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
+      "surething-500-credits-nocard-20261209",
       "switched-cloud-free-vps-20261205",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
       "synthmaster-2-free-20261214",
@@ -1420,6 +1432,7 @@
       "tencent-lighthouse-workbuddy-1m-20261208",
       "tencent-lighthouse-workbuddy-20261205",
       "tencent-lighthouse-workbuddy-free-1mo-2026-12",
+      "tencent-lighthouse-workbuddy-free-1month-20261231",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
@@ -1470,6 +1483,7 @@
       "trae-minimax-m4-new-user-20261206",
       "trae-minimax-m4-new-user-free-2026-12",
       "trae-minimax-m4-new-user-free-20261206",
+      "trae-minimax-m4-newuser-free-20261209",
       "trae-newuser-1500",
       "trae-zi-jie-tiao-dong-trae-000-ci",
       "trickle-mian-fei-dang-ai-jian-zhan-yu-trickle-dang-70credits",
@@ -1544,7 +1558,9 @@
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
+      "winxvideo-ai-v35-lifetime-20261231",
       "wiro-student-200-202612",
+      "wiro-student-200usd-20261208",
       "wise-care-365-pro-lifetime-winningpc-20261207",
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-hasleo-wintousb-20261205",
@@ -1622,6 +1638,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T09:24:25.264Z"
+    "freshestAt": "2026-12-09T09:54:29.002Z"
   }
 }
