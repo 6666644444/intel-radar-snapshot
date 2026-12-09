@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T03:24:59+08:00",
+  "generatedAt": "2026-12-10T03:58:11+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T19:24:30.509Z"
+      "exportedAt": "2026-12-09T19:56:56.171Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-09T19:24:31.136Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T03:24:32.380+08:00"
+      "exportedAt": "2026-12-10T03:57:54.785+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 3,
+    "free": 12,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T19:24:30.509Z",
+    "updatedAt": "2026-12-09T19:56:56.171Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -226,19 +226,19 @@
         "sourceUrl": "https://x.com/thsottiaux/status/2128395632465576043"
       },
       {
-        "id": "reset-2026-12-02-codex-global",
-        "title": "ChatGPT/Codex 全局重置完成，Tibo 同时预告次日 EOD 前再重置",
+        "id": "73",
+        "title": "OpenAI 12月2日全球统一重置 ChatGPT 与 Codex 用量额度",
         "grade": "A",
-        "occurredAt": "2026-12-02T04:44:00.000Z",
-        "product": "ChatGPT / Codex",
-        "sourceUrl": "https://codex-resets.com/"
+        "occurredAt": "2026-12-03T00:00:00.000Z",
+        "product": "ChatGPT、Codex",
+        "sourceUrl": "https://alfw.ai/article/openai-global-reset-dec-2-shared-pool/"
       }
     ],
     "totals": {
-      "events": 64,
-      "confirmed": 32,
-      "pending": 14,
-      "products": 20
+      "events": 67,
+      "confirmed": 33,
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -279,6 +279,9 @@
       "68",
       "69",
       "70",
+      "71",
+      "72",
+      "73",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -309,7 +312,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T03:24:32.380+08:00",
+    "updatedAt": "2026-12-10T03:57:54.785+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -353,10 +356,10 @@
       }
     ],
     "totals": {
-      "offers": 1318,
-      "active": 402,
+      "offers": 1330,
+      "active": 400,
       "verified": 57,
-      "unverified": 799,
+      "unverified": 813,
       "expired": 59,
       "queue": 472,
       "expiredExcluded": 5
@@ -669,6 +672,7 @@
       "chatgpt-enterprise-dots-trial-20261205",
       "chatgpt-free-wang-ye-app-shi-yong-2026-08-06-gpt",
       "chatgpt-plus-1m-free",
+      "chatgpt-plus-first-month-0-dec2026",
       "chatgpt-plus-first-month-0-targeted-20261209",
       "chatgpt-pro-first-month-20-20261208",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
@@ -685,6 +689,7 @@
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
       "claude-usage-reset-20261211",
+      "claude-usage-reset-dec2026",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
       "cloudbase-wechat-growth-plan-20261206",
@@ -749,6 +754,7 @@
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
       "docker-sandboxes-250-sha-xiang-suan-li",
       "donemax-recorder-mac-lifetime-20261212",
+      "donemax-recorder-mac-lifetime-dec2026",
       "dots3-note-free",
       "dou-bao-ai-xue-deng-lu-ji-ke-shi-yong-ju-ti",
       "dou-bao-zi-jie-tiao-dong-dou-bao",
@@ -934,6 +940,7 @@
       "gog-overclocked-a-history-of-violence",
       "google-ai-hidden-trial-offerid-20261209",
       "google-ai-pro-cloudshell-bypass",
+      "google-ai-pro-plus-hidden-offerid-dec2026",
       "google-ai-pro-student-us",
       "google-ai-pro-tr-3305788",
       "google-ai-studio-gemini-api-google-ai-studio-1500-ci-gemini",
@@ -1048,6 +1055,7 @@
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
       "ios-free-cn-3-apps-20261206",
+      "ios-free-dec9-2026-batch",
       "ios-free-percentage-calculator-20261205",
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
@@ -1140,6 +1148,7 @@
       "manus-1000-300",
       "manus-free-plan-300-daily-20261206",
       "manus-hk-100k-credits-20261210",
+      "manus-hk-100k-dec2026",
       "manus-hk-100k-points-20261210",
       "manus-mexico-app-of-day-100k-credits-20261206",
       "manus-mexico-app-of-the-day-100k-20261205",
@@ -1175,6 +1184,7 @@
       "mlh-open-source-week-x-premium-1mo-20261206",
       "mlh-x-premium-1m-20261208",
       "mlh-x-premium-1mo-20261210",
+      "mlh-x-premium-1month-dec2026",
       "mlh-x-premium-free-20261208",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
@@ -1356,6 +1366,7 @@
       "runable-1500-credits-daily-free-20261206",
       "runable-1500-credits-daily-nocard-20261206",
       "runable-1500-daily-2026-12",
+      "runable-1500-daily-dec2026",
       "runable-daily-1500-20261205",
       "runable-daily-1500-credits-20261206",
       "runable-daily-1500-credits-20261207",
@@ -1419,6 +1430,7 @@
       "steam-free-weekend-speed-freeks-20261205",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
       "step5-opencode-free-20261208",
+      "step5-opencode-free-dec2026",
       "stepfun-step-code-step5-free",
       "stepfun-step-code-step5-free-20261208",
       "stepfun-step5-free-2w-20261209",
@@ -1429,6 +1441,7 @@
       "subq-savant-1-4-free-20261213",
       "subq-savant-14-free-20261209",
       "subq-savant-14-free-20261213",
+      "subq-savant-14-free-dec2026",
       "subq-savant-15-usd-newuser-20261205",
       "suno-dang-shua-xin-50-ji-fen-guan-fang-50-ji-fen",
       "suno-mian-fei-dang-mei-ri-50-credits-suno-dang-50credits",
@@ -1470,6 +1483,7 @@
       "tencent-lighthouse-workbuddy-20261205",
       "tencent-lighthouse-workbuddy-free-1mo-2026-12",
       "tencent-lighthouse-workbuddy-free-1month-20261231",
+      "tencent-openclaw-1month-dec2026",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
@@ -1524,6 +1538,7 @@
       "trae-minimax-m4-new-user-20261206",
       "trae-minimax-m4-new-user-free-2026-12",
       "trae-minimax-m4-new-user-free-20261206",
+      "trae-minimax-m4-newuser-dec2026",
       "trae-minimax-m4-newuser-free-20261209",
       "trae-newuser-1500",
       "trae-zi-jie-tiao-dong-trae-000-ci",
@@ -1684,6 +1699,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T19:24:30.509Z"
+    "freshestAt": "2026-12-09T19:56:56.171Z"
   }
 }
