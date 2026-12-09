@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T19:24:43+08:00",
+  "generatedAt": "2026-12-09T19:54:38+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T11:24:23.471Z"
+      "exportedAt": "2026-12-09T11:54:22.480Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-09T11:24:24.495Z"
+      "exportedAt": "2026-12-09T11:54:23.170Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T19:24:24.993+08:00"
+      "exportedAt": "2026-12-09T19:54:24.013+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 4,
+    "total": 4,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T11:24:23.471Z",
+    "updatedAt": "2026-12-09T11:54:22.480Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -307,7 +307,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T19:24:24.993+08:00",
+    "updatedAt": "2026-12-09T19:54:24.013+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -351,10 +351,10 @@
       }
     ],
     "totals": {
-      "offers": 1274,
-      "active": 363,
+      "offers": 1278,
+      "active": 376,
       "verified": 57,
-      "unverified": 788,
+      "unverified": 787,
       "expired": 54,
       "queue": 472,
       "expiredExcluded": 1
@@ -748,6 +748,7 @@
       "doubao-teacher-6mo-2026-12",
       "doubao-teacher-6mo-20261207",
       "doubao-teacher-6months-20261208",
+      "doubao-teacher-6months-20270131",
       "doubao-work-1000-credits-20261213",
       "doubao-work-entry-gift-2026-12-13",
       "doubao-work-gift-1000-20261130",
@@ -1008,6 +1009,7 @@
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
       "inception-mercury-100m-20261207",
       "inception-mercury-100m-tokens-20261228",
+      "inception-mercury-2-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
       "infinall-fable-5-2-1000-credits-20261206",
@@ -1390,6 +1392,7 @@
       "stepfun-step-code-step5-free-20261208",
       "stepfun-step5-free-2w-20261209",
       "stepfun-step5-opencode-free-20261208",
+      "stepfun-step5-opencode-free-20261222",
       "streamlake-wanqing-20",
       "subq-15-free-api-first10000-20261206",
       "subq-savant-1-4-free-20261213",
@@ -1473,6 +1476,7 @@
       "tong-yi-ting-wu-90-tian-shi-ji-lu-48-xiao-shi-48-xiao-shi",
       "tong-yi-wan-xiang-a-li-yun-bai-lian-yue-50-zhang-50-zhang",
       "tothost-vps-trial",
+      "trae-cn-minimax-m4-free-20261209",
       "trae-daily-checkin",
       "trae-invite-500",
       "trae-kuka-t-free",
@@ -1638,6 +1642,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T11:24:23.471Z"
+    "freshestAt": "2026-12-09T11:54:22.480Z"
   }
 }
