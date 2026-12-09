@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T21:25:00+08:00",
+  "generatedAt": "2026-12-09T21:55:00+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T13:24:30.437Z"
+      "exportedAt": "2026-12-09T13:54:24.843Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-09T13:24:31.148Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T21:24:32.403+08:00"
+      "exportedAt": "2026-12-09T21:54:25.892+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 20,
+    "total": 20,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T13:24:30.437Z",
+    "updatedAt": "2026-12-09T13:54:24.843Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -236,8 +236,8 @@
     "totals": {
       "events": 63,
       "confirmed": 31,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -307,7 +307,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T21:24:32.403+08:00",
+    "updatedAt": "2026-12-09T21:54:25.892+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -351,10 +351,10 @@
       }
     ],
     "totals": {
-      "offers": 1278,
-      "active": 376,
+      "offers": 1298,
+      "active": 384,
       "verified": 57,
-      "unverified": 787,
+      "unverified": 799,
       "expired": 55,
       "queue": 472,
       "expiredExcluded": 1
@@ -570,6 +570,7 @@
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
+      "archil-holiday-hackathon-100-20261209",
       "arena-ai-50-starter",
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
@@ -627,6 +628,7 @@
       "bing-image-creator-xian-geng-ming-image-creator-bing-image",
       "bing-tu-xiang-chuang-zuo-guan-fang-bang-zhu-ye-kou-jing-15-15-ci",
       "binzzz-10-usd-promo-20261207",
+      "blaxel-200-free-credits-20261209",
       "blink-mian-fei-dang-ai-quan-zhan-ying-blink-dang-0-mei-yuan",
       "blueservers-she-hui-zhi-chi-ji-hua-tuan-1gb",
       "boc-15rmb-wechat-coupon-20261207",
@@ -663,6 +665,7 @@
       "chatgpt-enterprise-dots-trial-20261205",
       "chatgpt-free-wang-ye-app-shi-yong-2026-08-06-gpt",
       "chatgpt-plus-1m-free",
+      "chatgpt-plus-first-month-0-targeted-20261209",
       "chatgpt-pro-first-month-20-20261208",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
       "china-telecom-yearend-phone-credit-20261206",
@@ -716,6 +719,7 @@
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
       "daytona-xin-hao-song-200-suan-li",
+      "dearcc-ai-credits-25-20261209",
       "deepgram-zhu-ce-zeng-200-mian-fei-e-deepgram-zhu-ce-zeng-200",
       "deepinfra-tong-guo-hugging-face-inference-provider-jie-ru-10-yi",
       "deepl-api-developer-dang-yi-ci-xing-100-deepl-api-developer",
@@ -728,6 +732,7 @@
       "devin-for-startups-15000-credit-2026-12",
       "devin-indie-game-dev-1337",
       "devin-indie-game-devs-20261206",
+      "devin-red-team-free-scan-20261209",
       "devin-startups-15k-20261205",
       "devin-swe-2-1-free-2026-12-09",
       "devin-swe2-flash-medium",
@@ -787,6 +792,7 @@
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
       "exa-search-api-10m-promo-codes-20261205",
       "exa-search-api-xin-zhang-hao-song-20-mei-yuan-chu-20-mei-yuan",
+      "explorerfocus-2-2-9-gotd-20261209",
       "factory-droid-free-0",
       "fal-ai-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-mian-shen-qing",
       "fallout76-free-weekend-20261205",
@@ -797,6 +803,7 @@
       "figma-jiao-yu-ban-mian-fei-xue-sheng-figma-jiao-yu-ban",
       "figma-mian-fei-starter-ji-hua-han-figma-figma-starter-ji-hua",
       "figma-starter-dang-1-ge-tuan-dui-1-ge",
+      "finanzguru-plus-6m-gta6-20261209",
       "firecrawl-free-1000",
       "firecrawl-xue-sheng-ji-hua-ren-zheng-xue-firecrawl-xue-sheng-ji",
       "fireworks-ai-zhu-ce-zi-dong-huo-de-1-wu-100-wan-token",
@@ -891,6 +898,7 @@
       "gamma-xin-400-credits-400credits",
       "gao-ding-ai-zai-xian-she-ji-yu-bian-ji-gong",
       "gcp-300-trial",
+      "gcp-express-mode-gemini-90d-20261209",
       "ge-zhe-ppt-guan-fang-gong-gao-kou-jing-yong-jiu",
       "gemini-app-free-wang-ye-app-shi-yong-shen-du-si-gemini",
       "gemini-cli-free",
@@ -1075,6 +1083,7 @@
       "kiro-aws-kiro-xue-sheng-ban-1000-credits-1-nian-1000credits",
       "kiro-free-50",
       "kiro-mian-fei-dang-50-credits-han-claude-kiro-dang-50credits",
+      "kiro-pro-first-upgrade-100pct-20261209",
       "kiro-xue-sheng-ji-hua-ren-zheng-da-kiro-xue-sheng-ji-hua",
       "kiro-yong-jiu-dang-kiro-free-50-credits-yong-50credits-claude",
       "kombai-mian-fei-dang-mei-yue-300-credits-kombai-dang-300credits",
@@ -1203,6 +1212,7 @@
       "nvidia-nim-jia-ru-de-nvidia-developer-program-hou-ke-deepseek",
       "ocr-space-mian-fei-ocr-api-mei-yue-ocr-space-ocr-api-25000-ci",
       "ojingjing-12000-usd-codes-20261207",
+      "ola-cv-free-domain-1y-20261209",
       "ollama-wu-ren-he-e-du-gai-nian-mit",
       "openai-academic-researchers-50k",
       "openai-chatgpt-business-zhuang-cha-jian-song-gong-zuo-gpt",
@@ -1221,12 +1231,14 @@
       "opusclip-dang-60-fen-zhong-shi-pin-chu-li-60-fen-zhong",
       "opusclip-mian-fei-ban-mei-yue-60-ji-opusclip-ban-60-ji-fen",
       "oracle-always-free",
+      "orcarouter-glm-5-4-economy-20261209",
       "otter-ai-ji-chu-ban-mian-fei-mei-otter-ai-ji-chu-ban-300-fen",
       "ovhcloud-ai-endpoints-mian-zhu-ce-ni-ming-ovhcloud-ai-endpoints",
       "packet-ai-token-factory-free",
       "paddleocr-guan-wang-mian-fei-api-mei-ri-paddleocr-guan-wang-api",
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
       "pause-premium-free-december-20261206",
+      "peek-calendar-ios-free-20261209",
       "perplexity-free-api",
       "perplexity-orchestrator-flash-free-2026-12-15",
       "perplexity-orchestrator-flash-free-20261215",
@@ -1262,6 +1274,7 @@
       "proton-pass-basic-free-team",
       "public-ai-inference-utility-xin-zhang-hao-2-mei-ge-xin-zhang",
       "pulsedrive-ios-free-20261209",
+      "pureide-beta-60-credits-20261209",
       "puter-js-mian-fei-diao-yong-gpt-claude-puter-js-gpt",
       "qdrant-cloud-mian-fei-ji-qun-xiang-liang-qdrant-cloud-ji-qun-1gb",
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
@@ -1307,6 +1320,7 @@
       "replit-starter-dang-agent-yong-liang-wei-mei-ri",
       "requesty-200-requests-daily-20261208",
       "requesty-ai-wang-guan-mian-fei-ceng-requesty-200-ci-deepseek",
+      "resemble-builders-grant-30k-20261209",
       "retell-ai-yu-yin-agent-ping-tai-zhu-retell-ai-yu-yin-agent-ping",
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
@@ -1321,6 +1335,8 @@
       "riverside-mian-fei-ban-bo-ke-shi-pin-riverside-ban-2-xiao-shi",
       "roboflow-mian-fei-dang-ji-suan-ji-shi-roboflow-dang-10credits",
       "rocket-new-mian-fei-dang-20-ge-mian-rocket-new-dang",
+      "rookion-pro-sharewareonsale-20261209",
+      "royale-meridian-esim-1gb-20261209",
       "rrkg-free-domain-3-20261207",
       "runable-1500-credits-daily-20261206",
       "runable-1500-credits-daily-free-2026-12",
@@ -1355,9 +1371,11 @@
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "serpapi-mian-fei-dang-sou-suo-yin-qing-serpapi-dang-250-ci",
       "serper-google-search-api-serper-2500-ci",
+      "sevalla-20-credits-static-free-20261209",
       "shang-tang-ri-xin-sensenova-token-plan-gong-ce-qi-token-plan-zi",
       "shang-tang-xiao-huan-xiong-mian-fei-ban-shang-tang-xiao-huan",
       "sharewareonsale-100off-bundle-20261207",
+      "sichuan-telecom-free-phone-credit-20261209",
       "sightengine-mian-fei-dang-tu-xiang-wen-ben-sightengine-dang",
       "siliconflow-16-coupon",
       "siliconflow-free",
@@ -1408,6 +1426,7 @@
       "surething-500-credits-nocard-20261209",
       "switched-cloud-free-vps-20261205",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
+      "synthesia-syren-promo-credits-20261209",
       "synthmaster-2-free-20261214",
       "synthmaster-2-free-week-2026-12-14",
       "synthmaster-2-ipad-free-20261207",
@@ -1464,6 +1483,7 @@
       "tian-yi-yun-pan-ai-huang-jin-bo-tian-yi-yun-pan-huang-jin-bo",
       "tianyi-ai-10b-202612",
       "tianyi-xing41-10b",
+      "tinsel-alpha-free-20261209",
       "tinyfish-student-35-20261205",
       "tl-dv-mian-fei-dang-hui-yi-lu-tl-dv-dang-0-mei-yuan",
       "today-ai-pro-3m-invite-20261205",
@@ -1642,6 +1662,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T13:24:30.437Z"
+    "freshestAt": "2026-12-09T13:54:24.843Z"
   }
 }
