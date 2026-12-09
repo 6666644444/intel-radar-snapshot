@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T23:25:40+08:00",
+  "generatedAt": "2026-12-09T23:55:25+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T15:24:29.272Z"
+      "exportedAt": "2026-12-09T15:54:26.121Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T23:24:29.669+08:00"
+      "exportedAt": "2026-12-09T23:54:27.866+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 8,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T15:24:29.272Z",
+    "updatedAt": "2026-12-09T15:54:26.121Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -234,8 +234,8 @@
       }
     ],
     "totals": {
-      "events": 63,
-      "confirmed": 31,
+      "events": 64,
+      "confirmed": 32,
       "pending": null,
       "products": null
     },
@@ -277,6 +277,7 @@
       "67",
       "68",
       "69",
+      "70",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -307,7 +308,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T23:24:29.669+08:00",
+    "updatedAt": "2026-12-09T23:54:27.866+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -316,6 +317,14 @@
         "claimUrl": "https://deals.wooltools.tech",
         "provider": "中国电信天翼AI开放平台",
         "stableId": "free-radar-20261208-tianyi-xing41"
+      },
+      {
+        "title": "天翼AI：星辰Xing4.1-Preview 10亿Token资源包0元领（至12月15日）",
+        "score": 92,
+        "endsAt": "2026-12-15T23:59+08:00",
+        "claimUrl": "https://www.teleai.com.cn/",
+        "provider": "中国电信天翼AI开放平台",
+        "stableId": "teleai-10b-tokens-20261215"
       },
       {
         "title": "天翼AI开放平台免费领星辰Xing4.1-Preview 10亿Tokens资源包",
@@ -340,21 +349,13 @@
         "claimUrl": null,
         "provider": "TRAE 中国版（字节跳动）",
         "stableId": "trae-kuka-t-free-20261203"
-      },
-      {
-        "title": "硅基流动 Xing4.1-Preview API 限时免费调用至12月15日",
-        "score": 89,
-        "endsAt": "2026-12-15",
-        "claimUrl": "https://cloud.siliconflow.cn",
-        "provider": "硅基流动 SiliconFlow",
-        "stableId": "siliconflow-xing41-free-20261207"
       }
     ],
     "totals": {
-      "offers": 1298,
-      "active": 384,
+      "offers": 1306,
+      "active": 398,
       "verified": 57,
-      "unverified": 799,
+      "unverified": 797,
       "expired": 55,
       "queue": 472,
       "expiredExcluded": 1
@@ -686,6 +687,7 @@
       "cloudbase-wechat-growth-plan-20261206",
       "cloudflare-workers-ai-mei-zhang-hao-10000-ge-neurons-free-paid",
       "cloudflare-workers-email",
+      "cloudways-ai-agent-5day-free-20261202",
       "cmb-digital-rmb-18-20261208",
       "coarena-daily-free-api-20261208",
       "coarena-free-api-daily-20261206",
@@ -758,6 +760,7 @@
       "doubao-work-entry-gift-2026-12-13",
       "doubao-work-gift-1000-20261130",
       "doubao-work-gift-1000-20261208",
+      "doubao-work-gift-1000-20261213",
       "doubao-work-onboarding",
       "doubao-work-onboarding-1000-20261213",
       "doubao-work-onboarding-1000-credit-2026-12",
@@ -1033,6 +1036,7 @@
       "ios-free-apps-20261205-360reader",
       "ios-free-apps-20261207-360reader",
       "ios-free-apps-20261207-todayiosfree",
+      "ios-free-apps-20261209-360reader",
       "ios-free-apps-cn-20261205",
       "ios-free-apps-daily",
       "ios-free-cn-3-apps-20261206",
@@ -1435,6 +1439,7 @@
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
       "teleai-10b-token-20261208",
       "teleai-10b-tokens-20261203",
+      "teleai-10b-tokens-20261215",
       "teleai-1b-token-coupon-20261215",
       "teleai-xing-10b-tokens-2026-12-15",
       "teleai-xing41-10b-20261205",
@@ -1452,6 +1457,7 @@
       "tencent-light-1m",
       "tencent-lighthouse-1-month-workbuddy-20261206",
       "tencent-lighthouse-workbuddy-1m-20261208",
+      "tencent-lighthouse-workbuddy-1month-20261231",
       "tencent-lighthouse-workbuddy-20261205",
       "tencent-lighthouse-workbuddy-free-1mo-2026-12",
       "tencent-lighthouse-workbuddy-free-1month-20261231",
@@ -1502,6 +1508,7 @@
       "trae-kuka-t-free",
       "trae-kuka-t-free-20261203",
       "trae-minimax-m4",
+      "trae-minimax-m4-20261209",
       "trae-minimax-m4-free-20261209",
       "trae-minimax-m4-new-round-20261209",
       "trae-minimax-m4-new-user-20261206",
@@ -1557,6 +1564,7 @@
       "vmake-free-20-credits-daily-20261207",
       "vmodel-10usd",
       "vmpal-free-forever-mac-20261208",
+      "vmpal-permanently-free-20261208",
       "volcengine-viking-kb-30d",
       "voyage-ai-embedding-rerank-voyage-ai",
       "vpsfree-io-free-vps-20261205",
@@ -1579,6 +1587,7 @@
       "winxdvd-christmas-2026-22-free",
       "winxdvd-christmas-22-apps-20261207",
       "winxdvd-christmas-22-apps-20261209",
+      "winxdvd-christmas-22-free-20261228",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
@@ -1662,6 +1671,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T15:24:29.272Z"
+    "freshestAt": "2026-12-09T15:54:26.121Z"
   }
 }
