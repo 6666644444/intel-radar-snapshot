@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T01:25:07+08:00",
+  "generatedAt": "2026-12-10T01:55:11+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T17:24:31.243Z"
+      "exportedAt": "2026-12-09T17:54:33.489Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-09T17:24:32.200Z"
+      "exportedAt": "2026-12-09T17:54:32.381Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T01:24:32.457+08:00"
+      "exportedAt": "2026-12-10T01:54:33.917+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T17:24:31.243Z",
+    "updatedAt": "2026-12-09T17:54:33.489Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -309,7 +309,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T01:24:32.457+08:00",
+    "updatedAt": "2026-12-10T01:54:33.917+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -353,10 +353,10 @@
       }
     ],
     "totals": {
-      "offers": 1306,
-      "active": 393,
+      "offers": 1318,
+      "active": 403,
       "verified": 57,
-      "unverified": 797,
+      "unverified": 799,
       "expired": 55,
       "queue": 472,
       "expiredExcluded": 6
@@ -523,6 +523,7 @@
       "airport-madness-3d-chip-advent-20261206",
       "aiva-mian-fei-ban-ai-zuo-qu-mei-aiva-ban-3-ci",
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
+      "alibaba-cloud-ai-catalyst-2b-20261210",
       "alipay-free-1kwh-2026-12",
       "alipayhk-esim-5gb-2-2hkd-20261206",
       "aliyun-bailian-70m-20261207",
@@ -569,6 +570,7 @@
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
+      "apimoor-hk-cloud-lottery-20261211",
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
@@ -733,6 +735,8 @@
       "devin-cli-swe21-free-20261209",
       "devin-for-startups-15000",
       "devin-for-startups-15000-credit-2026-12",
+      "devin-for-startups-15k-20261210",
+      "devin-indie-devs-9001-20261210",
       "devin-indie-game-dev-1337",
       "devin-indie-game-devs-20261206",
       "devin-red-team-free-scan-20261209",
@@ -767,6 +771,7 @@
       "doubao-work-onboarding-1000-credit-2026-12",
       "doubao-work-onboarding-20261130",
       "doubao-work-welcome-1000-20261213",
+      "drawing-pad-lifetime-free-20261210",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
       "drex-5usd",
       "drivermax-18-pro-free-1yr-20261206",
@@ -792,6 +797,7 @@
       "epic-strange-antiquities-free-20261211",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
+      "etk-image-compressor-pro-20261210",
       "everybodys-golf-free-weekend-20261205",
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
       "exa-search-api-10m-promo-codes-20261205",
@@ -956,6 +962,7 @@
       "gratisvps-2-he-2g-vps-yong-yi-nian-1-nian",
       "greptile-starter-mian-fei-dang-mei-yue-50-greptile-starter-dang",
       "grok-build-hobby",
+      "grok-campus-leads-1yr-ultra-20261210",
       "grok-for-builders-20261206",
       "grok-for-builders-ultra",
       "grok-for-builders-ultra-2026-12",
@@ -1147,6 +1154,7 @@
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
       "meta-muse-ember-free-trial-20261209",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
+      "microsoft-azure-grant-nonprofits-2000-20261210",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
       "mimo-tts-v25-free",
       "mind-games-pro-free-google-play-20261206",
@@ -1497,6 +1505,7 @@
       "today-ai-song-300m-tokens",
       "together-ai-mian-fei-mo-xing-ternary-bonsai-together-ai-mo-xing",
       "together-ai-zhu-ce-zeng-jin-you-xiang-zhu-ce-ji-song-yi-ci-1",
+      "token-harbor-free-allowance-20261210",
       "tong-yi-ling-ma-yi-geng-ming-qoder-tong-yi-ling-ma-100-ji-fen",
       "tong-yi-ling-ma-yi-yu-2026-05-20-geng-ming-wei-000credits",
       "tong-yi-qian-wen-kai-fa-zhe-ce-guan-fang-ming-ma-2025-nian",
@@ -1572,6 +1581,7 @@
       "vyce-cloud-free-vps-mini",
       "warp-zhong-duan-ai-mian-fei-e-du-warp-75credits",
       "weaviate-cloud-yong-jiu-mian-fei-ji-qun-weaviate-cloud-yong-jiu",
+      "website-x5-go-2026-lifetime-20261210",
       "wechat-cloudbase-10b-20261205",
       "wechat-licaitong-1rmb-10rmb-20261207",
       "wechat-mini-program-growth",
@@ -1593,6 +1603,7 @@
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
       "winxvideo-ai-v35-lifetime-20261231",
+      "wiro-for-startups-5000-20261210",
       "wiro-student-200-202612",
       "wiro-student-200usd-20261208",
       "wise-care-365-pro-lifetime-winningpc-20261207",
@@ -1631,6 +1642,7 @@
       "xun-fei-xing-huo-spark-spark-lite-qu-ping-tai-xian-zhi-jie",
       "xyzmaker-linglong-ios-free-20261206",
       "yin-xing-ai-quan-yi-xin-yong-ka-zhao-shang-yin-xing-yun-tong",
+      "yotta-rudra-100k-20261210",
       "you-com-song-100-api-e-du-100-ci",
       "you-com-sou-suo-api-mian-fei-yong-you-com-sou-suo-api-yong-fa",
       "you-dao-fan-yi-kai-fa-zhe-ce-ming-ma-xin-zhu-50-yuan",
@@ -1672,6 +1684,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T17:24:31.243Z"
+    "freshestAt": "2026-12-09T17:54:33.489Z"
   }
 }
