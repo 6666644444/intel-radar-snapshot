@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T11:24:47+08:00",
+  "generatedAt": "2026-12-09T11:54:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T03:24:24.573Z"
+      "exportedAt": "2026-12-09T03:54:23.336Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-09T03:24:25.653Z"
+      "exportedAt": "2026-12-09T03:54:24.116Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T11:24:25.962+08:00"
+      "exportedAt": "2026-12-09T11:54:25.308+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 1,
-    "free": 3,
-    "total": 4,
+    "free": 6,
+    "total": 7,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T03:24:24.573Z",
+    "updatedAt": "2026-12-09T03:54:23.336Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -228,8 +228,8 @@
       }
     ],
     "totals": {
-      "events": 61,
-      "confirmed": 29,
+      "events": 62,
+      "confirmed": 30,
       "pending": 14,
       "products": 20
     },
@@ -269,6 +269,7 @@
       "65",
       "66",
       "67",
+      "68",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -299,7 +300,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T11:24:25.962+08:00",
+    "updatedAt": "2026-12-09T11:54:25.308+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -343,13 +344,13 @@
       }
     ],
     "totals": {
-      "offers": 1230,
-      "active": 364,
-      "verified": 57,
-      "unverified": 779,
+      "offers": 1236,
+      "active": 357,
+      "verified": 56,
+      "unverified": 784,
       "expired": 52,
       "queue": 472,
-      "expiredExcluded": 0
+      "expiredExcluded": 2
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -429,6 +430,12 @@
       "1349",
       "1350",
       "1351",
+      "1352",
+      "1353",
+      "1354",
+      "1355",
+      "1356",
+      "1357",
       "193",
       "276",
       "277",
@@ -1586,6 +1593,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T03:24:24.573Z"
+    "freshestAt": "2026-12-09T03:54:23.336Z"
   }
 }
