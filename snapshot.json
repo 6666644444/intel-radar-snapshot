@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T07:54:48+08:00",
+  "generatedAt": "2026-12-09T08:24:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-08T23:54:26.937Z"
+      "exportedAt": "2026-12-09T00:24:27.730Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-09T00:24:28.240Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T07:54:28.288+08:00"
+      "exportedAt": "2026-12-09T08:24:29.537+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 3,
-    "free": 10,
-    "total": 13,
+    "api": 3,
+    "reset": 0,
+    "free": 0,
+    "total": 3,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-08T23:54:26.937Z",
+    "updatedAt": "2026-12-09T00:24:27.730Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -59,15 +59,15 @@
         "id": "api-v-api",
         "name": "V-API",
         "score": 58,
-        "url": "https://gpt.ge/en",
+        "url": "https://apiranking.com/go/api-v3-cm",
         "basis": "微信支付 + 发票 + 退款条款齐全，运营满三年，14 个分组倍率与 580 个模型倍率全公开。注意：自建状态页 Cla"
       }
     ],
     "totals": {
-      "platforms": 123,
-      "scored": 25,
+      "platforms": 126,
+      "scored": 35,
       "purchasable": 4,
-      "pending": 128
+      "pending": 132
     },
     "allIds": [
       "api-4router",
@@ -117,10 +117,12 @@
       "api-kuaiapi-net",
       "api-kukuai",
       "api-layso",
+      "api-levogat",
       "api-linksapi",
       "api-llmapi",
       "api-magpie",
       "api-modelflare",
+      "api-moerouter",
       "api-mytoken-api",
       "api-newcodex",
       "api-nexotoken",
@@ -141,6 +143,7 @@
       "api-qora-api",
       "api-relay365",
       "api-relaynest",
+      "api-relayrouter",
       "api-relayswitch",
       "api-rightcode",
       "api-routemux-com",
@@ -227,8 +230,8 @@
     "totals": {
       "events": 57,
       "confirmed": 28,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "23",
@@ -292,7 +295,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T07:54:28.288+08:00",
+    "updatedAt": "2026-12-09T08:24:29.537+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -337,12 +340,12 @@
     ],
     "totals": {
       "offers": 1213,
-      "active": 351,
+      "active": 350,
       "verified": 57,
       "unverified": 776,
-      "expired": 44,
+      "expired": 52,
       "queue": 469,
-      "expiredExcluded": 7
+      "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1562,6 +1565,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-08T23:54:26.937Z"
+    "freshestAt": "2026-12-09T00:24:27.730Z"
   }
 }
