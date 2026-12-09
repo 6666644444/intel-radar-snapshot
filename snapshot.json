@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T12:54:56+08:00",
+  "generatedAt": "2026-12-09T13:24:38+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T04:54:23.505Z"
+      "exportedAt": "2026-12-09T05:24:25.726Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-09T12:54:25.181+08:00"
+      "exportedAt": "2026-12-09T13:24:27.248+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T04:54:23.505Z",
+    "updatedAt": "2026-12-09T05:24:25.726Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -305,7 +305,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-09T12:54:25.181+08:00",
+    "updatedAt": "2026-12-09T13:24:27.248+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -350,12 +350,12 @@
     ],
     "totals": {
       "offers": 1236,
-      "active": 357,
+      "active": 356,
       "verified": 56,
       "unverified": 784,
       "expired": 52,
       "queue": 472,
-      "expiredExcluded": 2
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1598,6 +1598,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T04:54:23.505Z"
+    "freshestAt": "2026-12-09T05:24:25.726Z"
   }
 }
