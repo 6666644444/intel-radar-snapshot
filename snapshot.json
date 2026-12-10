@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T13:24:54+08:00",
+  "generatedAt": "2026-12-10T13:54:51+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T05:24:29.425Z"
+      "exportedAt": "2026-12-10T05:54:31.497Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T13:24:30.875+08:00"
+      "exportedAt": "2026-12-10T13:54:33.096+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 6,
+    "total": 6,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T05:24:29.425Z",
+    "updatedAt": "2026-12-10T05:54:31.497Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -323,7 +323,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T13:24:30.875+08:00",
+    "updatedAt": "2026-12-10T13:54:33.096+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -367,10 +367,10 @@
       }
     ],
     "totals": {
-      "offers": 1395,
-      "active": 425,
+      "offers": 1401,
+      "active": 427,
       "verified": 57,
-      "unverified": 849,
+      "unverified": 853,
       "expired": 66,
       "queue": 475,
       "expiredExcluded": 0
@@ -592,6 +592,7 @@
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "apimoor-hk-cloud-lottery-20261211",
+      "apimoor-lottery-hk-cloud-4c4g-20261211",
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
@@ -936,6 +937,7 @@
       "free-radar-20261208-xfyun-spark-x26",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freedns-codes-star-perm-20261209",
+      "freegpt-image-share-20261210",
       "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
       "furrydns-nl-run-free-20261209",
@@ -1154,10 +1156,12 @@
       "kua-ke-ai-guan-fang-wei-gong-bu-ren-he-ju-3-ci",
       "kuai-shou-codeflicker-free-ji-hua-50-ji-kuai-shou-codeflicker",
       "landingai-ade-1000-credits-20261210",
+      "langchain-academy-agentic-advent-free-exam-code-20261210",
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
       "leaflow-fleet-free",
       "leaflow-fleet-free-20261205",
       "leawo-dvd-copy-1y-free-20261215",
+      "leawo-dvd-ripper-free-1yr-20261210",
       "leidial-google-pro-simulator",
       "leonardo-ai-dang-fa-fang-150-ge-kuai-su-tokens-24-xiao-shi",
       "leonardo-ai-free-yong-hu-mei-ri-150-token-24-xiao-150token",
@@ -1317,6 +1321,7 @@
       "pinecone-embedding-double",
       "pinecone-starter-mian-fei-dang-xiang-liang-shu-pinecone-starter",
       "pitch-mian-fei-dang-ai-yan-shi-wen-pitch-dang",
+      "pitchnet-1-0-free-open-source-20261210",
       "pixlr-ji-chu-zai-xian-xiu-tu-shi-yong-20-zhang",
       "pixverse-60-credits-zhi-hou-30-credits-60credits",
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
@@ -1462,6 +1467,7 @@
       "simafri-free-vps-2026-12-10",
       "simafri-free-vps-20261210",
       "slidesai-mian-fei-ban-mei-yue-200-ai-slidesai-ban",
+      "slimverb-2-free-code-slim2free-20261210",
       "slowedlab-free-20261205",
       "smallest-ai-yu-yin-api-zhu-ce-song-smallest-ai-yu-yin-api-10",
       "snowflake-30-tian-shi-yong-400-mei-yuan-snowflake-30-tian-400",
@@ -1775,6 +1781,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T05:24:29.425Z"
+    "freshestAt": "2026-12-10T05:54:31.497Z"
   }
 }
