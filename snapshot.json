@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T15:24:55+08:00",
+  "generatedAt": "2026-12-10T15:55:00+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T07:24:30.186Z"
+      "exportedAt": "2026-12-10T07:54:26.677Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T15:24:31.482+08:00"
+      "exportedAt": "2026-12-10T15:54:28.109+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T07:24:30.186Z",
+    "updatedAt": "2026-12-10T07:54:26.677Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -323,7 +323,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T15:24:31.482+08:00",
+    "updatedAt": "2026-12-10T15:54:28.109+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -367,10 +367,10 @@
       }
     ],
     "totals": {
-      "offers": 1401,
-      "active": 427,
+      "offers": 1416,
+      "active": 431,
       "verified": 57,
-      "unverified": 853,
+      "unverified": 864,
       "expired": 66,
       "queue": 475,
       "expiredExcluded": 0
@@ -558,6 +558,7 @@
       "altare-always-free",
       "altare-free-tier-2026-12",
       "amazon-comprehend-wen-ben-fen-xi-mian-fei-amazon-comprehend-wen",
+      "amazon-music-unlimited-de-3m-free-20261210",
       "amazon-polly-yu-yin-he-cheng-mian-fei-amazon-polly-yu-yin-he",
       "amazon-q-developer-mian-fei-ceng-amazon-q-developer-50-ci",
       "amazon-rekognition-mian-fei-ceng-tu-xiang-mei-amazon",
@@ -601,6 +602,7 @@
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "ashampoo-backup-pro-26-free-20261209",
+      "ashampoo-sharpen-5-lifetime-free-20261208",
       "ashampoo-undeleter-free-2026-12",
       "assemblyai-yu-yin-zhuan-xie-mian-fei-ceng-assemblyai-yu-yin",
       "asus-google-ai-pro-script",
@@ -686,6 +688,7 @@
       "chatanywhere-gpt-api-free-github-mian-fei-zhong-chatanywhere",
       "chatflowsai-opus-daily-cdk-20261208",
       "chatgpt-2026-08-06-guan-fang-gong-gao-dang-gpt",
+      "chatgpt-business-first-month-free-5-seats-20261210",
       "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
       "chatgpt-business-plugin-credits-20261209",
@@ -705,6 +708,7 @@
       "claude-for-open-source-fu-he-tiao-jian-claude-for-open-source",
       "claude-for-oss-6m-ultra-20261206",
       "claude-for-startups-20261205",
+      "claude-free-full-usage-reset-20261210",
       "claude-free-wang-ye-app-shi-yong-yue-mei-5-5-xiao-shi-claude",
       "claude-full-usage-reset-2026-12-10",
       "claude-usage-reset",
@@ -729,6 +733,7 @@
       "cohere-trial-api-key-zhu-ce-zi-dong-fa-fang-trial-key-1000-ci",
       "cohere-trialapi-key-1-000-ci-diao-yong-zhu-000-ci",
       "composio-hobby-dang-agent-gong-ju-ji-cheng-composio-hobby-dang",
+      "computer-bild-ashampoo-color-8-free-20261210",
       "consensus-dang-15-tiao-pro-message-zui-duo-3-3-ci",
       "consensus-mian-fei-ban-ai-xue-shu-sou-consensus-ban-3-ci",
       "context-dev-mian-fei-dang-mei-yue-1000-context-dev-dang-1000",
@@ -738,6 +743,7 @@
       "coze-daily-120-credits-20261215",
       "coze-daily-120-points-20261215",
       "coze-daily-120-points-dec15",
+      "crab-ai-kivio-double12-trial-5-20261208",
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
       "ctyun-ai-10b-tokens-20261215",
       "ctyun-research-gpu-7d",
@@ -940,6 +946,7 @@
       "freegpt-image-share-20261210",
       "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
+      "fukediguo-gongyi-relay-20-20261209",
       "furrydns-nl-run-free-20261209",
       "gamma-400-credits-new-user-20261206",
       "gamma-free-yong-hu-yi-ci-xing-400-credits-ke-400credits",
@@ -972,6 +979,7 @@
       "gog-overclocked-a-history-of-violence",
       "google-ai-hidden-trial-offerid-20261209",
       "google-ai-pro-cloudshell-bypass",
+      "google-ai-pro-jp-first-3m-10pct-20261209",
       "google-ai-pro-plus-hidden-offerid-dec2026",
       "google-ai-pro-student-us",
       "google-ai-pro-tr-3305788",
@@ -1080,6 +1088,7 @@
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
       "ios-apps-just-went-free-rfs-20261208",
+      "ios-frameforge-pro-free-20261209",
       "ios-free-100-apps-20261208",
       "ios-free-20261205",
       "ios-free-20261207-batch",
@@ -1094,12 +1103,14 @@
       "ios-free-cn-3-apps-20261206",
       "ios-free-dec9-2026-batch",
       "ios-free-percentage-calculator-20261205",
+      "ios-gratitu-lifetime-free-20261210",
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
       "ios-horizon-calendar-free",
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
       "ios-paid-apps-gone-free-20261209",
+      "ios-photoriver-classic-iap-free-20261210",
       "ios-poca-pro-lifetime-free-20261209",
       "ios-pulsedrive-free-20261209",
       "ios-pxl-mosaic-art-free-20261206",
@@ -1208,6 +1219,7 @@
       "merry-shipmas-100-openai-20261208",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
       "meta-muse-ember-free-trial-20261209",
+      "meta-muse-taiwan-open-free-20261210",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-azure-grant-nonprofits-2000-20261210",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
@@ -1256,6 +1268,7 @@
       "mubert-render-mian-fei-ban-ai-yin-le-mubert-render-ban-25-ci",
       "mulerun-mian-fei-dang-tong-yong-agent-ping-mulerun-dang",
       "murf-ai-api-mian-fei-shi-yong-zeng-murf-ai-api-10-mei-yuan",
+      "muse-hk-register-code-trze60-1b-20261210",
       "muse-invite-10b-token-nsfukq-20261206",
       "n8n-she-qu-ban-yong-jiu-gong-neng-jin",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
@@ -1514,6 +1527,7 @@
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
       "surething-500-credits-nocard-20261209",
       "switched-cloud-free-vps-20261205",
+      "synth-vault-free-membership-20261209",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
       "synthesia-syren-promo-credits-20261209",
       "synthmaster-2-free-20261214",
@@ -1661,6 +1675,7 @@
       "vmpal-free-forever-20261210",
       "vmpal-free-forever-mac-20261208",
       "vmpal-permanently-free-20261208",
+      "vodafone-blinkist-premium-1m-20261210",
       "voidai-free-api-125k-daily-20261208",
       "volcengine-ark-newuser-500k-per-model-20261210",
       "volcengine-viking-kb-30d",
@@ -1781,6 +1796,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T07:24:30.186Z"
+    "freshestAt": "2026-12-10T07:54:26.677Z"
   }
 }
