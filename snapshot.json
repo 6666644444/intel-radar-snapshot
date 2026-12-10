@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T17:24:49+08:00",
+  "generatedAt": "2026-12-10T17:54:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T09:24:27.248Z"
+      "exportedAt": "2026-12-10T09:54:27.290Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-10T09:24:28.468Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T17:24:29.367+08:00"
+      "exportedAt": "2026-12-10T17:54:28.749+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T09:24:27.248Z",
+    "updatedAt": "2026-12-10T09:54:27.290Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,8 +244,8 @@
     "totals": {
       "events": 74,
       "confirmed": 35,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -326,7 +326,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T17:24:29.367+08:00",
+    "updatedAt": "2026-12-10T17:54:28.749+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -370,13 +370,13 @@
       }
     ],
     "totals": {
-      "offers": 1416,
-      "active": 429,
+      "offers": 1430,
+      "active": 443,
       "verified": 57,
-      "unverified": 864,
+      "unverified": 865,
       "expired": 66,
       "queue": 475,
-      "expiredExcluded": 2
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -898,6 +898,20 @@
       "fr-20261207-winxdvd-xmas",
       "fr-20261207-wisecleaner-xmas",
       "fr-20261207-xingchi",
+      "fr-20261210-claude-usage-reset",
+      "fr-20261210-cv-domain-haxin26",
+      "fr-20261210-merry-shipmas-100",
+      "fr-20261210-mlh-x-premium",
+      "fr-20261210-packet-token-factory",
+      "fr-20261210-perplexity-flash-free",
+      "fr-20261210-qiniu-conatus",
+      "fr-20261210-qoder-dev-pass-ultra",
+      "fr-20261210-research-logger-ios",
+      "fr-20261210-scnet-new-user-100m",
+      "fr-20261210-step5-opencode",
+      "fr-20261210-synthmaster2-free",
+      "fr-20261210-trae-minimax-m4",
+      "fr-20261210-vector-z-ios",
       "framer-dang-guan-fang-ming-ma-10-ge-cms-5mb",
       "free-ai-api-collection-2026-12-08",
       "free-ai-daily-30k-tokens",
@@ -1799,6 +1813,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T09:24:27.248Z"
+    "freshestAt": "2026-12-10T09:54:27.290Z"
   }
 }
