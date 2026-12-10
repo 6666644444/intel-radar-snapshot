@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T01:25:00+08:00",
+  "generatedAt": "2026-12-11T01:54:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T17:24:27.947Z"
+      "exportedAt": "2026-12-10T17:54:27.135Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T01:24:29.376+08:00"
+      "exportedAt": "2026-12-11T01:54:28.256+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T17:24:27.947Z",
+    "updatedAt": "2026-12-10T17:54:27.135Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -328,7 +328,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T01:24:29.376+08:00",
+    "updatedAt": "2026-12-11T01:54:28.256+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -372,10 +372,10 @@
       }
     ],
     "totals": {
-      "offers": 1469,
-      "active": 455,
+      "offers": 1477,
+      "active": 465,
       "verified": 57,
-      "unverified": 888,
+      "unverified": 887,
       "expired": 68,
       "queue": 475,
       "expiredExcluded": 6
@@ -846,6 +846,7 @@
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
       "etk-image-compressor-pro-20261210",
+      "etk-image-compressor-pro-free-2026-12-12",
       "etk-image-compressor-pro-lifetime-20261210",
       "everybodys-golf-free-weekend-20261205",
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
@@ -1137,6 +1138,8 @@
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
       "ios-apps-just-went-free-rfs-20261208",
+      "ios-backtrainer-free-2026-12-10",
+      "ios-db-meter-free-2026-12-10",
       "ios-frameforge-pro-free-20261209",
       "ios-free-100-apps-20261208",
       "ios-free-20261205",
@@ -1217,6 +1220,7 @@
       "kuai-shou-codeflicker-free-ji-hua-50-ji-kuai-shou-codeflicker",
       "landingai-ade-1000-credits-20261210",
       "langchain-academy-agentic-advent-free-exam-code-20261210",
+      "langsmith-plus-free-new-subscribers-2026-12-31",
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
       "leaflow-fleet-free",
       "leaflow-fleet-free-20261205",
@@ -1516,6 +1520,7 @@
       "screen-slinger-pro-free-2026-12",
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
+      "sensetime-xiaohuanxiong-9000-credits-2026-12",
       "sensetime-xiaohuanxiong-9000-points-20261210",
       "serpapi-mian-fei-dang-sou-suo-yin-qing-serpapi-dang-250-ci",
       "serper-google-search-api-serper-2500-ci",
@@ -1623,6 +1628,7 @@
       "tencent-tokenhub-1m-per-model-20261208",
       "tencent-tokenhub-1m-per-model-20261209",
       "tencent-tokenhub-1m-per-model-20261210",
+      "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
@@ -1761,6 +1767,7 @@
       "winxdvd-christmas-22-apps-20261207",
       "winxdvd-christmas-22-apps-20261209",
       "winxdvd-christmas-22-free-20261228",
+      "winxdvd-christmas-giveaway-round1-2026-12-14",
       "winxdvd-sheng-dan-zeng-song-22-kuan-zheng",
       "winxdvd-winx-mediatrans-8-6-zhong-shen-12-yue",
       "winxvideo-ai-v35-lifetime-20261205",
@@ -1789,6 +1796,7 @@
       "xfyun-maas-spark-1b",
       "xfyun-spark-x26-10b-20261210",
       "xfyun-spark-x26-1b-token-2026-12-10",
+      "xfyun-spark-x26-1b-tokens-2026-12-20",
       "xi-mail-domain-email-20261205",
       "xiao-hong-shu-dots-kai-fang-ping-tai-dots-kai-fang-ping-tai-de",
       "xiao-mi-chao-ji-xiao-ai-2-0-suo-you-xiao-mi-hong-mi-shou-ji",
@@ -1854,6 +1862,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T17:24:27.947Z"
+    "freshestAt": "2026-12-10T17:54:27.135Z"
   }
 }
