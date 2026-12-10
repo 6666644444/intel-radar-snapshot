@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T15:55:00+08:00",
+  "generatedAt": "2026-12-10T16:25:06+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T07:54:26.677Z"
+      "exportedAt": "2026-12-10T08:24:31.447Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T15:54:28.109+08:00"
+      "exportedAt": "2026-12-10T16:24:33.231+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 3,
     "reset": 0,
-    "free": 15,
-    "total": 15,
+    "free": 0,
+    "total": 3,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T07:54:26.677Z",
+    "updatedAt": "2026-12-10T08:24:31.447Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 137,
+      "platforms": 140,
       "scored": 25,
       "purchasable": 4,
-      "pending": 152
+      "pending": 154
     },
     "allIds": [
       "api-108-186-180-92",
@@ -108,6 +108,7 @@
       "api-cubence",
       "api-cun-ai",
       "api-dmxapi",
+      "api-dreamto",
       "api-eirouter-ai",
       "api-emoai",
       "api-flashcoding",
@@ -153,9 +154,11 @@
       "api-relayrouter",
       "api-relayswitch",
       "api-rightcode",
+      "api-roamai",
       "api-routemux-com",
       "api-runapi",
       "api-sidrune-ai",
+      "api-spiderai",
       "api-sssaicode",
       "api-sudocode",
       "api-swiftrelay",
@@ -323,7 +326,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T15:54:28.109+08:00",
+    "updatedAt": "2026-12-10T16:24:33.231+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -1796,6 +1799,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T07:54:26.677Z"
+    "freshestAt": "2026-12-10T08:24:31.447Z"
   }
 }
