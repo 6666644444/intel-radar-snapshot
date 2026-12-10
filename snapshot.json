@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T21:24:52+08:00",
+  "generatedAt": "2026-12-10T21:55:21+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T13:24:27.063Z"
+      "exportedAt": "2026-12-10T13:54:33.833Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T21:24:27.487+08:00"
+      "exportedAt": "2026-12-10T21:54:35.411+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T13:24:27.063Z",
+    "updatedAt": "2026-12-10T13:54:33.833Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -327,7 +327,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T21:24:27.487+08:00",
+    "updatedAt": "2026-12-10T21:54:35.411+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -336,6 +336,14 @@
         "claimUrl": "https://deals.wooltools.tech",
         "provider": "中国电信天翼AI开放平台",
         "stableId": "free-radar-20261208-tianyi-xing41"
+      },
+      {
+        "title": "天翼AI：Xing4.1-Preview 10亿Token资源包0元领",
+        "score": 92,
+        "endsAt": "2026-12-15 23:59 CST",
+        "claimUrl": "https://yangmaogo.cloud/leads/offer-91e53d4800862137",
+        "provider": "中国电信天翼AI开放平台",
+        "stableId": "tianyi-ai-xing41-10b-tokens-20261210"
       },
       {
         "title": "天翼AI：星辰Xing4.1-Preview 10亿Token资源包0元领（至12月15日）",
@@ -360,27 +368,20 @@
         "claimUrl": "https://www.teleai.com.cn/",
         "provider": "中国电信 TeleAI / 天翼AI开放平台",
         "stableId": "teleai-xing41-10b-20261207"
-      },
-      {
-        "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
-        "score": 90,
-        "endsAt": "2026-12-17 12:00",
-        "claimUrl": null,
-        "provider": "TRAE 中国版（字节跳动）",
-        "stableId": "trae-kuka-t-free-20261203"
       }
     ],
     "totals": {
-      "offers": 1438,
-      "active": 445,
+      "offers": 1453,
+      "active": 452,
       "verified": 57,
-      "unverified": 871,
+      "unverified": 879,
       "expired": 68,
       "queue": 475,
       "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
+      "100milionseek-daily-100m-deepseek-20261210",
       "1012",
       "1013",
       "1014",
@@ -550,6 +551,7 @@
       "alipay-free-1kwh-2026-12",
       "alipayhk-esim-5gb-2-2hkd-20261206",
       "aliyun-bailian-70m-20261207",
+      "aliyun-bailian-70m-tokens-free-trial-20261210",
       "aliyun-bailian-gpu-ecs-trial-2026-12-10",
       "aliyun-bailian-kb-720h",
       "aliyun-double12-free-tokens-20261230",
@@ -597,10 +599,12 @@
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "apimoor-hk-cloud-lottery-20261211",
+      "apimoor-lottery-hk-cloud-20261210",
       "apimoor-lottery-hk-cloud-4c4g-20261211",
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
+      "archil-hackathon-100-credit-20261210",
       "archil-holiday-hackathon-100-20261209",
       "arena-ai-50-starter",
       "articul8-bivia-1b-20261205",
@@ -841,6 +845,7 @@
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
       "etk-image-compressor-pro-20261210",
+      "etk-image-compressor-pro-lifetime-20261210",
       "everybodys-golf-free-weekend-20261205",
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
       "exa-search-api-10m-promo-codes-20261205",
@@ -1108,6 +1113,7 @@
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
       "inferx-deepseek-v41-flash-free-20261210",
+      "inferx-deepseek-v41-flash-zero-20261210",
       "infinall-fable-5-2-1000-credits-20261206",
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
@@ -1244,6 +1250,7 @@
       "meoo-newuser-5000",
       "merry-shipmas-100-openai-20261208",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
+      "meta-muse-ember-11-free-to-dec15-20261210",
       "meta-muse-ember-free-trial-20261209",
       "meta-muse-taiwan-open-free-20261210",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
@@ -1270,6 +1277,7 @@
       "mlh-x-premium-1mo-20261210",
       "mlh-x-premium-1month-dec2026",
       "mlh-x-premium-free-20261208",
+      "mlh-x-premium-one-month-20261210",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "mobileclaw-25m-tokens-20261209",
@@ -1377,6 +1385,7 @@
       "prime-gaming-bloodshed-2026-12",
       "prime-gaming-warhammer-space-marine-mce-2026-12",
       "prior-labs-tabpfn-4-plus-free-api-20261206",
+      "prized-30-free-credit-cloud-devbox-20261210",
       "prized-30-usd-cloud-dev-20261206",
       "prized-30-usd-new-workspace-2026-12",
       "prized-30-usd-new-workspace-20261206",
@@ -1477,6 +1486,7 @@
       "scaledown-5-models-dec-free-2026-12",
       "scaledown-5-models-free-dec-20261231",
       "scaledown-dec-free",
+      "scaledown-december-all-free-20261210",
       "scaledown-five-models-free-20261210",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
       "scango-ios-free-20261209",
@@ -1489,6 +1499,7 @@
       "screen-slinger-pro-free-2026-12",
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
+      "sensetime-xiaohuanxiong-9000-points-20261210",
       "serpapi-mian-fei-dang-sou-suo-yin-qing-serpapi-dang-250-ci",
       "serper-google-search-api-serper-2500-ci",
       "sevalla-20-credits-static-free-20261209",
@@ -1557,6 +1568,7 @@
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
       "synthesia-syren-promo-credits-20261209",
       "synthmaster-2-free-20261214",
+      "synthmaster-2-free-to-dec14-20261210",
       "synthmaster-2-free-week-2026-12-14",
       "synthmaster-2-ipad-free-20261207",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
@@ -1593,6 +1605,7 @@
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-1m-per-model-20261208",
       "tencent-tokenhub-1m-per-model-20261209",
+      "tencent-tokenhub-1m-per-model-20261210",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
@@ -1612,10 +1625,12 @@
       "teng-xun-yun-yu-yin-he-cheng-tts-zai-teng-xun-yun-yu-yin-he",
       "teng-xun-yun-yu-yin-shi-bie-asr-kai-tong-teng-xun-yun-yu-yin",
       "teng-xun-yun-zhi-neng-ti-kai-fa-teng-xun-yun-guan-fang-ji-fei",
+      "three-routes-ios-lifetime-pro-free-20261210",
       "tian-yi-yun-ke-yan-zhu-shou-mian-tian-yi-yun-ke-yan-zhu-shou",
       "tian-yi-yun-pan-ai-huang-jin-bo-tian-yi-yun-pan-huang-jin-bo",
       "tianyi-ai-10b-202612",
       "tianyi-ai-1b-token-2026-12-10",
+      "tianyi-ai-xing41-10b-tokens-20261210",
       "tianyi-xing41-10b",
       "tinsel-alpha-free-20261209",
       "tinyfish-student-35-20261205",
@@ -1822,6 +1837,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T13:24:27.063Z"
+    "freshestAt": "2026-12-10T13:54:33.833Z"
   }
 }
