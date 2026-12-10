@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T03:24:57+08:00",
+  "generatedAt": "2026-12-11T03:55:01+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T19:24:33.695Z"
+      "exportedAt": "2026-12-10T19:54:25.646Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-10T19:24:34.301Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T03:24:35.722+08:00"
+      "exportedAt": "2026-12-11T03:54:27.318+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 16,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T19:24:33.695Z",
+    "updatedAt": "2026-12-10T19:54:25.646Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,8 +244,8 @@
     "totals": {
       "events": 76,
       "confirmed": 37,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "23",
@@ -328,7 +328,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T03:24:35.722+08:00",
+    "updatedAt": "2026-12-11T03:54:27.318+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -372,10 +372,10 @@
       }
     ],
     "totals": {
-      "offers": 1477,
-      "active": 464,
+      "offers": 1493,
+      "active": 470,
       "verified": 57,
-      "unverified": 887,
+      "unverified": 897,
       "expired": 72,
       "queue": 475,
       "expiredExcluded": 3
@@ -990,6 +990,22 @@
       "free-radar-20261210-sh-unicom-70g",
       "free-radar-20261210-steam-ruins-to-fortress",
       "free-radar-20261210-virtuamesh-1yr",
+      "free-radar-20261211-beatapi-deepseek-v41-flash-free",
+      "free-radar-20261211-chatgpt-business-plugins-290",
+      "free-radar-20261211-cheapllm-beta-free",
+      "free-radar-20261211-claude-churn-retention-50pct",
+      "free-radar-20261211-epic-skull-bones-deluxe",
+      "free-radar-20261211-google-ai-ultra-nl-trial-rumor",
+      "free-radar-20261211-intern-ai-modian-plan",
+      "free-radar-20261211-ios-360reader-dec9-new",
+      "free-radar-20261211-ios-moviecode-guess-movie",
+      "free-radar-20261211-ios-text-bubble-sticker",
+      "free-radar-20261211-liorui-free-prototyper",
+      "free-radar-20261211-paypal-chatgpt-plus-cashback60",
+      "free-radar-20261211-steam-call-of-juarez-gunslinger",
+      "free-radar-20261211-synap-qwen3-coder-free",
+      "free-radar-20261211-workbuddy-sg-opus55",
+      "free-radar-20261211-zro-deepseek-v41-flash-free",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freedns-codes-star-perm-20261209",
       "freegpt-image-share-20261210",
@@ -1862,6 +1878,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T19:24:33.695Z"
+    "freshestAt": "2026-12-10T19:54:25.646Z"
   }
 }
