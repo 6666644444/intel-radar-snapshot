@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T19:24:42+08:00",
+  "generatedAt": "2026-12-10T19:54:42+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T11:24:24.488Z"
+      "exportedAt": "2026-12-10T11:54:25.576Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T19:24:25.490+08:00"
+      "exportedAt": "2026-12-10T19:54:27.283+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 8,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T11:24:24.488Z",
+    "updatedAt": "2026-12-10T11:54:25.576Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -242,8 +242,8 @@
       }
     ],
     "totals": {
-      "events": 74,
-      "confirmed": 35,
+      "events": 75,
+      "confirmed": 36,
       "pending": null,
       "products": null
     },
@@ -296,6 +296,7 @@
       "78",
       "79",
       "80",
+      "81",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -326,7 +327,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T19:24:25.490+08:00",
+    "updatedAt": "2026-12-10T19:54:27.283+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -370,10 +371,10 @@
       }
     ],
     "totals": {
-      "offers": 1430,
-      "active": 443,
+      "offers": 1438,
+      "active": 445,
       "verified": 57,
-      "unverified": 865,
+      "unverified": 871,
       "expired": 66,
       "queue": 475,
       "expiredExcluded": 3
@@ -958,6 +959,14 @@
       "free-radar-20261208-vmpal-mac-free-permanent",
       "free-radar-20261208-workbuddy-deepseek",
       "free-radar-20261208-xfyun-spark-x26",
+      "free-radar-20261210-epic-julai-zi-free",
+      "free-radar-20261210-gemini-team-30d",
+      "free-radar-20261210-golxc-free-nat-vps",
+      "free-radar-20261210-id-photo-passport-free",
+      "free-radar-20261210-kiro-pro-10000-credits",
+      "free-radar-20261210-sh-unicom-70g",
+      "free-radar-20261210-steam-ruins-to-fortress",
+      "free-radar-20261210-virtuamesh-1yr",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freedns-codes-star-perm-20261209",
       "freegpt-image-share-20261210",
@@ -1813,6 +1822,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T11:24:24.488Z"
+    "freshestAt": "2026-12-10T11:54:25.576Z"
   }
 }
