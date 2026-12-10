@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-10T07:54:38+08:00",
+  "generatedAt": "2026-12-10T08:24:54+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-09T23:54:24.982Z"
+      "exportedAt": "2026-12-10T00:24:29.007Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-10T07:54:26.414+08:00"
+      "exportedAt": "2026-12-10T08:24:29.601+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 4,
     "reset": 0,
-    "free": 13,
-    "total": 13,
+    "free": 0,
+    "total": 4,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-09T23:54:24.982Z",
+    "updatedAt": "2026-12-10T00:24:29.007Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 133,
+      "platforms": 137,
       "scored": 25,
       "purchasable": 4,
-      "pending": 148
+      "pending": 151
     },
     "allIds": [
       "api-108-186-180-92",
@@ -90,6 +90,7 @@
       "api-bestrelay",
       "api-bmcca",
       "api-boxying",
+      "api-bunnyclaude",
       "api-buzz",
       "api-bytecat",
       "api-ccsub",
@@ -97,6 +98,7 @@
       "api-cloudbridge",
       "api-code0-ai",
       "api-code2ai-codex",
+      "api-codex666ai",
       "api-codexzh",
       "api-codimixa",
       "api-codingpass",
@@ -118,6 +120,7 @@
       "api-kuaiapi",
       "api-kuaiapi-net",
       "api-kukuai",
+      "api-latentide-微澜",
       "api-layso",
       "api-levogat",
       "api-linksapi",
@@ -132,6 +135,7 @@
       "api-novamodelhub",
       "api-ohmygpt",
       "api-omniakey",
+      "api-open7x",
       "api-openmodel",
       "api-openox",
       "api-openrouter",
@@ -314,7 +318,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-10T07:54:26.414+08:00",
+    "updatedAt": "2026-12-10T08:24:29.601+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -362,9 +366,9 @@
       "active": 419,
       "verified": 57,
       "unverified": 822,
-      "expired": 59,
+      "expired": 66,
       "queue": 472,
-      "expiredExcluded": 6
+      "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1731,6 +1735,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-09T23:54:24.982Z"
+    "freshestAt": "2026-12-10T00:24:29.007Z"
   }
 }
