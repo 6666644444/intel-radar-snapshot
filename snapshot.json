@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T05:24:50+08:00",
+  "generatedAt": "2026-12-11T05:55:13+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T21:24:29.014Z"
+      "exportedAt": "2026-12-10T21:54:31.746Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T05:24:30.875+08:00"
+      "exportedAt": "2026-12-11T05:54:33.555+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 3,
+    "free": 13,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T21:24:29.014Z",
+    "updatedAt": "2026-12-10T21:54:31.746Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,7 +244,7 @@
       }
     ],
     "totals": {
-      "events": 76,
+      "events": 79,
       "confirmed": 37,
       "pending": null,
       "products": null
@@ -300,6 +300,9 @@
       "80",
       "81",
       "82",
+      "83",
+      "84",
+      "85",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -330,7 +333,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T05:24:30.875+08:00",
+    "updatedAt": "2026-12-11T05:54:33.555+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -374,10 +377,10 @@
       }
     ],
     "totals": {
-      "offers": 1493,
-      "active": 470,
+      "offers": 1506,
+      "active": 472,
       "verified": 57,
-      "unverified": 897,
+      "unverified": 908,
       "expired": 72,
       "queue": 475,
       "expiredExcluded": 3
@@ -595,6 +598,7 @@
       "anythingllm-zhuo-mian-ban-mit-kai-yuan-wan-quan",
       "aomei-christmas-2026-20261210",
       "aomei-christmas-21-giveaway-20261205",
+      "aomei-christmas-21-tools-2026-12",
       "aomei-christmas-carnival-2026",
       "aomei-christmas-carnival-2026-20261206",
       "aomei-christmas-carnival-21-software-20261205",
@@ -702,6 +706,7 @@
       "chatgpt-business-first-month-free-5-seats-20261210",
       "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
+      "chatgpt-business-plugin-290-2026-12",
       "chatgpt-business-plugin-credits-20261209",
       "chatgpt-codex-reset-card",
       "chatgpt-enterprise-dots-trial-20261205",
@@ -761,6 +766,7 @@
       "cursor-hobby-tab-bu-quan-shao-liang-agent-qing-qiu",
       "cursor-xian-kan-ni-shi-na-lei-zhang-hu",
       "cutout-9-free-2026-12",
+      "cv-domain-free-1y-2026-12-09",
       "d-id-zeng-song-12-ge-ji-fen-mei-ge-3-fen-zhong",
       "dahl-inference-100m-20261208",
       "dahl-inference-100m-tokens-20261209",
@@ -1027,6 +1033,7 @@
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
       "gemini-decisions-api-free-tier-20261208",
       "gemini-nano-banana-3-free-20261209",
+      "gemini-team-30day-trial-2026-12-10",
       "genspark-ban-mei-ri-100-200-credits-he-xin-200credits",
       "german-advent-calendar-door-7-20261207",
       "gigsky-visa-free-esim-20261208",
@@ -1067,6 +1074,7 @@
       "google-gemini-dang-an-suan-li-yong-liang-ji-liang-5-xiao-shi",
       "google-imagefx-zhang-hao-mei-ri-yue-ke-sheng-cheng-80-zhang",
       "google-jules-mian-fei-dang-mei-24-xiao-google-jules-dang-24",
+      "google-ultra-gemini4-pilot-2026-12-09",
       "gotd-iphone-free-20261210-alice",
       "gotd-minitool-video-converter-61-20261207",
       "gotd-thundersoft-pc-optimizer-20261207",
@@ -1180,12 +1188,14 @@
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
       "ios-paid-apps-gone-free-20261209",
+      "ios-phone-storage-cleaner-shiny-2026-12-11",
       "ios-photoriver-classic-iap-free-20261210",
       "ios-poca-pro-lifetime-free-20261209",
       "ios-pulsedrive-free-20261209",
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
+      "ios-text-bubble-lifetime-2026-12-11",
       "ios-tripzip-free-20261209",
       "ios-vector-z-free-099-20261210",
       "ios-zhougong-jiemeng-free-20261208",
@@ -1289,6 +1299,7 @@
       "meoo-newuser-5000",
       "merry-shipmas-100-openai-20261208",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
+      "meta-muse-ember-1-1-free-2026-12",
       "meta-muse-ember-11-free-to-dec15-20261210",
       "meta-muse-ember-free-trial-20261209",
       "meta-muse-taiwan-open-free-20261210",
@@ -1451,6 +1462,7 @@
       "qoder-dev-pass-ultra-oss",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
       "qoder-minimax-m4-2026-12-10",
+      "qoder-minimax-m4-free-2026-12-08",
       "qoder-minimax-m4-free-2026-12-12",
       "qoder-minimax-m4-free-20261208",
       "qoder-minimax-m4-free-5d-20261209",
@@ -1581,6 +1593,7 @@
       "steam-free-weekend-speed-freeks-20261205",
       "steel-launch-30-credits-20261210",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
+      "step5-opencode-free-2026-12-08",
       "step5-opencode-free-20261208",
       "step5-opencode-free-dec2026",
       "stepfun-step-code-step5-free",
@@ -1614,6 +1627,7 @@
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
+      "teleai-10b-token-2026-11-27",
       "teleai-10b-token-20261208",
       "teleai-10b-tokens-20261203",
       "teleai-10b-tokens-20261215",
@@ -1642,6 +1656,7 @@
       "tencent-openclaw-1month-dec2026",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
+      "tencent-openclaw-server-free-2026-12",
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-1m-per-model-20261208",
       "tencent-tokenhub-1m-per-model-20261209",
@@ -1702,6 +1717,7 @@
       "trae-minimax-m4-new-user-20261206",
       "trae-minimax-m4-new-user-free-2026-12",
       "trae-minimax-m4-new-user-free-20261206",
+      "trae-minimax-m4-newuser-2026-12-09",
       "trae-minimax-m4-newuser-dec2026",
       "trae-minimax-m4-newuser-free-20261209",
       "trae-newuser-1500",
@@ -1880,6 +1896,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T21:24:29.014Z"
+    "freshestAt": "2026-12-10T21:54:31.746Z"
   }
 }
