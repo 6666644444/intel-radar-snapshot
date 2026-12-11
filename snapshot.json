@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T19:25:04+08:00",
+  "generatedAt": "2026-12-11T19:54:45+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-11T11:24:36.256Z"
+      "exportedAt": "2026-12-11T11:54:28.684Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T19:24:52.411+08:00"
+      "exportedAt": "2026-12-11T19:54:30.717+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-11T11:24:36.256Z",
+    "updatedAt": "2026-12-11T11:54:28.684Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -65,9 +65,9 @@
     ],
     "totals": {
       "platforms": 147,
-      "scored": 31,
+      "scored": 30,
       "purchasable": 4,
-      "pending": 172
+      "pending": 174
     },
     "allIds": [
       "api-108-186-180-92",
@@ -343,7 +343,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T19:24:52.411+08:00",
+    "updatedAt": "2026-12-11T19:54:30.717+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -387,10 +387,10 @@
       }
     ],
     "totals": {
-      "offers": 1567,
-      "active": 499,
+      "offers": 1580,
+      "active": 493,
       "verified": 56,
-      "unverified": 933,
+      "unverified": 947,
       "expired": 84,
       "queue": 478,
       "expiredExcluded": 0
@@ -512,6 +512,7 @@
       "647",
       "656",
       "669",
+      "66api-linuxdo-10yuan-20261211",
       "676",
       "685",
       "686",
@@ -630,6 +631,7 @@
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "asari-ai-20-usd-credits-20261231",
+      "asari-ai-new-user-20usd-20261211",
       "asari-ai-newuser-20usd-20261231",
       "ashampoo-backup-pro-26-free-20261209",
       "ashampoo-sharpen-5-lifetime-free-20261208",
@@ -912,6 +914,7 @@
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
+      "focus-stacker-pro-giveaway-20261218",
       "focus-stacker-pro-lifetime-giveaway-20261218",
       "fortytwo-deepseek-daily-3m-20261208",
       "fr-20261205-aws-amplify-basic",
@@ -1148,6 +1151,7 @@
       "happy-scribe-mian-fei-dang-hui-yi-lu-happy-scribe-dang-10-fen",
       "happycapy-mian-fei-dang-yun-duan-sha-he-happycapy-dang",
       "hasleo-disk-clone-pro-1yr-giveaway-20261210",
+      "hasleo-disk-clone-pro-free-20261211",
       "hasleo-wintousb-1yr-wisecleaner-20261206",
       "hetzner-inference-api-free-20261208",
       "hetzner-inference-api-shi-yan-qi-mian-fei-hetzner-inference-api",
@@ -1345,6 +1349,7 @@
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "mem0-hobby-dang-ai-ji-yi-ceng-api-mem0-hobby-dang-1-wan-ci",
+      "mengma-50000-images-20261211",
       "meoo-newuser-5000",
       "merry-shipmas-100-openai-20261208",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
@@ -1405,11 +1410,13 @@
       "muse-invite-10b-token-nsfukq-20261206",
       "n8n-she-qu-ban-yong-jiu-gong-neng-jin",
       "nameslink-xyz-domain-free-1yr",
+      "nameslink-xyz-domain-free-year-20261211",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
       "nebius-builder-125-credits",
       "nerdconf-merry-shipmas-100-openai-20261207",
       "nero-ai-video-upscaler-pro-free-1yr-20261211",
+      "nero-ai-video-upscaler-pro-free-year-20261211",
       "nero-backitup-2026-1yr-free-20261205",
       "netcup-eos-200-eur-monthly-2026-12",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
@@ -1549,6 +1556,7 @@
       "recraft-free-ban-mei-ri-50-dian-mei-zhong-feng-3-ci",
       "reducto-wen-dang-jie-xi-api-standard-dang-reducto-wen-dang-jie",
       "regolo-ai-30-tian-mian-fei-shi-yong-regolo-ai-30-tian-100-wan",
+      "relayrouter-new-user-050-20261210",
       "relayrouter-newuser-credit-20261209",
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
       "replit-starter-dang-agent-yong-liang-wei-mei-ri",
@@ -1611,6 +1619,7 @@
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
       "sensetime-raccoon-9000-20261210",
+      "sensetime-raccoon-9000-credits-20261210",
       "sensetime-xiaohuanxiong-9000-credits-2026-12",
       "sensetime-xiaohuanxiong-9000-points-20261210",
       "serpapi-mian-fei-dang-sou-suo-yin-qing-serpapi-dang-250-ci",
@@ -1628,6 +1637,7 @@
       "siliconflow-xing41-free",
       "siliconflow-xing41-free-20261207",
       "siliconflow-xing41-free-20261215",
+      "siliconflow-xing41-preview-free-20261215",
       "simafri-free-vps-2026-12-10",
       "simafri-free-vps-20261210",
       "slidesai-mian-fei-ban-mei-yue-200-ai-slidesai-ban",
@@ -1655,6 +1665,7 @@
       "steam-free-weekend-across-the-obelisk-20261205",
       "steam-free-weekend-everybodys-golf-hot-shots-20261205",
       "steam-free-weekend-speed-freeks-20261205",
+      "steam-palworld-free-weekend-20261215",
       "steel-launch-30-credits-20261210",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
       "step5-opencode-free-2026-12-08",
@@ -1799,6 +1810,7 @@
       "ttsmaker-dang-mei-zhou-20-000-zi-fu-bu-000-zi-fu",
       "tu-si-ai-she-qu-duan-ke-zai-xian-chu-tu-0-01-yuan",
       "turboscribe-mian-fei-dang-mei-tian-zhuan-xie-turboscribe-dang",
+      "tutkit-chip-advent-20261211",
       "udio-dang-10-ji-fen-yong-wan-hou-ke-10-ji-fen",
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
       "ulzix-deepseek-v4-1-flash-free-unlimited-20261206",
@@ -1889,6 +1901,7 @@
       "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
+      "workbuddy-follow-50-credits-20261211",
       "workbuddy-hy4-flash-free",
       "wps-ai-zhu-ce-yong-hu-mei-ri-xiang-ai",
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
@@ -1967,6 +1980,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-11T11:24:36.256Z"
+    "freshestAt": "2026-12-11T11:54:28.684Z"
   }
 }
