@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T01:24:57+08:00",
+  "generatedAt": "2026-12-12T01:54:52+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-11T17:24:25.990Z"
+      "exportedAt": "2026-12-11T17:54:27.801Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-11T17:24:26.616Z"
+      "exportedAt": "2026-12-11T17:54:28.797Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-12T01:24:27.981+08:00"
+      "exportedAt": "2026-12-12T01:54:29.160+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 6,
+    "total": 7,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-11T17:24:25.990Z",
+    "updatedAt": "2026-12-11T17:54:27.801Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -250,8 +250,8 @@
       }
     ],
     "totals": {
-      "events": 87,
-      "confirmed": 41,
+      "events": 88,
+      "confirmed": 42,
       "pending": 14,
       "products": 20
     },
@@ -317,6 +317,7 @@
       "91",
       "92",
       "93",
+      "94",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -347,7 +348,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-12T01:24:27.981+08:00",
+    "updatedAt": "2026-12-12T01:54:29.160+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -391,13 +392,13 @@
       }
     ],
     "totals": {
-      "offers": 1604,
-      "active": 481,
+      "offers": 1610,
+      "active": 482,
       "verified": 56,
-      "unverified": 961,
+      "unverified": 964,
       "expired": 85,
       "queue": 478,
-      "expiredExcluded": 8
+      "expiredExcluded": 7
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -445,6 +446,7 @@
       "1116",
       "115-18th-anniversary-20261210",
       "115-18th-anniversary-space-2026-12-10",
+      "115-life-storage-20261212",
       "1193",
       "1194",
       "1195",
@@ -635,6 +637,7 @@
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "asari-20usd-20261231",
+      "asari-20usd-credits-20261231",
       "asari-ai-20-usd-credits-20261231",
       "asari-ai-20usd-newuser-20261231",
       "asari-ai-new-user-20usd-20261211",
@@ -732,6 +735,7 @@
       "chatgpt-business-gift",
       "chatgpt-business-plugin-290-2026-12",
       "chatgpt-business-plugin-credits-20261209",
+      "chatgpt-business-plugins-290-20261210",
       "chatgpt-business-plugins-290-dec2026",
       "chatgpt-business-plugins-dec-290",
       "chatgpt-codex-reset-card",
@@ -1132,6 +1136,7 @@
       "google-gemini-dang-an-suan-li-yong-liang-ji-liang-5-xiao-shi",
       "google-imagefx-zhang-hao-mei-ri-yue-ke-sheng-cheng-80-zhang",
       "google-jules-mian-fei-dang-mei-24-xiao-google-jules-dang-24",
+      "google-maps-demo-key-20261211",
       "google-ultra-gemini4-pilot-2026-12-09",
       "gotd-iphone-free-20261210-alice",
       "gotd-minitool-video-converter-61-20261207",
@@ -1307,6 +1312,7 @@
       "kou-zi-coze-guo-nei-ban-kou-zi-coze-1500-ji-fen",
       "kou-zi-coze-zi-jie-kou-zi-coze",
       "kouzi-daily-120-points-2026-12",
+      "krafton-raon1-mini-free-api-20261211",
       "krea-ai-dang-wei-mei-ri-bu-chong-de-suan",
       "krea-mian-fei-dang-mei-ri-100-compute-krea-dang",
       "ksyun-starflow-newuser",
@@ -1790,6 +1796,7 @@
       "tian-yi-yun-pan-ai-huang-jin-bo-tian-yi-yun-pan-huang-jin-bo",
       "tianyi-ai-10b-202612",
       "tianyi-ai-1b-token-2026-12-10",
+      "tianyi-ai-1b-token-20261215",
       "tianyi-ai-xing41-10b-tokens-20261210",
       "tianyi-xing41-10b",
       "tinsel-alpha-free-20261209",
@@ -2008,6 +2015,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-11T17:24:25.990Z"
+    "freshestAt": "2026-12-11T17:54:27.801Z"
   }
 }
