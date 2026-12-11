@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T17:24:51+08:00",
+  "generatedAt": "2026-12-11T17:54:35+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-11T09:24:39.674Z"
+      "exportedAt": "2026-12-11T09:54:24.815Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T17:24:48.614+08:00"
+      "exportedAt": "2026-12-11T17:54:26.430+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-11T09:24:39.674Z",
+    "updatedAt": "2026-12-11T09:54:24.815Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -343,7 +343,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T17:24:48.614+08:00",
+    "updatedAt": "2026-12-11T17:54:26.430+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -387,10 +387,10 @@
       }
     ],
     "totals": {
-      "offers": 1552,
-      "active": 489,
+      "offers": 1567,
+      "active": 499,
       "verified": 56,
-      "unverified": 928,
+      "unverified": 933,
       "expired": 84,
       "queue": 478,
       "expiredExcluded": 0
@@ -629,6 +629,7 @@
       "arena-ai-50-starter",
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
+      "asari-ai-20-usd-credits-20261231",
       "asari-ai-newuser-20usd-20261231",
       "ashampoo-backup-pro-26-free-20261209",
       "ashampoo-sharpen-5-lifetime-free-20261208",
@@ -722,6 +723,7 @@
       "chatgpt-business-gift",
       "chatgpt-business-plugin-290-2026-12",
       "chatgpt-business-plugin-credits-20261209",
+      "chatgpt-business-plugins-dec-290",
       "chatgpt-codex-reset-card",
       "chatgpt-enterprise-dots-trial-20261205",
       "chatgpt-free-wang-ye-app-shi-yong-2026-08-06-gpt",
@@ -735,6 +737,7 @@
       "civitai-bai-piao-buzz-de-san-tiao-guan-fang",
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
       "claude-duet-500-weekly-2026-12",
+      "claude-duet-december-500-weekly-20270108",
       "claude-duet-weekly-500-20270108",
       "claude-for-open-source",
       "claude-for-open-source-fu-he-tiao-jian-claude-for-open-source",
@@ -909,6 +912,7 @@
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
+      "focus-stacker-pro-lifetime-giveaway-20261218",
       "fortytwo-deepseek-daily-3m-20261208",
       "fr-20261205-aws-amplify-basic",
       "fr-20261205-chatgpt-enterprise-trial",
@@ -1143,6 +1147,7 @@
       "hanzo-5usd",
       "happy-scribe-mian-fei-dang-hui-yi-lu-happy-scribe-dang-10-fen",
       "happycapy-mian-fei-dang-yun-duan-sha-he-happycapy-dang",
+      "hasleo-disk-clone-pro-1yr-giveaway-20261210",
       "hasleo-wintousb-1yr-wisecleaner-20261206",
       "hetzner-inference-api-free-20261208",
       "hetzner-inference-api-shi-yan-qi-mian-fei-hetzner-inference-api",
@@ -1273,6 +1278,7 @@
       "kimi-ppt-zhu-shou-ban-jin-3-ci-sheng-cheng-3-ci-kimi",
       "kimi-wang-ye-app-shi-yong-kimi-k2-shou-kimi",
       "kimi-yue-zhi-an-mian-kimi-49-yuan-kimi",
+      "kiro-10000-bonus-credits-20270131",
       "kiro-aws-kiro-xue-sheng-ban-1000-credits-1-nian-1000credits",
       "kiro-free-50",
       "kiro-mian-fei-dang-50-credits-han-claude-kiro-dang-50credits",
@@ -1290,6 +1296,7 @@
       "kuai-shou-codeflicker-free-ji-hua-50-ji-kuai-shou-codeflicker",
       "landingai-ade-1000-credits-20261210",
       "langchain-academy-agentic-advent-free-exam-code-20261210",
+      "langsmith-plus-free-new-subscribers-2026",
       "langsmith-plus-free-new-subscribers-2026-12-31",
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
       "leaflow-fleet-free",
@@ -1397,10 +1404,12 @@
       "muse-hk-register-code-trze60-1b-20261210",
       "muse-invite-10b-token-nsfukq-20261206",
       "n8n-she-qu-ban-yong-jiu-gong-neng-jin",
+      "nameslink-xyz-domain-free-1yr",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
       "nebius-builder-125-credits",
       "nerdconf-merry-shipmas-100-openai-20261207",
+      "nero-ai-video-upscaler-pro-free-1yr-20261211",
       "nero-backitup-2026-1yr-free-20261205",
       "netcup-eos-200-eur-monthly-2026-12",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
@@ -1505,8 +1514,10 @@
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
       "qoder-cn-daily-credits",
+      "qoder-cn-minimax-m4-free-20261212",
       "qoder-cn-newbie-giftcard-2026-12",
       "qoder-dev-pass-ultra-oss",
+      "qoder-developer-pass-oss-ultra-1mo",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
       "qoder-minimax-m4-2026-12-10",
       "qoder-minimax-m4-free-2026-12-08",
@@ -1695,7 +1706,9 @@
       "teleai-xing41-10b-tokens-free-20261215",
       "teleai-xing41-1b-tokens-20261206",
       "teleai-xing41-1b-tokens-20261209",
+      "teleai-xing41-1b-tokens-20261215",
       "telnyx-25usd",
+      "tencent-cloud-openclaw-server-free-1mo",
       "tencent-cloudbase-10b-tokens-20261207",
       "tencent-cloudbase-1b-tokens-100k-images-20261206",
       "tencent-cloudbase-1b-tokens-20261231",
@@ -1761,6 +1774,7 @@
       "tothost-vps-trial",
       "trae-cn-minimax-m4-2026-12-10",
       "trae-cn-minimax-m4-free-20261209",
+      "trae-cn-minimax-m4-new-user-20261216",
       "trae-cn-minimax-m4-newuser-20261216",
       "trae-daily-checkin",
       "trae-invite-500",
@@ -1865,6 +1879,7 @@
       "wiro-for-startups-5000-20261210",
       "wiro-student-200-202612",
       "wiro-student-200usd-20261208",
+      "wiro-students-200-usd-credits",
       "wise-care-365-pro-lifetime-winningpc-20261207",
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-hasleo-wintousb-20261205",
@@ -1952,6 +1967,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-11T09:24:39.674Z"
+    "freshestAt": "2026-12-11T09:54:24.815Z"
   }
 }
