@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T11:25:35+08:00",
+  "generatedAt": "2026-12-11T11:54:52+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-11T03:24:30.957Z"
+      "exportedAt": "2026-12-11T03:54:26.849Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T11:24:43.394+08:00"
+      "exportedAt": "2026-12-11T11:54:28.613+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 3,
-    "total": 3,
+    "reset": 1,
+    "free": 14,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-11T03:24:30.957Z",
+    "updatedAt": "2026-12-11T03:54:26.849Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -244,7 +244,7 @@
       }
     ],
     "totals": {
-      "events": 81,
+      "events": 82,
       "confirmed": 38,
       "pending": null,
       "products": null
@@ -305,6 +305,7 @@
       "85",
       "86",
       "87",
+      "88",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -335,7 +336,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T11:24:43.394+08:00",
+    "updatedAt": "2026-12-11T11:54:28.613+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -379,10 +380,10 @@
       }
     ],
     "totals": {
-      "offers": 1511,
-      "active": 466,
+      "offers": 1525,
+      "active": 468,
       "verified": 57,
-      "unverified": 911,
+      "unverified": 923,
       "expired": 79,
       "queue": 478,
       "expiredExcluded": 3
@@ -725,6 +726,7 @@
       "chroma-cloud-xiang-liang-shu-ju-ku-starter-chroma-cloud-xiang",
       "civitai-bai-piao-buzz-de-san-tiao-guan-fang",
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
+      "claude-duet-500-weekly-2026-12",
       "claude-for-open-source",
       "claude-for-open-source-fu-he-tiao-jian-claude-for-open-source",
       "claude-for-oss-6m-ultra-20261206",
@@ -865,8 +867,10 @@
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
       "exa-search-api-10m-promo-codes-20261205",
       "exa-search-api-xin-zhang-hao-song-20-mei-yuan-chu-20-mei-yuan",
+      "exa-starter-10-plus-10-2026-12-11",
       "explorerfocus-2-2-9-gotd-20261209",
       "factory-droid-free-0",
+      "factory-guildmas-50-credits-2026-12-11",
       "fal-ai-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-mian-shen-qing",
       "fallout76-free-weekend-20261205",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
@@ -1171,6 +1175,7 @@
       "ios-apps-just-went-free-rfs-20261208",
       "ios-backtrainer-free-2026-12-10",
       "ios-db-meter-free-2026-12-10",
+      "ios-decaf-art-feed-2026-12-11",
       "ios-frameforge-pro-free-20261209",
       "ios-free-100-apps-20261208",
       "ios-free-20261205",
@@ -1190,6 +1195,7 @@
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
       "ios-horizon-calendar-free",
+      "ios-little-compass-growth-2026-12-11",
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
       "ios-paid-apps-gone-free-20261209",
@@ -1200,6 +1206,8 @@
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
+      "ios-slotted-workout-planner-2026-12-11",
+      "ios-story-time-read-play-learn-2026-12-11",
       "ios-text-bubble-lifetime-2026-12-11",
       "ios-tripzip-free-20261209",
       "ios-vector-z-free-099-20261210",
@@ -1365,6 +1373,7 @@
       "nebius-builder-125-credits",
       "nerdconf-merry-shipmas-100-openai-20261207",
       "nero-backitup-2026-1yr-free-20261205",
+      "netcup-eos-200-eur-monthly-2026-12",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
       "nodaroo-free-container-20261206",
       "nodaroo-free-vps-restock-20261206",
@@ -1379,6 +1388,7 @@
       "novita-ai-ling-3-0-flash-fin-xian-novita-ai-30-tian",
       "novita-ai-xin-yong-hu-sandbox-zeng-jin-novita-ai-sandbox-zeng",
       "nscc-100m-newuser-20261205",
+      "nuwax-login-4000-credits-free-cloud-pc-2026-12-11",
       "nvidia-build-nvidia-com-nim-api-nvidia-build-nvidia-com-000-ci",
       "nvidia-nim-jia-ru-de-nvidia-developer-program-hou-ke-deepseek",
       "ocr-space-mian-fei-ocr-api-mei-yue-ocr-space-ocr-api-25000-ci",
@@ -1414,6 +1424,7 @@
       "pause-premium-december-free-2026-12-10",
       "pause-premium-free-december-20261206",
       "peek-calendar-ios-free-20261209",
+      "perch-ai-starter-20k-pt-2026-12-11",
       "perplexity-free-api",
       "perplexity-orchestrator-flash-free-2026-12-15",
       "perplexity-orchestrator-flash-free-20261215",
@@ -1538,6 +1549,7 @@
       "runway-mian-fei-dang-yi-ci-xing-125-runway-dang-125credits",
       "sail-research-tui-li-api-mei-yue-5-sail-research-tui-li-api-5",
       "sambanova-cloud-wei-bang-ding-zhi-fu-fang-shi-zi-20-ci",
+      "sandbase-100-free-data-calls-daily-2026-12",
       "sandscale-100-vcpu-hours",
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
       "scaledown-5-models-dec-free",
@@ -1580,6 +1592,7 @@
       "slowedlab-free-20261205",
       "smallest-ai-yu-yin-api-zhu-ce-song-smallest-ai-yu-yin-api-10",
       "snowflake-30-tian-shi-yong-400-mei-yuan-snowflake-30-tian-400",
+      "solare-free-vps-2026-12-11",
       "somark-oxr-free",
       "sonix-mian-fei-shi-yong-xin-zhang-hao-sonix-30-fen-zhong",
       "sonohush-ios-free-20261205",
@@ -1632,6 +1645,7 @@
       "synthmaster-2-free-week-2026-12-14",
       "synthmaster-2-ipad-free-20261207",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
+      "tarka-starter-5-credit-2026-12-11",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
       "teleai-10b-token-2026-11-27",
@@ -1704,6 +1718,7 @@
       "together-ai-zhu-ce-zeng-jin-you-xiang-zhu-ce-ji-song-yi-ci-1",
       "token-harbor-free-20261210",
       "token-harbor-free-allowance-20261210",
+      "token-lab-5-points-2026-12-11",
       "tong-yi-ling-ma-yi-geng-ming-qoder-tong-yi-ling-ma-100-ji-fen",
       "tong-yi-ling-ma-yi-yu-2026-05-20-geng-ming-wei-000credits",
       "tong-yi-qian-wen-kai-fa-zhe-ce-guan-fang-ming-ma-2025-nian",
@@ -1903,6 +1918,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-11T03:24:30.957Z"
+    "freshestAt": "2026-12-11T03:54:26.849Z"
   }
 }
