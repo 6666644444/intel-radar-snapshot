@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T03:24:55+08:00",
+  "generatedAt": "2026-12-12T03:54:57+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-11T19:24:35.964Z"
+      "exportedAt": "2026-12-11T19:54:25.393Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-12T03:24:52.708+08:00"
+      "exportedAt": "2026-12-12T03:54:27.291+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 9,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-11T19:24:35.964Z",
+    "updatedAt": "2026-12-11T19:54:25.393Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 148,
+      "platforms": 149,
       "scored": 30,
       "purchasable": 4,
       "pending": 177
@@ -140,6 +140,7 @@
       "api-ohmygpt",
       "api-omniakey",
       "api-open7x",
+      "api-openlux",
       "api-openmodel",
       "api-openox",
       "api-openrouter",
@@ -348,7 +349,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-12T03:24:52.708+08:00",
+    "updatedAt": "2026-12-12T03:54:27.291+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -392,10 +393,10 @@
       }
     ],
     "totals": {
-      "offers": 1610,
-      "active": 481,
+      "offers": 1619,
+      "active": 483,
       "verified": 56,
-      "unverified": 964,
+      "unverified": 967,
       "expired": 86,
       "queue": 478,
       "expiredExcluded": 7
@@ -553,6 +554,7 @@
       "ace-music-daily",
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
       "across-obelisk-free-weekend-20261205",
+      "agenta-hobby-free-500-credits",
       "agentbarn-10-usd-free-credits-20261206",
       "agentrouter-175-signup-20261209",
       "agentrouter-50-api-credits-20261207",
@@ -796,6 +798,7 @@
       "coze-daily-120-points-dec15",
       "coze-trae-lite-daily-120-20261215",
       "crab-ai-kivio-double12-trial-5-20261208",
+      "croli-free-3500-credits-opus-20261211",
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
       "ctyun-ai-10b-tokens-20261215",
       "ctyun-research-gpu-7d",
@@ -1252,6 +1255,7 @@
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
       "ios-horizon-calendar-free",
+      "ios-kadence-free-20261211",
       "ios-little-compass-growth-2026-12-11",
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
@@ -1263,11 +1267,13 @@
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
+      "ios-rotaeno-free-20261211",
       "ios-slotted-workout-planner-2026-12-11",
       "ios-story-time-read-play-learn-2026-12-11",
       "ios-text-bubble-lifetime-2026-12-11",
       "ios-tripzip-free-20261209",
       "ios-vector-z-free-099-20261210",
+      "ios-voice-changer-eqo-lifetime-20261212",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
       "ipv64-ddns",
@@ -1445,6 +1451,7 @@
       "nero-backitup-2026-1yr-free-20261205",
       "netcup-eos-200-eur-monthly-2026-12",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
+      "nhn-cloud-startup-credits-20261211",
       "nodaroo-free-container-20261206",
       "nodaroo-free-vps-restock-20261206",
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
@@ -1715,6 +1722,7 @@
       "subq-savant-15-usd-newuser-20261205",
       "suno-dang-shua-xin-50-ji-fen-guan-fang-50-ji-fen",
       "suno-mian-fei-dang-mei-ri-50-credits-suno-dang-50credits",
+      "superlinked-sie-serverless-20-credits",
       "supermemory-free-dang-ai-ji-yi-ceng-api-supermemory-free-dang",
       "supershot-pro-free-unlock-ios-2026-12",
       "supershot-zhang-jie-ping-pro-jie-suo-0-yuan",
@@ -1729,6 +1737,7 @@
       "synthmaster-2-free-week-2026-12-14",
       "synthmaster-2-ipad-free-20261207",
       "synthmaster2-free-20261214",
+      "tabstack-mozilla-10000-free-credits",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tarka-starter-5-credit-2026-12-11",
       "tavily-search-api-1000-ge-api-credits",
@@ -1797,6 +1806,7 @@
       "tianyi-ai-10b-202612",
       "tianyi-ai-1b-token-2026-12-10",
       "tianyi-ai-1b-token-20261215",
+      "tianyi-ai-cloud-pc-1month-20261211",
       "tianyi-ai-xing41-10b-tokens-20261210",
       "tianyi-xing41-10b",
       "tinsel-alpha-free-20261209",
@@ -2015,6 +2025,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-11T19:24:35.964Z"
+    "freshestAt": "2026-12-11T19:54:25.393Z"
   }
 }
