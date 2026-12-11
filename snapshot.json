@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T07:55:05+08:00",
+  "generatedAt": "2026-12-11T08:25:17+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-10T23:54:33.468Z"
+      "exportedAt": "2026-12-11T00:24:45.755Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T07:54:34.540+08:00"
+      "exportedAt": "2026-12-11T08:25:10.700+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 1,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-10T23:54:33.468Z",
+    "updatedAt": "2026-12-11T00:24:45.755Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -65,9 +65,9 @@
     ],
     "totals": {
       "platforms": 142,
-      "scored": 26,
+      "scored": 25,
       "purchasable": 4,
-      "pending": 166
+      "pending": 167
     },
     "allIds": [
       "api-108-186-180-92",
@@ -333,7 +333,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T07:54:34.540+08:00",
+    "updatedAt": "2026-12-11T08:25:10.700+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -377,13 +377,13 @@
       }
     ],
     "totals": {
-      "offers": 1506,
+      "offers": 1507,
       "active": 466,
       "verified": 57,
       "unverified": 908,
-      "expired": 72,
+      "expired": 79,
       "queue": 475,
-      "expiredExcluded": 9
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1402,6 +1402,7 @@
       "outsystems-aws-cert-exam-draw-20261213",
       "ovhcloud-ai-endpoints-mian-zhu-ce-ni-ming-ovhcloud-ai-endpoints",
       "packet-ai-token-factory-free",
+      "packet-token-factory-free-20261216",
       "paddleocr-guan-wang-mian-fei-api-mei-ri-paddleocr-guan-wang-api",
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
       "pause-premium-december-free-2026-12-10",
@@ -1896,6 +1897,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-10T23:54:33.468Z"
+    "freshestAt": "2026-12-11T00:24:45.755Z"
   }
 }
