@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T21:24:40+08:00",
+  "generatedAt": "2026-12-11T21:54:52+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-11T13:24:24.178Z"
+      "exportedAt": "2026-12-11T13:54:28.301Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T21:24:25.551+08:00"
+      "exportedAt": "2026-12-11T21:54:29.318+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 12,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-11T13:24:24.178Z",
+    "updatedAt": "2026-12-11T13:54:28.301Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -221,8 +221,16 @@
   },
   "reset": {
     "title": "Reset Radar",
-    "updatedAt": "2026-12-03T07:47:00.000Z",
+    "updatedAt": "2026-12-05T22:05:00.000Z",
     "latest": [
+      {
+        "id": "91",
+        "title": "Google Antigravity 12月6日凌晨全球统一重置 Gemini 额度",
+        "grade": "B",
+        "occurredAt": "2026-12-05T22:05:00.000Z",
+        "product": "Antigravity",
+        "sourceUrl": "https://antigravityreset.net/?utm_source=aigclist.com&utm_medium=referral&utm_campaign=navigation"
+      },
       {
         "id": "reset-2026-12-01-codex-global-preview",
         "title": "Tibo 预告 ChatGPT/Codex 全局重置：12 月 2 日 16:00 PST 执行",
@@ -238,19 +246,11 @@
         "occurredAt": "2026-12-03T07:47:00.000Z",
         "product": "ChatGPT / Codex",
         "sourceUrl": "https://x.com/thsottiaux/status/2128395632465576043"
-      },
-      {
-        "id": "73",
-        "title": "OpenAI 12月2日全球统一重置 ChatGPT 与 Codex 用量额度",
-        "grade": "A",
-        "occurredAt": "2026-12-03T00:00:00.000Z",
-        "product": "ChatGPT、Codex",
-        "sourceUrl": "https://alfw.ai/article/openai-global-reset-dec-2-shared-pool/"
       }
     ],
     "totals": {
-      "events": 84,
-      "confirmed": 39,
+      "events": 85,
+      "confirmed": 40,
       "pending": null,
       "products": null
     },
@@ -313,6 +313,7 @@
       "88",
       "89",
       "90",
+      "91",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -343,7 +344,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T21:24:25.551+08:00",
+    "updatedAt": "2026-12-11T21:54:29.318+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -387,10 +388,10 @@
       }
     ],
     "totals": {
-      "offers": 1580,
-      "active": 492,
+      "offers": 1592,
+      "active": 491,
       "verified": 56,
-      "unverified": 947,
+      "unverified": 952,
       "expired": 85,
       "queue": 478,
       "expiredExcluded": 0
@@ -631,6 +632,7 @@
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "asari-ai-20-usd-credits-20261231",
+      "asari-ai-20usd-newuser-20261231",
       "asari-ai-new-user-20usd-20261211",
       "asari-ai-newuser-20usd-20261231",
       "ashampoo-backup-pro-26-free-20261209",
@@ -646,6 +648,7 @@
       "autoclaw-220-5000-credits-20261206",
       "autoclaw-newuser-200m",
       "autoclaw-upgrade-5000",
+      "autoclaw-xiaohongshu-1000-credits",
       "aws-bedrock-xin-zhang-hao-tong-yong-zeng-aws-bedrock",
       "aws-free-tier-200-nocard-2026-12",
       "aws-new-free-plan-200-credits-20261205",
@@ -739,6 +742,7 @@
       "civitai-bai-piao-buzz-de-san-tiao-guan-fang",
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
       "claude-duet-500-weekly-2026-12",
+      "claude-duet-500-weekly-20261210",
       "claude-duet-december-500-weekly-20270108",
       "claude-duet-weekly-500-20270108",
       "claude-for-open-source",
@@ -837,6 +841,7 @@
       "doubao-teacher-6mo-20261207",
       "doubao-teacher-6months-20261208",
       "doubao-teacher-6months-20270131",
+      "doubao-teacher-membership-20261210",
       "doubao-work-1000-credits-20261213",
       "doubao-work-entry-gift-2026-12-13",
       "doubao-work-gift-1000-20261130",
@@ -915,6 +920,7 @@
       "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
       "focus-stacker-pro-giveaway-20261218",
+      "focus-stacker-pro-lifetime-20261218",
       "focus-stacker-pro-lifetime-giveaway-20261218",
       "fortytwo-deepseek-daily-3m-20261208",
       "fr-20261205-aws-amplify-basic",
@@ -1105,6 +1111,7 @@
       "google-ai-ultra-gemini4-coding-pilot-20270109",
       "google-ai-ultra-tw",
       "google-antigravity-free",
+      "google-cloud-express-gemini-90d",
       "google-cloud-gemini-express-mode-90d-20261210",
       "google-cloud-natural-language-api-mei-yue-mian-google-cloud",
       "google-cloud-speech-to-text-mei-yue-mian-google-cloud-speech-to",
@@ -1300,6 +1307,7 @@
       "kuai-shou-codeflicker-free-ji-hua-50-ji-kuai-shou-codeflicker",
       "landingai-ade-1000-credits-20261210",
       "langchain-academy-agentic-advent-free-exam-code-20261210",
+      "langsmith-plus-free-new-20261231",
       "langsmith-plus-free-new-subscribers-2026",
       "langsmith-plus-free-new-subscribers-2026-12-31",
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
@@ -1352,6 +1360,7 @@
       "mengma-50000-images-20261211",
       "meoo-newuser-5000",
       "merry-shipmas-100-openai-20261208",
+      "merry-shipmas-hackathon-20261212",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
       "meta-muse-ember-1-1-free-2026-12",
       "meta-muse-ember-11-free-to-dec15-20261210",
@@ -1410,6 +1419,7 @@
       "muse-invite-10b-token-nsfukq-20261206",
       "n8n-she-qu-ban-yong-jiu-gong-neng-jin",
       "nameslink-xyz-domain-free-1yr",
+      "nameslink-xyz-domain-free-20261211",
       "nameslink-xyz-domain-free-year-20261211",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
@@ -1598,6 +1608,7 @@
       "runway-mian-fei-dang-yi-ci-xing-125-runway-dang-125credits",
       "sail-research-tui-li-api-mei-yue-5-sail-research-tui-li-api-5",
       "sambanova-cloud-wei-bang-ding-zhi-fu-fang-shi-zi-20-ci",
+      "sandbase-100-free-calls-daily",
       "sandbase-100-free-data-calls-daily-2026-12",
       "sandscale-100-vcpu-hours",
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
@@ -1735,6 +1746,7 @@
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
       "tencent-openclaw-server-free-2026-12",
+      "tencent-openclaw-server-free-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-1m-per-model-20261208",
       "tencent-tokenhub-1m-per-model-20261209",
@@ -1776,6 +1788,7 @@
       "token-harbor-free-20261210",
       "token-harbor-free-allowance-20261210",
       "token-lab-5-points-2026-12-11",
+      "tokenplus-step5-free-20261211",
       "tong-yi-ling-ma-yi-geng-ming-qoder-tong-yi-ling-ma-100-ji-fen",
       "tong-yi-ling-ma-yi-yu-2026-05-20-geng-ming-wei-000credits",
       "tong-yi-qian-wen-kai-fa-zhe-ce-guan-fang-ming-ma-2025-nian",
@@ -1980,6 +1993,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-11T13:24:24.178Z"
+    "freshestAt": "2026-12-11T13:54:28.301Z"
   }
 }
