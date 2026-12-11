@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T23:25:12+08:00",
+  "generatedAt": "2026-12-11T23:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-11T15:24:48.552Z"
+      "exportedAt": "2026-12-11T15:54:23.802Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-11T23:25:03.780+08:00"
+      "exportedAt": "2026-12-11T23:54:25.585+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 1,
+    "reset": 1,
+    "free": 12,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-11T15:24:48.552Z",
+    "updatedAt": "2026-12-11T15:54:23.802Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 147,
+      "platforms": 148,
       "scored": 30,
       "purchasable": 4,
-      "pending": 174
+      "pending": 177
     },
     "allIds": [
       "api-108-186-180-92",
@@ -120,6 +120,7 @@
       "api-fun123-ai",
       "api-h-api",
       "api-hao-ai",
+      "api-koozhan-ai-酷站ai",
       "api-kuaiapi",
       "api-kuaiapi-net",
       "api-kukuai",
@@ -249,8 +250,8 @@
       }
     ],
     "totals": {
-      "events": 85,
-      "confirmed": 40,
+      "events": 86,
+      "confirmed": 41,
       "pending": null,
       "products": null
     },
@@ -314,6 +315,7 @@
       "89",
       "90",
       "91",
+      "92",
       "reset-2026-05-21-antigravity-3x-paid",
       "reset-2026-05-22-antigravity-3x-again",
       "reset-2026-07-12-codex-5h-lifted",
@@ -344,7 +346,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-11T23:25:03.780+08:00",
+    "updatedAt": "2026-12-11T23:54:25.585+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -388,10 +390,10 @@
       }
     ],
     "totals": {
-      "offers": 1592,
-      "active": 491,
+      "offers": 1604,
+      "active": 489,
       "verified": 56,
-      "unverified": 952,
+      "unverified": 961,
       "expired": 85,
       "queue": 478,
       "expiredExcluded": 0
@@ -631,6 +633,7 @@
       "arena-ai-50-starter",
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
+      "asari-20usd-20261231",
       "asari-ai-20-usd-credits-20261231",
       "asari-ai-20usd-newuser-20261231",
       "asari-ai-new-user-20usd-20261211",
@@ -728,6 +731,7 @@
       "chatgpt-business-gift",
       "chatgpt-business-plugin-290-2026-12",
       "chatgpt-business-plugin-credits-20261209",
+      "chatgpt-business-plugins-290-dec2026",
       "chatgpt-business-plugins-dec-290",
       "chatgpt-codex-reset-card",
       "chatgpt-enterprise-dots-trial-20261205",
@@ -743,6 +747,7 @@
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
       "claude-duet-500-weekly-2026-12",
       "claude-duet-500-weekly-20261210",
+      "claude-duet-500-weekly-20270108",
       "claude-duet-december-500-weekly-20270108",
       "claude-duet-weekly-500-20270108",
       "claude-for-open-source",
@@ -1075,6 +1080,7 @@
       "gamma-free-yong-hu-yi-ci-xing-400-credits-ke-400credits",
       "gamma-xin-400-credits-400credits",
       "gao-ding-ai-zai-xian-she-ji-yu-bian-ji-gong",
+      "gcloud-express-gemini-90d",
       "gcp-300-trial",
       "gcp-express-mode-gemini-90d-20261209",
       "ge-zhe-ppt-guan-fang-gong-gao-kou-jing-yong-jiu",
@@ -1360,6 +1366,7 @@
       "mengma-50000-images-20261211",
       "meoo-newuser-5000",
       "merry-shipmas-100-openai-20261208",
+      "merry-shipmas-100-openai-20261219",
       "merry-shipmas-hackathon-20261212",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
       "meta-muse-ember-1-1-free-2026-12",
@@ -1421,6 +1428,7 @@
       "nameslink-xyz-domain-free-1yr",
       "nameslink-xyz-domain-free-20261211",
       "nameslink-xyz-domain-free-year-20261211",
+      "nameslink-xyz-free-year-20261211",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
       "nebius-builder-125-credits",
@@ -1474,6 +1482,7 @@
       "packet-ai-token-factory-free",
       "packet-ai-token-factory-free-20261216",
       "packet-token-factory-free-20261216",
+      "packetai-token-factory-free-20261216",
       "paddleocr-guan-wang-mian-fei-api-mei-ri-paddleocr-guan-wang-api",
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
       "pause-premium-december-free-2026-12-10",
@@ -1528,6 +1537,7 @@
       "qiniu-conatus-daily-100m-20261208",
       "qiniu-conatus-daily-100m-20261231",
       "qiniu-conatus-daily100m-20261205",
+      "qiniu-conatus-free-20261231",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
       "qoder-cn-daily-credits",
@@ -1626,6 +1636,7 @@
       "scnet-maas-10m-glm53-flash-20261207",
       "scnet-new-user-100m-token-20261231",
       "scnet-newcomer-gpu-200-card-hours-20261210",
+      "scoreboard-live-unlock-free-20261217",
       "screen-slinger-pro-free-2026-12",
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
@@ -1710,6 +1721,7 @@
       "synthmaster-2-free-to-dec14-20261210",
       "synthmaster-2-free-week-2026-12-14",
       "synthmaster-2-ipad-free-20261207",
+      "synthmaster2-free-20261214",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tarka-starter-5-credit-2026-12-11",
       "tavily-search-api-1000-ge-api-credits",
@@ -1745,6 +1757,7 @@
       "tencent-openclaw-1month-dec2026",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
+      "tencent-openclaw-server-20261224",
       "tencent-openclaw-server-free-2026-12",
       "tencent-openclaw-server-free-20261224",
       "tencent-qclaw-openclaw-server-free-20261206",
@@ -1789,6 +1802,7 @@
       "token-harbor-free-allowance-20261210",
       "token-lab-5-points-2026-12-11",
       "tokenplus-step5-free-20261211",
+      "tokenplus-step5-free-20261212",
       "tong-yi-ling-ma-yi-geng-ming-qoder-tong-yi-ling-ma-100-ji-fen",
       "tong-yi-ling-ma-yi-yu-2026-05-20-geng-ming-wei-000credits",
       "tong-yi-qian-wen-kai-fa-zhe-ce-guan-fang-ming-ma-2025-nian",
@@ -1993,6 +2007,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-11T15:24:48.552Z"
+    "freshestAt": "2026-12-11T15:54:23.802Z"
   }
 }
