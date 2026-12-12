@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T19:24:53+08:00",
+  "generatedAt": "2026-12-12T19:54:52+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-12T11:24:24.106Z"
+      "exportedAt": "2026-12-12T11:54:26.528Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-12T11:24:33.209Z"
+      "exportedAt": "2026-12-12T11:54:27.193Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-12T19:24:36.948+08:00"
+      "exportedAt": "2026-12-12T19:54:28.898+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 10,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-12T11:24:24.106Z",
+    "updatedAt": "2026-12-12T11:54:26.528Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 149,
       "scored": 30,
       "purchasable": 4,
-      "pending": 190
+      "pending": 193
     },
     "allIds": [
       "api-108-186-180-92",
@@ -357,7 +357,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-12T19:24:36.948+08:00",
+    "updatedAt": "2026-12-12T19:54:28.898+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -401,10 +401,10 @@
       }
     ],
     "totals": {
-      "offers": 1687,
-      "active": 519,
+      "offers": 1697,
+      "active": 529,
       "verified": 56,
-      "unverified": 994,
+      "unverified": 997,
       "expired": 96,
       "queue": 480,
       "expiredExcluded": 0
@@ -844,6 +844,7 @@
       "coze-daily-120-credits-20261215",
       "coze-daily-120-points-20261215",
       "coze-daily-120-points-dec15",
+      "coze-daily-login-120-credits-20261215",
       "coze-trae-lite-daily-120-20261215",
       "crab-ai-kivio-double12-trial-5-20261208",
       "croli-free-3500-credits-opus-20261211",
@@ -886,6 +887,7 @@
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
       "docker-sandbox-250-credit-20270131",
+      "docker-sandbox-250usd-credit-20270131",
       "docker-sandboxes-250-sha-xiang-suan-li",
       "donemax-recorder-mac-lifetime-20261212",
       "donemax-recorder-mac-lifetime-dec2026",
@@ -932,6 +934,7 @@
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
       "enzonic-free-vps-2026-12",
       "enzonic-free-vps-512mb",
+      "epic-discord-nitro-1month-20270107",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-hidden-around-world-2026-12-10",
@@ -1157,6 +1160,7 @@
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
       "gemini-decisions-api-free-tier-20261208",
       "gemini-nano-banana-3-free-20261209",
+      "gemini-pro-coursera-3months-20261231",
       "gemini-team-30day-trial-2026-12-10",
       "genspark-ban-mei-ri-100-200-credits-he-xin-200credits",
       "german-advent-calendar-door-7-20261207",
@@ -1186,6 +1190,7 @@
       "google-ai-ultra-tw",
       "google-antigravity-free",
       "google-cloud-express-gemini-90d",
+      "google-cloud-express-gemini-90days-nocard",
       "google-cloud-gemini-express-mode-90d-20261210",
       "google-cloud-natural-language-api-mei-yue-mian-google-cloud",
       "google-cloud-speech-to-text-mei-yue-mian-google-cloud-speech-to",
@@ -1299,6 +1304,7 @@
       "ios-decaf-art-feed-2026-12-11",
       "ios-decimal-free-20261212",
       "ios-file-explorer-player-pro-free-20261210",
+      "ios-file-explorer-player-pro-free-20261212",
       "ios-frameforge-pro-free-20261209",
       "ios-free-100-apps-20261208",
       "ios-free-20261205",
@@ -1446,6 +1452,7 @@
       "meoo-newuser-5000",
       "merry-shipmas-100-openai-20261208",
       "merry-shipmas-100-openai-20261219",
+      "merry-shipmas-100usd-openai-20261219",
       "merry-shipmas-hackathon-20261212",
       "merry-shipmas-hackathon-20261219",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
@@ -1517,6 +1524,7 @@
       "nero-ai-video-upscaler-pro-free-year-20261211",
       "nero-backitup-2026-1yr-free-20261205",
       "netcup-eos-200-eur-monthly-2026-12",
+      "netcup-eos-200eur-monthly-beta",
       "netcup-eos-invite-lottery-20261212",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
       "nhn-cloud-startup-credits-20261211",
@@ -1727,6 +1735,7 @@
       "sensechat-raccoon-10500-20261210",
       "sensetime-raccoon-9000-20261210",
       "sensetime-raccoon-9000-credits-20261210",
+      "sensetime-raccoon-9000-credits-minimax-m4",
       "sensetime-xiaohuanxiong-9000-credits-2026-12",
       "sensetime-xiaohuanxiong-9000-points-20261210",
       "serpapi-mian-fei-dang-sou-suo-yin-qing-serpapi-dang-250-ci",
@@ -1880,6 +1889,7 @@
       "tianyi-ai-1b-token-20261215",
       "tianyi-ai-cloud-pc-1month-20261211",
       "tianyi-ai-xing41-10b-tokens-20261210",
+      "tianyi-cloud-pc-1month-20261230",
       "tianyi-cloud-pc-free-1mo-20261230",
       "tianyi-xing41-10b",
       "tinsel-alpha-free-20261209",
@@ -2101,6 +2111,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-12T11:24:24.106Z"
+    "freshestAt": "2026-12-12T11:54:26.528Z"
   }
 }
