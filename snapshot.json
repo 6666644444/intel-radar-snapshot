@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T07:25:29+08:00",
+  "generatedAt": "2026-12-13T07:55:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-12T23:24:55.564Z"
+      "exportedAt": "2026-12-12T23:54:55.119Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-13T07:25:23.374+08:00"
+      "exportedAt": "2026-12-13T07:55:28.799+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-12T23:24:55.564Z",
+    "updatedAt": "2026-12-12T23:54:55.119Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -252,7 +252,7 @@
       }
     ],
     "totals": {
-      "events": 101,
+      "events": 102,
       "confirmed": 47,
       "pending": null,
       "products": null
@@ -266,6 +266,7 @@
       "105",
       "106",
       "107",
+      "108",
       "23",
       "28",
       "29",
@@ -363,7 +364,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-13T07:25:23.374+08:00",
+    "updatedAt": "2026-12-13T07:55:28.799+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -407,8 +408,8 @@
       }
     ],
     "totals": {
-      "offers": 1770,
-      "active": 535,
+      "offers": 1783,
+      "active": 546,
       "verified": 56,
       "unverified": 1044,
       "expired": 100,
@@ -560,6 +561,19 @@
       "1862",
       "1863",
       "1864",
+      "1892",
+      "1893",
+      "1894",
+      "1895",
+      "1896",
+      "1897",
+      "1898",
+      "1899",
+      "1900",
+      "1901",
+      "1902",
+      "1903",
+      "1904",
       "193",
       "276",
       "277",
@@ -2190,6 +2204,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-12T23:24:55.564Z"
+    "freshestAt": "2026-12-12T23:54:55.119Z"
   }
 }
