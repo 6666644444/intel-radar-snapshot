@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T23:24:38+08:00",
+  "generatedAt": "2026-12-12T23:54:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-12T15:24:25.899Z"
+      "exportedAt": "2026-12-12T15:54:34.895Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-12T23:24:27.553+08:00"
+      "exportedAt": "2026-12-12T23:54:46.034+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 1,
+    "reset": 3,
+    "free": 15,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-12T15:24:25.899Z",
+    "updatedAt": "2026-12-12T15:54:34.895Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 149,
+      "platforms": 150,
       "scored": 30,
       "purchasable": 4,
       "pending": 193
@@ -82,6 +82,7 @@
       "api-aiide",
       "api-ailink",
       "api-aimyria",
+      "api-aipipe",
       "api-aliapi",
       "api-api-快连",
       "api-apimaster",
@@ -223,8 +224,16 @@
   },
   "reset": {
     "title": "Reset Radar",
-    "updatedAt": "2026-12-05T22:05:00.000Z",
+    "updatedAt": "2026-12-12T04:09:00.000Z",
     "latest": [
+      {
+        "id": "105",
+        "title": "复核：Codex 下一次全局重置时间——多家追踪站记录12月12日发生全局重置",
+        "grade": "A",
+        "occurredAt": "2026-12-12T04:09:00.000Z",
+        "product": "Codex",
+        "sourceUrl": "https://opentherank.com/codex-reset/"
+      },
       {
         "id": "91",
         "title": "Google Antigravity 12月6日凌晨全球统一重置 Gemini 额度",
@@ -240,19 +249,11 @@
         "occurredAt": "2026-12-03T07:47:00.000Z",
         "product": "ChatGPT / Codex",
         "sourceUrl": "https://thewincentral.com/openai-chatgpt-codex-global-reset-december-2/"
-      },
-      {
-        "id": "reset-2026-12-03-codex-global",
-        "title": "ChatGPT/Codex 最新全局重置完成（12 月 3 日）",
-        "grade": "A",
-        "occurredAt": "2026-12-03T07:47:00.000Z",
-        "product": "ChatGPT / Codex",
-        "sourceUrl": "https://x.com/thsottiaux/status/2128395632465576043"
       }
     ],
     "totals": {
-      "events": 97,
-      "confirmed": 45,
+      "events": 100,
+      "confirmed": 47,
       "pending": null,
       "products": null
     },
@@ -261,6 +262,9 @@
       "101",
       "102",
       "103",
+      "104",
+      "105",
+      "106",
       "23",
       "28",
       "29",
@@ -358,7 +362,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-12T23:24:27.553+08:00",
+    "updatedAt": "2026-12-12T23:54:46.034+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -402,10 +406,10 @@
       }
     ],
     "totals": {
-      "offers": 1715,
-      "active": 537,
+      "offers": 1730,
+      "active": 539,
       "verified": 56,
-      "unverified": 1008,
+      "unverified": 1021,
       "expired": 97,
       "queue": 480,
       "expiredExcluded": 0
@@ -749,6 +753,7 @@
       "bero-host-advent-calendar-20261206",
       "bigmodel-glm-flash-free",
       "bilibili-index-translate",
+      "bin-api-free-10-20261212",
       "bing-image-creator-xian-geng-ming-image-creator-bing-image",
       "bing-tu-xiang-chuang-zuo-guan-fang-bang-zhu-ye-kou-jing-15-15-ci",
       "binzzz-10-usd-promo-20261207",
@@ -799,6 +804,7 @@
       "chatgpt-plus-first-month-0-targeted-20261209",
       "chatgpt-pro-first-month-20-20261208",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
+      "china-telecom-yearend-credit-20261211",
       "china-telecom-yearend-phone-credit-20261206",
       "chroma-cloud-xiang-liang-shu-ju-ku-starter-chroma-cloud-xiang",
       "civitai-bai-piao-buzz-de-san-tiao-guan-fang",
@@ -815,6 +821,7 @@
       "claude-free-full-usage-reset-20261210",
       "claude-free-wang-ye-app-shi-yong-yue-mei-5-5-xiao-shi-claude",
       "claude-full-usage-reset-2026-12-10",
+      "claude-guest-pass-7day-20261212",
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
       "claude-usage-reset-2026-12-10",
@@ -1287,6 +1294,7 @@
       "ibm-watsonx-ai-lite-mian-fei-ceng-ibm-watsonx-ai-lite",
       "ideogram-dang-mei-zhou-10-ge-man-su-ji-10-ci",
       "ideogram-free-ban-mei-zhou-yue-10-dian-man-su-40-zhang",
+      "ifind-data-recovery-free-20261212",
       "iflytek-10b-tokens-20261206",
       "iflytek-spark-10b-20261205",
       "imagefree-zimage-turbo",
@@ -1309,6 +1317,7 @@
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
       "ios-decimal-free-20261212",
+      "ios-dictionbot-free-20261212",
       "ios-file-explorer-player-pro-free-2026-12-12",
       "ios-file-explorer-player-pro-free-20261210",
       "ios-file-explorer-player-pro-free-20261212",
@@ -1334,8 +1343,11 @@
       "ios-horizon-calendar-free",
       "ios-kadence-free-20261211",
       "ios-little-compass-growth-2026-12-11",
+      "ios-moment-pro-camera-ii-free-20261212",
       "ios-moni-yangwa-pro-lifetime-20261212",
       "ios-moni-yangwa-pro-lifetime-free-2026-12",
+      "ios-mouse-keyboard-free-20261212",
+      "ios-mydream-universe-free-20261212",
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nomo-widgets-free-20261207",
       "ios-paid-apps-gone-free-20261209",
@@ -1372,6 +1384,7 @@
       "jina-ai-mei-ge-xin-api-key-song-1000-wan-tokens",
       "jina-ai-reader-embeddings-reranker-jina-ai",
       "jing-dong-yun-joycode-tuan-dui-ban-xian-joycode-tuan-dui-ban",
+      "juxing-api-001-20261212",
       "kaggle-notebooks-mian-fei-gpu-tpu-shi-zhang-kaggle-notebooks-30",
       "kamatera-100-trial-30d",
       "kamatera-100-usd-vps-trial-20261208",
@@ -1424,6 +1437,7 @@
       "liblibai-li-bu-li-bu-deng-lu-hou-mei-ri-ke-20-ji-20-ji-fen",
       "lightning-ai-mian-fei-gpu-studio-shi-zhang-lightning-ai-80-xiao",
       "lightvela-free-2months-20261212",
+      "linen-ai-free-20261215",
       "linkup-sou-suo-api-zhu-ce-song-20-linkup-sou-suo-api-20-mei",
       "linuxdo-chatgpt-team-seat-draw-2026-12-13",
       "linuxdo-gpt-api-free-3rd-3307935",
@@ -1567,6 +1581,7 @@
       "openai-codex-da-xue-sheng-ji-hua-mei-openai-codex-da-xue-sheng",
       "openai-codex-xue-sheng-fu-li-ling-100-2500credits",
       "openai-oss-maintainer-pro-20261208",
+      "openai-targeted-offers-20261212",
       "opencode-free-models",
       "opencode-zen-mian-fei-mo-xing-opencode-zen-mo-xing",
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
@@ -1633,6 +1648,7 @@
       "pulsedrive-ios-free-20261210",
       "pureide-beta-60-credits-20261209",
       "puter-js-mian-fei-diao-yong-gpt-claude-puter-js-gpt",
+      "pwr-450-credits-20261212",
       "qdrant-cloud-mian-fei-ji-qun-xiang-liang-qdrant-cloud-ji-qun-1gb",
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
@@ -1928,6 +1944,7 @@
       "tong-yi-wan-xiang-a-li-yun-bai-lian-yue-50-zhang-50-zhang",
       "toolstone-ssd-agent-se-free-1yr-20261210",
       "tothost-vps-trial",
+      "tpsrouter-flopbay-6usd-20261212",
       "trae-cn-minimax-m4-2026-12-10",
       "trae-cn-minimax-m4-free-20261209",
       "trae-cn-minimax-m4-new-user-20261216",
@@ -1956,6 +1973,7 @@
       "tu-si-ai-she-qu-duan-ke-zai-xian-chu-tu-0-01-yuan",
       "turboscribe-mian-fei-dang-mei-tian-zhuan-xie-turboscribe-dang",
       "tutkit-chip-advent-20261211",
+      "ucloud-astraflow-newuser-25-20261212",
       "udio-dang-10-ji-fen-yong-wan-hou-ke-10-ji-fen",
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
       "ulzix-deepseek-v4-1-flash-free-unlimited-20261206",
@@ -1967,6 +1985,7 @@
       "unreal-speech-mian-fei-dang-wen-ben-zhuan-unreal-speech-dang-25",
       "unstructured-10000-pages-free",
       "unstructured-wen-dang-jie-xi-api-mian-fei-unstructured-wen-dang",
+      "uppcoder-spark-free-20261212",
       "upscayl-hou-duan-agplv3-kai-yuan-wan-quan-wu",
       "upstash-vector-mian-fei-dang-xiang-liang-shu-upstash-vector",
       "uptime-polaris-monitor-20261205",
@@ -2130,6 +2149,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-12T15:24:25.899Z"
+    "freshestAt": "2026-12-12T15:54:34.895Z"
   }
 }
