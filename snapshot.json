@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T05:25:17+08:00",
+  "generatedAt": "2026-12-13T05:55:31+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-12T21:24:33.813Z"
+      "exportedAt": "2026-12-12T21:54:34.470Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-12T21:24:32.788Z"
+      "exportedAt": "2026-12-12T21:54:35.177Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-13T05:24:34.263+08:00"
+      "exportedAt": "2026-12-13T05:54:36.839+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-12T21:24:33.813Z",
+    "updatedAt": "2026-12-12T21:54:34.470Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -363,7 +363,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-13T05:24:34.263+08:00",
+    "updatedAt": "2026-12-13T05:54:36.839+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -407,10 +407,10 @@
       }
     ],
     "totals": {
-      "offers": 1758,
-      "active": 532,
+      "offers": 1770,
+      "active": 535,
       "verified": 56,
-      "unverified": 1035,
+      "unverified": 1044,
       "expired": 100,
       "queue": 480,
       "expiredExcluded": 18
@@ -693,6 +693,7 @@
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
+      "apimoor-1212-reply-30-trial-vps-draw-2026",
       "apimoor-hk-cloud-lottery-20261211",
       "apimoor-lottery-hk-cloud-20261210",
       "apimoor-lottery-hk-cloud-4c4g-20261211",
@@ -701,6 +702,7 @@
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
       "archil-hackathon-100-credit-20261210",
       "archil-holiday-hackathon-100-20261209",
+      "arena-50-api-credit-2026-12-12",
       "arena-ai-50-starter",
       "articul8-bivia-1b-20261205",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
@@ -792,6 +794,7 @@
       "calculator-permille-ios-free-20261206",
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
+      "carrier-points-to-credit-2026-12-12",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
       "ccb-shanghai-wechat-30-3305901",
       "ccode-10-monthly-glm54-kimi",
@@ -947,6 +950,7 @@
       "doubao-work-welcome-1000-20261213",
       "drawing-pad-lifetime-free-20261210",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
+      "dreamto-register-gifts-2026-12-12",
       "drex-5usd",
       "drivermax-18-pro-free-1yr-20261206",
       "duckduckgo-ai-chat-duck-ai-mian-zhu-ce-duckduckgo-ai-chat-claude",
@@ -981,6 +985,7 @@
       "etk-image-compressor-pro-20261210",
       "etk-image-compressor-pro-free-2026-12-12",
       "etk-image-compressor-pro-lifetime-20261210",
+      "eva-ai-free-5000-credits-monthly",
       "everybodys-golf-free-weekend-20261205",
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
       "exa-search-api-10m-promo-codes-20261205",
@@ -1300,6 +1305,7 @@
       "hugging-face-zerogpu-mian-fei-zhang-hao-mei-hugging-face",
       "huggingchat-hugging-face-guan-fang-mian-fei-liao-huggingchat",
       "humata-mian-fei-ban-ai-du-pdf-wen-humata-ban",
+      "hunan-telecom-5yuan-credit-2026-12-12",
       "huo-shan-fang-zhou-lian-wang-nei-rong-huo-shan-fang-zhou-guan",
       "huo-shan-fang-zhou-managed-agents-shou-ci-huo-shan-fang-zhou",
       "huo-shan-fang-zhou-xie-zuo-jiang-li-guan-fang-wen-dang-shou-ci",
@@ -1327,12 +1333,14 @@
       "inferx-deepseek-v41-flash-free-20261210",
       "inferx-deepseek-v41-flash-zero-20261210",
       "infinall-fable-5-2-1000-credits-20261206",
+      "infinall-year-end-unlimited-0-credits-2026-12-12",
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
       "ios-amperes4-free-20261211",
       "ios-apps-just-went-free-rfs-20261208",
+      "ios-arithmo-slayer-full-unlock-free-2026-12-13",
       "ios-backtrainer-free-2026-12-10",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
@@ -1361,6 +1369,7 @@
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
       "ios-horizon-calendar-free",
+      "ios-icoffeeman-pro-unlock-free-2026-12-13",
       "ios-kadence-free-20261211",
       "ios-little-compass-growth-2026-12-11",
       "ios-moment-pro-camera-ii-free-20261212",
@@ -1390,6 +1399,7 @@
       "ios-vector-z-free-099-20261210",
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-weight-diary-bmi-free-20261213",
+      "ios-worthglade-ex-libris-free-2026-12-13",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
       "ipv64-ddns",
@@ -1630,6 +1640,7 @@
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
       "pause-premium-december-free-2026-12-10",
       "pause-premium-free-december-20261206",
+      "pdfco-10000-trial-credits-no-card",
       "peek-calendar-ios-free-20261209",
       "perch-ai-starter-20k-pt-2026-12-11",
       "perplexity-free-api",
@@ -2092,6 +2103,7 @@
       "wisecleaner-hasleo-wintousb-20261205",
       "wisecleaner-magic-recovery-key-20261207",
       "wisecleaner-magic-recovery-key-20261209",
+      "wisecleaner-moviejack-2026-12-13",
       "wisecleaner-xenarmor-2026-12-10",
       "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
@@ -2178,6 +2190,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-12T21:24:33.813Z"
+    "freshestAt": "2026-12-12T21:54:34.470Z"
   }
 }
