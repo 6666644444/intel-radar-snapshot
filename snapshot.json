@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T01:24:45+08:00",
+  "generatedAt": "2026-12-14T01:54:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-13T17:24:27.817Z"
+      "exportedAt": "2026-12-13T17:54:30.778Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-14T01:24:30.499+08:00"
+      "exportedAt": "2026-12-14T01:54:50.200+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-13T17:24:27.817Z",
+    "updatedAt": "2026-12-13T17:54:30.778Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -384,7 +384,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-14T01:24:30.499+08:00",
+    "updatedAt": "2026-12-14T01:54:50.200+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -428,10 +428,10 @@
       }
     ],
     "totals": {
-      "offers": 1886,
-      "active": 567,
+      "offers": 1898,
+      "active": 571,
       "verified": 56,
-      "unverified": 1106,
+      "unverified": 1115,
       "expired": 125,
       "queue": 484,
       "expiredExcluded": 10
@@ -542,7 +542,6 @@
       "1759",
       "1760",
       "1761",
-      "1762",
       "1763",
       "1764",
       "1765",
@@ -716,6 +715,7 @@
       "anchor-browser-free-dang-ai-agent-yun-liu-anchor-browser-free",
       "ant-ling-daily-500k",
       "ant-ling-monthly-10",
+      "antares-vocal-reverb-free",
       "ante-gong-ju-ben-shen-bu-she-e-du",
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
       "anthropic-claude-oss-6mo-ultra-2026-12",
@@ -1018,6 +1018,7 @@
       "enzonic-free-vps-2026-12",
       "enzonic-free-vps-512mb",
       "epic-discord-nitro-1month-20270107",
+      "epic-discord-nitro-20270107",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-hidden-around-world-2026-12-10",
@@ -1029,6 +1030,7 @@
       "epic-skull-and-bones-deluxe-20261217",
       "epic-skull-and-bones-deluxe-free-2026-12",
       "epic-skull-and-bones-deluxe-free-20261217",
+      "epic-skull-bones-deluxe-20261217",
       "epic-skull-bones-free",
       "epic-strange-antiquities-free-20261208",
       "epic-strange-antiquities-free-20261209",
@@ -1396,6 +1398,7 @@
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
       "hibido-pro-ios-free-20261209",
+      "hoonify-signup-10usd",
       "hoonify-signup-10usd-glm53",
       "hoplite-free-tier-20261205",
       "hotcar-pro-ios-free-cn-20261206",
@@ -1414,6 +1417,7 @@
       "huawei-codearts-skill-contest",
       "huawei-dev-space-180h",
       "huawei-deveco-code-deepseek-daily-500m",
+      "huawei-deveco-code-deepseek-free",
       "hugging-face-inference-providers-zhang-hao-zi-dong-huo-de-0-10",
       "hugging-face-zerogpu-mian-fei-zhang-hao-mei-hugging-face",
       "huggingchat-hugging-face-guan-fang-mian-fei-liao-huggingchat",
@@ -1456,6 +1460,7 @@
       "ios-apps-just-went-free-rfs-20261208",
       "ios-arithmo-slayer-full-unlock-free-2026-12-13",
       "ios-backtrainer-free-2026-12-10",
+      "ios-chord-free-20261213",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
       "ios-decimal-free-20261212",
@@ -1541,6 +1546,7 @@
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
+      "keyruo-linuxdo-100-credit",
       "keyruo-linuxdo-100-credits-20261213",
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
       "kimi-for-science",
@@ -1727,6 +1733,7 @@
       "ola-cv-free-domain-1y-20261209",
       "ola-cv-free-domain-haxin26-202612",
       "ollama-wu-ren-he-e-du-gai-nian-mit",
+      "oo-diskimage22-free-serial",
       "openai-academic-researchers-50k",
       "openai-chatgpt-business-zhuang-cha-jian-song-gong-zuo-gpt",
       "openai-chatgpt-team-wang-ye-duan-yi-ge-yue-gpt",
@@ -1921,6 +1928,7 @@
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
       "sensenova-free-20261213",
+      "sensenova-token-plan-free",
       "sensenova-token-plan-free-beta",
       "sensetime-raccoon-9000-20261210",
       "sensetime-raccoon-9000-credits-2026-12",
@@ -2033,6 +2041,7 @@
       "teleai-xing41-1b-tokens-20261209",
       "teleai-xing41-1b-tokens-20261215",
       "telnyx-25usd",
+      "tencent-agent-platform-free-month",
       "tencent-cloud-openclaw-server-free-1mo",
       "tencent-cloudbase-10b-tokens-20261207",
       "tencent-cloudbase-1b-tokens-100k-images-20261206",
@@ -2098,6 +2107,7 @@
       "today-ai-pro-3m-invite-20261205",
       "today-ai-song-300m-tokens",
       "todosub-free-20261213",
+      "todosub-pro-lifetime-free",
       "todosub-pro-lifetime-free-20261213",
       "todosub-pro-lifetime-free-ios",
       "together-ai-mian-fei-mo-xing-ternary-bonsai-together-ai-mo-xing",
@@ -2170,6 +2180,7 @@
       "vercel-fish-audio-free",
       "vercel-fish-audio-free-2026-12-31",
       "vercel-fish-audio-s3-pro-free-20261231",
+      "vercel-muse-ember-free-20261215",
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "verizon-google-ai-pro-6mo-20261207",
       "videoproc-advent-2026",
@@ -2257,6 +2268,7 @@
       "xfyun-spark-1b",
       "xfyun-spark-x26-10b-20261210",
       "xfyun-spark-x26-1b-token-2026-12-10",
+      "xfyun-spark-x26-1b-tokens",
       "xfyun-spark-x26-1b-tokens-2026-12-20",
       "xi-mail-domain-email-20261205",
       "xiao-hong-shu-dots-kai-fang-ping-tai-dots-kai-fang-ping-tai-de",
@@ -2327,6 +2339,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-13T17:24:27.817Z"
+    "freshestAt": "2026-12-13T17:54:30.778Z"
   }
 }
