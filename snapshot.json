@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T13:26:53+08:00",
+  "generatedAt": "2026-12-13T13:58:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-13T05:25:28.220Z"
+      "exportedAt": "2026-12-13T05:55:34.222Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-13T05:25:29.128Z"
+      "exportedAt": "2026-12-13T05:55:34.823Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-13T13:25:30.081+08:00"
+      "exportedAt": "2026-12-13T13:55:35.348+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
+    "reset": 2,
     "free": 0,
-    "total": 0,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-13T05:25:28.220Z",
+    "updatedAt": "2026-12-13T05:55:34.222Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -253,8 +253,8 @@
       }
     ],
     "totals": {
-      "events": 107,
-      "confirmed": 51,
+      "events": 109,
+      "confirmed": 52,
       "pending": 14,
       "products": 20
     },
@@ -273,6 +273,8 @@
       "111",
       "112",
       "113",
+      "114",
+      "115",
       "23",
       "28",
       "29",
@@ -370,7 +372,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-13T13:25:30.081+08:00",
+    "updatedAt": "2026-12-13T13:55:35.348+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -415,9 +417,9 @@
     ],
     "totals": {
       "offers": 1819,
-      "active": 547,
+      "active": 546,
       "verified": 56,
-      "unverified": 1071,
+      "unverified": 1072,
       "expired": 125,
       "queue": 484,
       "expiredExcluded": 0
@@ -2246,6 +2248,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-13T05:25:28.220Z"
+    "freshestAt": "2026-12-13T05:55:34.222Z"
   }
 }
