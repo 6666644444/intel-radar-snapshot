@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T11:26:24+08:00",
+  "generatedAt": "2026-12-13T11:55:14+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-13T03:25:20.246Z"
+      "exportedAt": "2026-12-13T03:54:44.031Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-13T11:26:08.699+08:00"
+      "exportedAt": "2026-12-13T11:54:45.018+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 4,
-    "total": 4,
+    "free": 18,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-13T03:25:20.246Z",
+    "updatedAt": "2026-12-13T03:54:44.031Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -369,7 +369,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-13T11:26:08.699+08:00",
+    "updatedAt": "2026-12-13T11:54:45.018+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -413,10 +413,10 @@
       }
     ],
     "totals": {
-      "offers": 1801,
+      "offers": 1819,
       "active": 547,
       "verified": 56,
-      "unverified": 1061,
+      "unverified": 1071,
       "expired": 125,
       "queue": 484,
       "expiredExcluded": 0
@@ -583,6 +583,7 @@
       "1920",
       "1921",
       "1922",
+      "1923",
       "193",
       "276",
       "277",
@@ -1200,17 +1201,34 @@
       "free-radar-20261212-ultralytics-signup-credits",
       "free-radar-20261213-aliyun-ecs-300-hk",
       "free-radar-20261213-carrier-points",
+      "free-radar-20261213-chunkify-10",
+      "free-radar-20261213-coingecko-hackathon",
+      "free-radar-20261213-cola-ember",
+      "free-radar-20261213-dorchestra",
       "free-radar-20261213-gpthelp-live",
       "free-radar-20261213-ios-8bit-tank",
+      "free-radar-20261213-ios-christmas-piano",
       "free-radar-20261213-ios-epilog",
       "free-radar-20261213-ios-health-xiuxian",
+      "free-radar-20261213-ios-luxa-raw",
+      "free-radar-20261213-ios-romance-games",
       "free-radar-20261213-ios-supplement-scanner",
       "free-radar-20261213-ios-todosub-timer",
       "free-radar-20261213-ios-wallety",
+      "free-radar-20261213-keyspike",
+      "free-radar-20261213-massivetokens",
+      "free-radar-20261213-neatclaude-11",
       "free-radar-20261213-niihost-draw",
       "free-radar-20261213-nun-loc-deepseek",
       "free-radar-20261213-phron-nloc5",
+      "free-radar-20261213-pressure",
       "free-radar-20261213-secret-chatgpt-business",
+      "free-radar-20261213-spiderai-10rmb",
+      "free-radar-20261213-steam-rematch",
+      "free-radar-20261213-steam-warehouse",
+      "free-radar-20261213-studio-sessions",
+      "free-radar-20261213-tianyiyun-s7",
+      "free-radar-20261213-vpngate-auto-sub",
       "free-radar-20261213-win-pixelmark-luts",
       "freebuff-buffy-unlimited-free-20261213",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
@@ -2227,6 +2245,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-13T03:25:20.246Z"
+    "freshestAt": "2026-12-13T03:54:44.031Z"
   }
 }
