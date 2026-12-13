@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T15:24:55+08:00",
+  "generatedAt": "2026-12-13T15:54:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-13T07:24:37.172Z"
+      "exportedAt": "2026-12-13T07:54:28.510Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-13T15:24:51.656+08:00"
+      "exportedAt": "2026-12-13T15:54:30.810+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 2,
+    "free": 15,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-13T07:24:37.172Z",
+    "updatedAt": "2026-12-13T07:54:28.510Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -253,7 +253,7 @@
       }
     ],
     "totals": {
-      "events": 109,
+      "events": 111,
       "confirmed": 52,
       "pending": null,
       "products": null
@@ -275,6 +275,8 @@
       "113",
       "114",
       "115",
+      "116",
+      "117",
       "23",
       "28",
       "29",
@@ -372,7 +374,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-13T15:24:51.656+08:00",
+    "updatedAt": "2026-12-13T15:54:30.810+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -416,10 +418,10 @@
       }
     ],
     "totals": {
-      "offers": 1819,
-      "active": 546,
+      "offers": 1834,
+      "active": 549,
       "verified": 56,
-      "unverified": 1072,
+      "unverified": 1083,
       "expired": 125,
       "queue": 484,
       "expiredExcluded": 0
@@ -588,6 +590,7 @@
       "1922",
       "1923",
       "193",
+      "1941",
       "276",
       "277",
       "334",
@@ -1203,13 +1206,21 @@
       "free-radar-20261212-ucloud-xingtu-25yuan",
       "free-radar-20261212-ultralytics-signup-credits",
       "free-radar-20261213-aliyun-ecs-300-hk",
+      "free-radar-20261213-amazon-music-us-3mo",
+      "free-radar-20261213-antares-vocal-reverb",
+      "free-radar-20261213-blockrun-free",
       "free-radar-20261213-carrier-points",
       "free-radar-20261213-chunkify-10",
       "free-radar-20261213-coingecko-hackathon",
       "free-radar-20261213-cola-ember",
       "free-radar-20261213-dorchestra",
+      "free-radar-20261213-dreamprompting-500k",
+      "free-radar-20261213-gemini-business-1mo",
       "free-radar-20261213-gpthelp-live",
+      "free-radar-20261213-hoonify-10usd",
+      "free-radar-20261213-huawei-deveco-500m",
       "free-radar-20261213-ios-8bit-tank",
+      "free-radar-20261213-ios-chord",
       "free-radar-20261213-ios-christmas-piano",
       "free-radar-20261213-ios-epilog",
       "free-radar-20261213-ios-health-xiuxian",
@@ -1219,18 +1230,24 @@
       "free-radar-20261213-ios-todosub-timer",
       "free-radar-20261213-ios-wallety",
       "free-radar-20261213-keyspike",
+      "free-radar-20261213-linuxdo-free-image-gpt",
+      "free-radar-20261213-mac-compress-files",
       "free-radar-20261213-massivetokens",
       "free-radar-20261213-neatclaude-11",
       "free-radar-20261213-niihost-draw",
       "free-radar-20261213-nun-loc-deepseek",
+      "free-radar-20261213-oo-diskimage22",
       "free-radar-20261213-phron-nloc5",
       "free-radar-20261213-pressure",
       "free-radar-20261213-secret-chatgpt-business",
+      "free-radar-20261213-softorbits-usb-encryption",
       "free-radar-20261213-spiderai-10rmb",
       "free-radar-20261213-steam-rematch",
       "free-radar-20261213-steam-warehouse",
       "free-radar-20261213-studio-sessions",
       "free-radar-20261213-tianyiyun-s7",
+      "free-radar-20261213-vikasit-2m-daily",
+      "free-radar-20261213-vovsoft-3d-box",
       "free-radar-20261213-vpngate-auto-sub",
       "free-radar-20261213-win-pixelmark-luts",
       "freebuff-buffy-unlimited-free-20261213",
@@ -2248,6 +2265,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-13T07:24:37.172Z"
+    "freshestAt": "2026-12-13T07:54:28.510Z"
   }
 }
