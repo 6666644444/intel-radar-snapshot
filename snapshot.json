@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T05:24:49+08:00",
+  "generatedAt": "2026-12-14T05:54:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-13T21:24:26.575Z"
+      "exportedAt": "2026-12-13T21:54:25.534Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-13T21:24:27.078Z"
+      "exportedAt": "2026-12-13T21:54:26.146Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-14T05:24:28.458+08:00"
+      "exportedAt": "2026-12-14T05:54:27.580+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 7,
+    "total": 7,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-13T21:24:26.575Z",
+    "updatedAt": "2026-12-13T21:54:25.534Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -385,7 +385,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-14T05:24:28.458+08:00",
+    "updatedAt": "2026-12-14T05:54:27.580+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -429,10 +429,10 @@
       }
     ],
     "totals": {
-      "offers": 1906,
-      "active": 577,
+      "offers": 1911,
+      "active": 575,
       "verified": 56,
-      "unverified": 1117,
+      "unverified": 1125,
       "expired": 125,
       "queue": 484,
       "expiredExcluded": 10
@@ -561,7 +561,6 @@
       "1780",
       "1781",
       "1782",
-      "1783",
       "1784",
       "1785",
       "1786",
@@ -582,7 +581,6 @@
       "1864",
       "1893",
       "1894",
-      "1895",
       "1896",
       "1897",
       "1898",
@@ -918,6 +916,7 @@
       "continue-apache-2-0-kai-yuan-vs-code-jetbrains-mistral",
       "coursera-google-ai-pro",
       "coze-120-20261215",
+      "coze-cn-daily-120-20261215",
       "coze-daily-120-credits-20261215",
       "coze-daily-120-points-20261215",
       "coze-daily-120-points-dec15",
@@ -1082,6 +1081,7 @@
       "focus-stacker-pro-lifetime-20261218",
       "focus-stacker-pro-lifetime-giveaway-20261218",
       "fortytwo-deepseek-daily-3m-20261208",
+      "fortytwo-free-tier-daily",
       "fortytwo-free-tier-daily-tokens",
       "fr-20261205-aws-amplify-basic",
       "fr-20261205-chatgpt-enterprise-trial",
@@ -1399,6 +1399,7 @@
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
       "hibido-pro-ios-free-20261209",
+      "hoonify-10usd-glm53",
       "hoonify-signup-10usd",
       "hoonify-signup-10usd-glm53",
       "hoplite-free-tier-20261205",
@@ -1550,6 +1551,7 @@
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
+      "keyruo-linuxdo-100-20261218",
       "keyruo-linuxdo-100-credit",
       "keyruo-linuxdo-100-credits-20261213",
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
@@ -1637,6 +1639,7 @@
       "merry-shipmas-100",
       "merry-shipmas-100-openai-20261208",
       "merry-shipmas-100-openai-20261219",
+      "merry-shipmas-100usd-20261219",
       "merry-shipmas-100usd-openai-20261219",
       "merry-shipmas-hackathon-20261212",
       "merry-shipmas-hackathon-20261219",
@@ -2017,6 +2020,7 @@
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
       "surething-500-credits-nocard-20261209",
       "swifdoo-pdf-christmas-2026-pro-6mo",
+      "swifdoo-xmas-2026",
       "switched-cloud-free-vps-20261205",
       "synth-vault-free-membership-20261209",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
@@ -2030,6 +2034,7 @@
       "tabstack-mozilla-10000-free-credits",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
       "tank-battle-phantom-column-free-20261220",
+      "tank-battle-phantom-free-20261220",
       "tarka-starter-5-credit-2026-12-11",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
@@ -2348,6 +2353,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-13T21:24:26.575Z"
+    "freshestAt": "2026-12-13T21:54:25.534Z"
   }
 }
