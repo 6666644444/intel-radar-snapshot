@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T17:24:39+08:00",
+  "generatedAt": "2026-12-13T17:54:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-13T09:24:24.182Z"
+      "exportedAt": "2026-12-13T09:54:26.465Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-13T17:24:25.721+08:00"
+      "exportedAt": "2026-12-13T17:54:28.109+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 2,
+    "free": 14,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-13T09:24:24.182Z",
+    "updatedAt": "2026-12-13T09:54:26.465Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -255,7 +255,7 @@
       }
     ],
     "totals": {
-      "events": 111,
+      "events": 113,
       "confirmed": 52,
       "pending": null,
       "products": null
@@ -279,6 +279,8 @@
       "115",
       "116",
       "117",
+      "118",
+      "119",
       "23",
       "28",
       "29",
@@ -376,7 +378,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-13T17:24:25.721+08:00",
+    "updatedAt": "2026-12-13T17:54:28.109+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -420,13 +422,13 @@
       }
     ],
     "totals": {
-      "offers": 1834,
-      "active": 549,
+      "offers": 1847,
+      "active": 551,
       "verified": 56,
-      "unverified": 1083,
+      "unverified": 1090,
       "expired": 125,
       "queue": 484,
-      "expiredExcluded": 0
+      "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -573,7 +575,6 @@
       "1862",
       "1863",
       "1864",
-      "1892",
       "1893",
       "1894",
       "1895",
@@ -729,6 +730,7 @@
       "apimoor-hk-cloud-lottery-20261211",
       "apimoor-lottery-hk-cloud-20261210",
       "apimoor-lottery-hk-cloud-4c4g-20261211",
+      "apimoor-reply-30usd-vps-draw-20261215",
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
@@ -808,6 +810,7 @@
       "binzzz-10-usd-promo-20261207",
       "blaxel-200-free-credits-20261209",
       "blink-mian-fei-dang-ai-quan-zhan-ying-blink-dang-0-mei-yuan",
+      "blockrun-free-nemotron-no-key",
       "blueservers-she-hui-zhi-chi-ji-hua-tuan-1gb",
       "boc-15rmb-wechat-coupon-20261207",
       "bolt-new-dang-shuang-zhong-shang-xian-zui-duo-300-000tokens",
@@ -843,6 +846,7 @@
       "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
       "chatgpt-business-plugin-290-2026-12",
+      "chatgpt-business-plugin-5500-credits-202612",
       "chatgpt-business-plugin-credits-20261209",
       "chatgpt-business-plugins-290-20261210",
       "chatgpt-business-plugins-290-dec2026",
@@ -921,6 +925,7 @@
       "d-id-zeng-song-12-ge-ji-fen-mei-ge-3-fen-zhong",
       "dahl-inference-100m-20261208",
       "dahl-inference-100m-tokens-20261209",
+      "dartcounter-pro-lifetime-free-20261215",
       "databricks-mian-fei-shi-yong-zui-gao-400-databricks-400-mei-yuan",
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
@@ -961,6 +966,7 @@
       "doubao-1000-credits-20261205",
       "doubao-desktop-checkin-200-daily-20261210",
       "doubao-gongzuo-ruzhili-1000",
+      "doubao-luckin-coffee-20261213-lastday",
       "doubao-pc-30d",
       "doubao-teacher-6-months-2026-12-08",
       "doubao-teacher-6m-20261208",
@@ -1296,6 +1302,7 @@
       "gog-overclocked-a-history-of-violence",
       "google-ai-hidden-trial-offerid-20261209",
       "google-ai-pro-cloudshell-bypass",
+      "google-ai-pro-coursera-3months-20261231",
       "google-ai-pro-jp-first-3m-10pct-20261209",
       "google-ai-pro-plus-hidden-offerid-dec2026",
       "google-ai-pro-student-us",
@@ -1378,6 +1385,7 @@
       "huawei-codearts-credits",
       "huawei-codearts-skill-contest",
       "huawei-dev-space-180h",
+      "huawei-deveco-code-deepseek-daily-500m",
       "hugging-face-inference-providers-zhang-hao-zi-dong-huo-de-0-10",
       "hugging-face-zerogpu-mian-fei-zhang-hao-mei-hugging-face",
       "huggingchat-hugging-face-guan-fang-mian-fei-liao-huggingchat",
@@ -1693,6 +1701,7 @@
       "openai-codex-xue-sheng-fu-li-ling-100-2500credits",
       "openai-oss-maintainer-pro-20261208",
       "openai-targeted-offers-20261212",
+      "openai-targeted-plus-business-offers-20261212",
       "opencode-free-models",
       "opencode-zen-mian-fei-mo-xing-opencode-zen-mo-xing",
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
@@ -1727,9 +1736,11 @@
       "phanthywork-newuser-3000",
       "phind-guan-fang-wei-gong-bu-zhui-bu-dao-5-ci",
       "photomizer-2-pro-free-2026-12",
+      "phron-nloc5-credit-20261216",
       "pika-dang-ke-yong-pika-2-5-mo-xing",
       "pinecone-embedding-double",
       "pinecone-starter-mian-fei-dang-xiang-liang-shu-pinecone-starter",
+      "pirouter-gpt62-astra-free-20261215",
       "pitch-mian-fei-dang-ai-yan-shi-wen-pitch-dang",
       "pitchnet-1-0-free-open-source-20261210",
       "pixlr-ji-chu-zai-xian-xiu-tu-shi-yong-20-zhang",
@@ -1965,6 +1976,7 @@
       "syntx-ai-5-free-tokens-20261213",
       "tabstack-mozilla-10000-free-credits",
       "tactiq-mian-fei-ban-chrome-cha-jian-mei-tactiq-ban",
+      "tank-battle-phantom-column-free-20261220",
       "tarka-starter-5-credit-2026-12-11",
       "tavily-search-api-1000-ge-api-credits",
       "tavily-xue-sheng-ji-hua-ren-zheng-xue-tavily-xue-sheng-ji-hua",
@@ -1997,6 +2009,7 @@
       "tencent-lighthouse-workbuddy-free-1mo-2026-12",
       "tencent-lighthouse-workbuddy-free-1month-20261231",
       "tencent-lightvela-free-2mo-20261212",
+      "tencent-lightvela-free-2months-202612",
       "tencent-openclaw-1month-dec2026",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
@@ -2044,6 +2057,7 @@
       "tl-dv-mian-fei-dang-hui-yi-lu-tl-dv-dang-0-mei-yuan",
       "today-ai-pro-3m-invite-20261205",
       "today-ai-song-300m-tokens",
+      "todosub-pro-lifetime-free-20261213",
       "together-ai-mian-fei-mo-xing-ternary-bonsai-together-ai-mo-xing",
       "together-ai-zhu-ce-zeng-jin-you-xiang-zhu-ce-ji-song-yi-ci-1",
       "together-reflection-beam-free-conflict-20261213",
@@ -2234,6 +2248,7 @@
       "zcode-glm54-100m-20261213-batch2",
       "zcode-glm54-100m-tokens-2026-12-13",
       "zcode-glm54-100m-tokens-weekend-20261206",
+      "zcode-glm54-100m-weekend-20261213-soldout",
       "zcode-newuser-5d-20261209",
       "zcode-newuser-5day",
       "zcode-start-plan-5day-20261205",
@@ -2267,6 +2282,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-13T09:24:24.182Z"
+    "freshestAt": "2026-12-13T09:54:26.465Z"
   }
 }
