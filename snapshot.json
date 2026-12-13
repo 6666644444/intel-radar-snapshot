@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T23:24:40+08:00",
+  "generatedAt": "2026-12-13T23:54:42+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-13T15:24:23.429Z"
+      "exportedAt": "2026-12-13T15:54:22.228Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-13T15:24:24.079Z"
+      "exportedAt": "2026-12-13T15:54:23.158Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-13T23:24:24.732+08:00"
+      "exportedAt": "2026-12-13T23:54:24.113+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 1,
+    "reset": 1,
+    "free": 10,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-13T15:24:23.429Z",
+    "updatedAt": "2026-12-13T15:54:22.228Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 156,
+      "platforms": 157,
       "scored": 26,
       "purchasable": 4,
-      "pending": 200
+      "pending": 201
     },
     "allIds": [
       "api-108-186-180-92",
@@ -218,6 +218,7 @@
       "api-清华中转站-token4research",
       "api-灵渠ai网关",
       "api-灵眸ai",
+      "api-灵算",
       "api-灵途ai",
       "api-皮卡丘token商店",
       "api-维塔斯-ai",
@@ -258,7 +259,7 @@
       }
     ],
     "totals": {
-      "events": 114,
+      "events": 115,
       "confirmed": 53,
       "pending": 14,
       "products": 20
@@ -285,6 +286,7 @@
       "118",
       "119",
       "120",
+      "121",
       "23",
       "28",
       "29",
@@ -382,7 +384,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-13T23:24:24.732+08:00",
+    "updatedAt": "2026-12-13T23:54:24.113+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -426,11 +428,11 @@
       }
     ],
     "totals": {
-      "offers": 1876,
-      "active": 568,
+      "offers": 1886,
+      "active": 577,
       "verified": 56,
-      "unverified": 1104,
-      "expired": 126,
+      "unverified": 1106,
+      "expired": 125,
       "queue": 484,
       "expiredExcluded": 0
     },
@@ -854,6 +856,7 @@
       "chatgpt-business-plugin-290-2026-12",
       "chatgpt-business-plugin-5500-credits-202612",
       "chatgpt-business-plugin-credits-20261209",
+      "chatgpt-business-plugin-credits-6000-dec2026",
       "chatgpt-business-plugins-290-20261210",
       "chatgpt-business-plugins-290-dec2026",
       "chatgpt-business-plugins-dec-290",
@@ -924,6 +927,7 @@
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
       "ctyun-ai-10b-tokens-20261215",
       "ctyun-ai-pc-free-1month-2026-12",
+      "ctyun-cloud-pc-free-1month-20261230",
       "ctyun-research-gpu-7d",
       "ctyun-s7-zero",
       "cursor-hobby-tab-bu-quan-shao-liang-agent-qing-qiu",
@@ -939,6 +943,7 @@
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
       "daytona-xin-hao-song-200-suan-li",
       "dearcc-ai-credits-25-20261209",
+      "deepgram-200usd-free-credit",
       "deepgram-zhu-ce-zeng-200-mian-fei-e-deepgram-zhu-ce-zeng-200",
       "deepinfra-tong-guo-hugging-face-inference-provider-jie-ru-10-yi",
       "deepl-api-developer-dang-yi-ci-xing-100-deepl-api-developer",
@@ -1074,6 +1079,7 @@
       "focus-stacker-pro-lifetime-20261218",
       "focus-stacker-pro-lifetime-giveaway-20261218",
       "fortytwo-deepseek-daily-3m-20261208",
+      "fortytwo-free-tier-daily-tokens",
       "fr-20261205-aws-amplify-basic",
       "fr-20261205-chatgpt-enterprise-trial",
       "fr-20261205-china-mobile-checkin",
@@ -1390,6 +1396,7 @@
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
       "hibido-pro-ios-free-20261209",
+      "hoonify-signup-10usd-glm53",
       "hoplite-free-tier-20261205",
       "hotcar-pro-ios-free-cn-20261206",
       "howtofix-50-grok47-deepseek",
@@ -1534,6 +1541,7 @@
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
+      "keyruo-linuxdo-100-credits-20261213",
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
       "kimi-for-science",
       "kimi-for-science-20000-api-20261208",
@@ -1665,6 +1673,7 @@
       "modelscope-notebook-free-20261205",
       "modelscope-notebook-free-compute-20261206",
       "modelscope-notebook-free-cpu-20261209",
+      "moni-yangwa-pro-lifetime-free-ios-20261213",
       "monid-1-usd-trial-20261209",
       "moniyangwa-free-20261213",
       "monkeycode-mian-fei-yun-duan-ai-bian-cheng-monkeycode",
@@ -1912,6 +1921,7 @@
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
       "sensenova-free-20261213",
+      "sensenova-token-plan-free-beta",
       "sensetime-raccoon-9000-20261210",
       "sensetime-raccoon-9000-credits-2026-12",
       "sensetime-raccoon-9000-credits-20261210",
@@ -2051,6 +2061,7 @@
       "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
+      "tencentcloud-openclaw-server-free-20261224",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
       "teng-xun-ima-ji-chu-zhi-shi-ku-ai-sou-suo-31-tian",
       "teng-xun-yuan-bao-hun-yuan-yu-deepseek-shuang-mo-xing-shen",
@@ -2088,6 +2099,7 @@
       "today-ai-song-300m-tokens",
       "todosub-free-20261213",
       "todosub-pro-lifetime-free-20261213",
+      "todosub-pro-lifetime-free-ios",
       "together-ai-mian-fei-mo-xing-ternary-bonsai-together-ai-mo-xing",
       "together-ai-zhu-ce-zeng-jin-you-xiang-zhu-ce-ji-song-yi-ci-1",
       "together-reflection-beam-free-conflict-20261213",
@@ -2315,6 +2327,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-13T15:24:23.429Z"
+    "freshestAt": "2026-12-13T15:54:22.228Z"
   }
 }
