@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T17:24:47+08:00",
+  "generatedAt": "2026-12-14T17:54:42+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-14T09:24:27.570Z"
+      "exportedAt": "2026-12-14T09:54:24.873Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-14T17:24:29.087+08:00"
+      "exportedAt": "2026-12-14T17:54:29.090+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 17,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-14T09:24:27.570Z",
+    "updatedAt": "2026-12-14T09:54:24.873Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -388,7 +388,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-14T17:24:29.087+08:00",
+    "updatedAt": "2026-12-14T17:54:29.090+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -432,10 +432,10 @@
       }
     ],
     "totals": {
-      "offers": 1954,
-      "active": 599,
+      "offers": 1971,
+      "active": 606,
       "verified": 56,
-      "unverified": 1144,
+      "unverified": 1154,
       "expired": 137,
       "queue": 488,
       "expiredExcluded": 0
@@ -606,6 +606,23 @@
       "2065",
       "2066",
       "2067",
+      "2076",
+      "2077",
+      "2078",
+      "2079",
+      "2080",
+      "2081",
+      "2082",
+      "2083",
+      "2084",
+      "2085",
+      "2086",
+      "2087",
+      "2088",
+      "2089",
+      "2090",
+      "2091",
+      "2092",
       "276",
       "277",
       "334",
@@ -2399,6 +2416,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-14T09:24:27.570Z"
+    "freshestAt": "2026-12-14T09:54:24.873Z"
   }
 }
