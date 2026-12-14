@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T21:24:35+08:00",
+  "generatedAt": "2026-12-14T21:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-14T13:24:23.041Z"
+      "exportedAt": "2026-12-14T13:54:22.618Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-14T21:24:25.141+08:00"
+      "exportedAt": "2026-12-14T21:54:24.456+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 15,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-14T13:24:23.041Z",
+    "updatedAt": "2026-12-14T13:54:22.618Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -255,17 +255,17 @@
         "sourceUrl": "https://antigravityreset.net/?utm_source=aigclist.com&utm_medium=referral&utm_campaign=navigation"
       },
       {
-        "id": "reset-2026-12-01-codex-global-preview",
-        "title": "Tibo 预告 ChatGPT/Codex 全局重置：12 月 2 日 16:00 PST 执行",
+        "id": "125",
+        "title": "多家追踪站记录Google于2026年12月5日统一重置Antigravity的Gemini额度",
         "grade": "A",
-        "occurredAt": "2026-12-03T07:47:00.000Z",
-        "product": "ChatGPT / Codex",
-        "sourceUrl": "https://thewincentral.com/openai-chatgpt-codex-global-reset-december-2/"
+        "occurredAt": "2026-12-04T16:00:00.000Z",
+        "product": "Antigravity",
+        "sourceUrl": "https://geminireset.org/"
       }
     ],
     "totals": {
-      "events": 118,
-      "confirmed": 53,
+      "events": 119,
+      "confirmed": 54,
       "pending": null,
       "products": null
     },
@@ -295,6 +295,7 @@
       "122",
       "123",
       "124",
+      "125",
       "23",
       "28",
       "29",
@@ -392,7 +393,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-14T21:24:25.141+08:00",
+    "updatedAt": "2026-12-14T21:54:24.456+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -436,10 +437,10 @@
       }
     ],
     "totals": {
-      "offers": 1983,
-      "active": 604,
+      "offers": 1998,
+      "active": 612,
       "verified": 56,
-      "unverified": 1160,
+      "unverified": 1167,
       "expired": 137,
       "queue": 488,
       "expiredExcluded": 0
@@ -884,6 +885,7 @@
       "chatflowsai-opus-daily-cdk-20261208",
       "chatgpt-2026-08-06-guan-fang-gong-gao-dang-gpt",
       "chatgpt-business-5500",
+      "chatgpt-business-fast-free-20261231",
       "chatgpt-business-first-month-free-5-seats-20261210",
       "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
@@ -943,6 +945,7 @@
       "codex-for-open-source-6mo-pro-20261207",
       "cohere-trial-api-key-zhu-ce-zi-dong-fa-fang-trial-key-1000-ci",
       "cohere-trialapi-key-1-000-ci-diao-yong-zhu-000-ci",
+      "comfy-cloud-5-free-gpu-runs",
       "composio-hobby-dang-agent-gong-ju-ji-cheng-composio-hobby-dang",
       "computer-bild-ashampoo-color-8-free-20261210",
       "consensus-dang-15-tiao-pro-message-zui-duo-3-3-ci",
@@ -961,6 +964,7 @@
       "coze-trae-lite-daily-120-20261215",
       "crab-ai-kivio-double12-trial-5-20261208",
       "croli-free-3500-credits-opus-20261211",
+      "ct-1point-guangyao-20261214",
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
       "ctyun-ai-10b-tokens-20261215",
       "ctyun-ai-pc-free-1month-2026-12",
@@ -979,6 +983,7 @@
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
       "daytona-xin-hao-song-200-suan-li",
+      "dddai-free-image-3yuan-20261214",
       "dearcc-ai-credits-25-20261209",
       "deepgram-200usd-free-credit",
       "deepgram-zhu-ce-zeng-200-mian-fei-e-deepgram-zhu-ce-zeng-200",
@@ -1357,6 +1362,7 @@
       "gemini-team-30day-trial-2026-12-10",
       "genspark-ban-mei-ri-100-200-credits-he-xin-200credits",
       "german-advent-calendar-door-7-20261207",
+      "getip-tw-ipv6-free-20261214",
       "gigsky-visa-free-esim-20261208",
       "gitee-ai-mo-li-fang-zhou-serverless-api-mei-ri-100-ci-api-diao",
       "github-copilot-free",
@@ -1482,6 +1488,7 @@
       "huo-shan-yin-qing-ji-qi-fan-yi-kai-tong-huo-shan-yin-qing-ji-qi",
       "hyperbolic-tui-li-ping-tai-shou-ji-yan-hyperbolic-tui-li-ping",
       "hyperbrowser-mian-fei-zhang-hao-ai-agent-yun-hyperbrowser-zhang",
+      "hyperset-december-build-pass-2027-01-03",
       "ibm-watson-yu-yin-he-cheng-lite-tao-lite-tao-can-he-cheng-10000",
       "ibm-watson-yu-yin-shi-bie-lite-tao-lite-tao-can-500-fen-zhong",
       "ibm-watson-zi-ran-yu-yan-li-jie-lite-tao-can-yong-jiu-mei-ge-zi",
@@ -1576,12 +1583,14 @@
       "ios-sword-paw-free-20261213",
       "ios-taplist-free-20261213",
       "ios-text-bubble-lifetime-2026-12-11",
+      "ios-timer4-lifetime-free-20261214",
       "ios-tripzip-free-20261209",
       "ios-tritab-calc-flex-free-20261212",
       "ios-vector-z-free-099-20261210",
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-weight-diary-bmi-free-20261213",
       "ios-worthglade-ex-libris-free-2026-12-13",
+      "ios-yoktotext-free-20261214",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
       "ipv64-ddns",
@@ -1723,6 +1732,7 @@
       "mistral-ai-api-dang-zhen-shi-cun-zai-qie-fu-1-ci-mistral",
       "mistral-la-plateforme-experiment-mian-fei-ceng-mistral-la",
       "mistral-le-chat-free-ban-ruan-shang-xian-yue-25-tiao-xiao",
+      "mistral-vibe-education-free-student-20261213",
       "mixedbread-mian-fei-dang-yi-ci-xing-5-mixedbread-dang-5-mei-yuan",
       "mixlayer-free-tier-20261205",
       "mlh-cursor-pro-1m-20261208",
@@ -1813,11 +1823,13 @@
       "openai-oss-maintainer-pro-20261208",
       "openai-targeted-offers-20261212",
       "openai-targeted-plus-business-offers-20261212",
+      "openai-targeted-plus-pro-business-20261214",
       "opencode-free-models",
       "opencode-zen-mian-fei-mo-xing-opencode-zen-mo-xing",
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
       "opencsg-newuser-30",
       "openference-api-glm-jin-ri-zui-hou-yi-glm",
+      "openrouter-flint-11-free-20261214",
       "openrouter-free-mian-fei-mo-xing-openrouter",
       "opper-kolibri-free",
       "oppo-xiao-bu-zhu-shou-wang-ye-ban-deng-lu-oppo-yi-jia-realme",
@@ -2019,6 +2031,8 @@
       "shang-tang-ri-xin-sensenova-token-plan-gong-ce-qi-token-plan-zi",
       "shang-tang-xiao-huan-xiong-mian-fei-ban-shang-tang-xiao-huan",
       "sharewareonsale-100off-bundle-20261207",
+      "shimo-private-free-5-seats",
+      "shuyanai-signup-500k-tokens",
       "sichuan-telecom-free-phone-credit-20261209",
       "sightengine-mian-fei-dang-tu-xiang-wen-ben-sightengine-dang",
       "siliconflow-16-coupon",
@@ -2036,6 +2050,7 @@
       "slimverb-2-free-code-slim2free-20261210",
       "slowedlab-free-20261205",
       "smallest-ai-yu-yin-api-zhu-ce-song-smallest-ai-yu-yin-api-10",
+      "smol-machines-signup-100usd-20261214",
       "snowflake-30-tian-shi-yong-400-mei-yuan-snowflake-30-tian-400",
       "solare-free-vps-2026-12-11",
       "somark-oxr-free",
@@ -2273,6 +2288,7 @@
       "videoproc-advent-2026",
       "videoproc-advent-2026-20261210",
       "videoproc-advent-27-apps-20261209",
+      "videoproc-advent-asksia-3000-credits",
       "videoproc-advent-calendar-2026",
       "videoproc-advent-calendar-2026-12-10",
       "videoproc-christmas-2026-26apps",
@@ -2432,6 +2448,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-14T13:24:23.041Z"
+    "freshestAt": "2026-12-14T13:54:22.618Z"
   }
 }
