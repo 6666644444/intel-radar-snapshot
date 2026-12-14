@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T05:24:48+08:00",
+  "generatedAt": "2026-12-15T05:54:57+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-14T21:24:26.087Z"
+      "exportedAt": "2026-12-14T21:54:28.753Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-14T21:24:26.707Z"
+      "exportedAt": "2026-12-14T21:54:29.355Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-15T05:24:28.247+08:00"
+      "exportedAt": "2026-12-15T05:54:30.916+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 6,
+    "total": 6,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-14T21:24:26.087Z",
+    "updatedAt": "2026-12-14T21:54:28.753Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -398,7 +398,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-15T05:24:28.247+08:00",
+    "updatedAt": "2026-12-15T05:54:30.916+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿Token资源包券今日截止领取",
@@ -442,10 +442,10 @@
       }
     ],
     "totals": {
-      "offers": 2046,
-      "active": 586,
+      "offers": 2052,
+      "active": 591,
       "verified": 56,
-      "unverified": 1185,
+      "unverified": 1186,
       "expired": 139,
       "queue": 488,
       "expiredExcluded": 32
@@ -1127,6 +1127,7 @@
       "factory-guildmas-50-credits-2026-12-11",
       "fal-ai-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-mian-shen-qing",
       "fallout76-free-weekend-20261205",
+      "fanatical-letter-quest-free-20261215",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
       "fathom-mian-fei-ban-ai-hui-yi-ji-fathom-ban",
       "feedmcp-trial-010usd-20261213",
@@ -1617,11 +1618,13 @@
       "ios-smart-closet-free-20261213",
       "ios-sortn-free-20261213",
       "ios-split-screen-browser-pro-free-20261213",
+      "ios-ssl-tls-2slots-free-20261215",
       "ios-story-time-read-play-learn-2026-12-11",
       "ios-super-investor-sec-filings-free-20261213",
       "ios-sword-paw-free-20261213",
       "ios-taplist-free-20261213",
       "ios-text-bubble-lifetime-2026-12-11",
+      "ios-tidium-lifetime-free-20261215",
       "ios-timer4-lifetime-free-20261214",
       "ios-tripzip-free-20261209",
       "ios-tritab-calc-flex-free-20261212",
@@ -2114,6 +2117,7 @@
       "starship-troopers-free-weekend-20261205",
       "steam-call-of-juarez-gunslinger-free-20261211",
       "steam-dying-light-hellraid-free-2026-12-14",
+      "steam-europa-universalis-v-free-weekend-20261217",
       "steam-free-dlc-edge-warships-202612",
       "steam-free-weekend-aaero2-20261205",
       "steam-free-weekend-aaero2-speed-freeks-20261207",
@@ -2319,6 +2323,7 @@
       "upscayl-hou-duan-agplv3-kai-yuan-wan-quan-wu",
       "upstash-vector-mian-fei-dang-xiang-liang-shu-upstash-vector",
       "uptime-polaris-monitor-20261205",
+      "uu-remote-vip-year-lottery-20261218",
       "v0-mian-fei-dang-mei-yue-5-e-v0-dang",
       "v0-vercel-v0",
       "vaaya-free-200k-daily-20261213",
@@ -2416,6 +2421,7 @@
       "workbuddy-free-20261214",
       "workbuddy-hy4-flash-free",
       "workbuddy-intl-deepseek-free-20261214",
+      "workbuddy-intl-newuser-250-credits-20261215",
       "wps-ai-zhu-ce-yong-hu-mei-ri-xiang-ai",
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
       "wuwen-ai-45m-tokens-dec-20261209",
@@ -2501,6 +2507,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-14T21:24:26.087Z"
+    "freshestAt": "2026-12-14T21:54:28.753Z"
   }
 }
