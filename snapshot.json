@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T19:24:43+08:00",
+  "generatedAt": "2026-12-14T19:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-14T11:24:23.301Z"
+      "exportedAt": "2026-12-14T11:54:30.476Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-14T19:24:25.135+08:00"
+      "exportedAt": "2026-12-14T19:54:32.354+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 3,
+    "reset": 1,
+    "free": 12,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-14T11:24:23.301Z",
+    "updatedAt": "2026-12-14T11:54:30.476Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,8 +64,8 @@
       }
     ],
     "totals": {
-      "platforms": 159,
-      "scored": 26,
+      "platforms": 162,
+      "scored": 25,
       "purchasable": 4,
       "pending": 212
     },
@@ -79,6 +79,7 @@
       "api-a6api",
       "api-ai-router",
       "api-aicodewith",
+      "api-aicoding-inc",
       "api-aihubmix",
       "api-aiide",
       "api-ailink",
@@ -203,8 +204,10 @@
       "api-zenmux",
       "api-zivv",
       "api-znb-ai",
+      "api-云影-api",
       "api-云梦",
       "api-云渡",
+      "api-元启ai",
       "api-克劳德",
       "api-北辰-api",
       "api-可乐ai",
@@ -261,7 +264,7 @@
       }
     ],
     "totals": {
-      "events": 117,
+      "events": 118,
       "confirmed": 53,
       "pending": null,
       "products": null
@@ -291,6 +294,7 @@
       "121",
       "122",
       "123",
+      "124",
       "23",
       "28",
       "29",
@@ -388,7 +392,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-14T19:24:25.135+08:00",
+    "updatedAt": "2026-12-14T19:54:32.354+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -432,10 +436,10 @@
       }
     ],
     "totals": {
-      "offers": 1971,
-      "active": 606,
+      "offers": 1983,
+      "active": 604,
       "verified": 56,
-      "unverified": 1154,
+      "unverified": 1160,
       "expired": 137,
       "queue": 488,
       "expiredExcluded": 0
@@ -623,6 +627,7 @@
       "2090",
       "2091",
       "2092",
+      "2093",
       "276",
       "277",
       "334",
@@ -710,8 +715,10 @@
       "aliyun-bailian-70m-tokens-free-trial-20261210",
       "aliyun-bailian-gpu-ecs-trial-2026-12-10",
       "aliyun-bailian-kb-720h",
+      "aliyun-bailian-new-user-free-quota",
       "aliyun-double12-free-tokens-20261230",
       "aliyun-ecs-free-trial-20261205",
+      "aliyun-ecs-free-trial-3months-20261213",
       "aliyun-ecs-free-trial-hk-300-20261213",
       "aliyun-free-trial-center-20261209",
       "aliyun-pai-dsw-750",
@@ -759,6 +766,7 @@
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "apimoor-1212-reply-30-trial-vps-draw-2026",
+      "apimoor-30usd-trial-vps-draw-dec2026",
       "apimoor-hk-cloud-lottery-20261211",
       "apimoor-lottery-hk-cloud-20261210",
       "apimoor-lottery-hk-cloud-4c4g-20261211",
@@ -945,6 +953,7 @@
       "coursera-google-ai-pro",
       "coze-120-20261215",
       "coze-cn-daily-120-20261215",
+      "coze-cn-daily-login-120-credits-dec2026",
       "coze-daily-120-credits-20261215",
       "coze-daily-120-points-20261215",
       "coze-daily-120-points-dec15",
@@ -1439,6 +1448,7 @@
       "hibido-pro-ios-free-20261209",
       "hoonify-10usd-glm53",
       "hoonify-signup-10usd",
+      "hoonify-signup-10usd-20261213",
       "hoonify-signup-10usd-glm53",
       "hoonify-signup-10usd-glm53-20261213",
       "hoplite-free-tier-20261205",
@@ -1505,6 +1515,7 @@
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
       "ios-decimal-free-20261212",
+      "ios-devgantry-free-20261213",
       "ios-dictionbot-free-20261212",
       "ios-file-explorer-player-pro-free-2026-12-12",
       "ios-file-explorer-player-pro-free-20261210",
@@ -1750,6 +1761,7 @@
       "mubert-render-mian-fei-ban-ai-yin-le-mubert-render-ban-25-ci",
       "mulerun-mian-fei-dang-tong-yong-agent-ping-mulerun-dang",
       "murf-ai-api-mian-fei-shi-yong-zeng-murf-ai-api-10-mei-yuan",
+      "muse-ember-11-free-dec15-2026",
       "muse-hk-register-code-trze60-1b-20261210",
       "muse-invite-10b-token-nsfukq-20261206",
       "n8n-she-qu-ban-yong-jiu-gong-neng-jin",
@@ -1883,6 +1895,7 @@
       "qiniu-conatus-daily-100m-20261231",
       "qiniu-conatus-daily100m-20261205",
       "qiniu-conatus-free-20261231",
+      "qiniu-conatus-free-daily-100m",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
       "qoder-cn-daily-credits",
@@ -2168,6 +2181,7 @@
       "tianyi-ai-1b-tokens-xing41-2026-12",
       "tianyi-ai-cloud-pc-1month-20261211",
       "tianyi-ai-xing41-10b-tokens-20261210",
+      "tianyi-ai-xing41-1b-tokens-dec2026",
       "tianyi-cloud-pc-1month-20261230",
       "tianyi-cloud-pc-free-1mo-20261230",
       "tianyi-cloudpc-free",
@@ -2296,6 +2310,7 @@
       "wechat-miniprogram-growth-10b-token-2026-12",
       "wechat-miniprogram-growth-10b-tokens",
       "wechat-miniprogram-growth-ai-pack-20261213",
+      "wechat-miniprogram-growth-plan-2",
       "wei-ruan-copilot-dang-15-ge-boosts-yong-yu-sheng-cheng-24-xiao",
       "wei-xin-xiao-cheng-xu-cheng-zhang-ji-cheng-gong-bao-ming-xiao",
       "wen-xin-kuai-ma-comate-ge-ren-kai-fa-zhe-biao-zhun-ban",
@@ -2374,6 +2389,7 @@
       "youcom-100-free-api-20261206",
       "youcom-100-usd-20261205",
       "yun-zhi-sheng-u2-flash-api-xian-shi-qi-2026-09-30-zhi-2026-10",
+      "yuqi-ai-v2ex-18usd-20261214",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zapier-mcp-free",
       "zcode-glm54-100m",
@@ -2416,6 +2432,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-14T11:24:23.301Z"
+    "freshestAt": "2026-12-14T11:54:30.476Z"
   }
 }
