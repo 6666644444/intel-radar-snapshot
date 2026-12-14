@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T01:54:37+08:00",
+  "generatedAt": "2026-12-15T02:24:45+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-14T17:54:27.411Z"
+      "exportedAt": "2026-12-14T18:24:23.886Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-15T01:54:34.328+08:00"
+      "exportedAt": "2026-12-15T02:24:26.044+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 1,
-    "free": 15,
-    "total": 16,
+    "reset": 0,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-14T17:54:27.411Z",
+    "updatedAt": "2026-12-14T18:24:23.886Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -395,7 +395,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-15T01:54:34.328+08:00",
+    "updatedAt": "2026-12-15T02:24:26.044+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿Token资源包券今日截止领取",
@@ -440,10 +440,10 @@
     ],
     "totals": {
       "offers": 2030,
-      "active": 586,
+      "active": 585,
       "verified": 56,
       "unverified": 1178,
-      "expired": 137,
+      "expired": 139,
       "queue": 488,
       "expiredExcluded": 32
     },
@@ -2482,6 +2482,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-14T17:54:27.411Z"
+    "freshestAt": "2026-12-14T18:24:23.886Z"
   }
 }
