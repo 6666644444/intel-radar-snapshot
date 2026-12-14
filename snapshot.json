@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T11:24:40+08:00",
+  "generatedAt": "2026-12-14T11:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-14T03:24:24.479Z"
+      "exportedAt": "2026-12-14T03:54:21.987Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-14T03:24:23.524Z"
+      "exportedAt": "2026-12-14T03:54:22.566Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-14T11:24:25.256+08:00"
+      "exportedAt": "2026-12-14T11:54:24.006+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 1,
-    "free": 0,
-    "total": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-14T03:24:24.479Z",
+    "updatedAt": "2026-12-14T03:54:21.987Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -261,7 +261,7 @@
       }
     ],
     "totals": {
-      "events": 116,
+      "events": 117,
       "confirmed": 53,
       "pending": 14,
       "products": 20
@@ -290,6 +290,7 @@
       "120",
       "121",
       "122",
+      "123",
       "23",
       "28",
       "29",
@@ -387,7 +388,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-14T11:24:25.256+08:00",
+    "updatedAt": "2026-12-14T11:54:24.006+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10 亿 Token 资源包 0 元开通",
@@ -431,12 +432,12 @@
       }
     ],
     "totals": {
-      "offers": 1941,
-      "active": 588,
+      "offers": 1954,
+      "active": 599,
       "verified": 56,
-      "unverified": 1142,
+      "unverified": 1144,
       "expired": 137,
-      "queue": 484,
+      "queue": 488,
       "expiredExcluded": 0
     },
     "allIds": [
@@ -600,6 +601,11 @@
       "193",
       "1941",
       "1980",
+      "2063",
+      "2064",
+      "2065",
+      "2066",
+      "2067",
       "276",
       "277",
       "334",
@@ -757,6 +763,7 @@
       "asari-ai-20usd-new-user-20261231",
       "asari-ai-20usd-newuser-20261231",
       "asari-ai-new-user-20usd-20261211",
+      "asari-ai-new-user-20usd-20261231",
       "asari-ai-newuser-20usd-20261231",
       "ashampoo-backup-pro-26-free-20261209",
       "ashampoo-sharpen-5-lifetime-free-20261208",
@@ -1003,6 +1010,7 @@
       "doubao-work-onboarding-1000-credit-2026-12",
       "doubao-work-onboarding-20261130",
       "doubao-work-welcome-1000-20261213",
+      "doyourdata-super-eraser-lifetime-20261219",
       "doyourdata-super-eraser-lifetime-giveaway-202612",
       "drawing-pad-lifetime-free-20261210",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
@@ -1090,6 +1098,7 @@
       "fortytwo-deepseek-daily-3m-20261208",
       "fortytwo-free-tier-daily",
       "fortytwo-free-tier-daily-tokens",
+      "fortytwo-free-tier-daily-tokens-20261213",
       "fortytwo-free-tier-deepseek-20261213",
       "fr-20261205-aws-amplify-basic",
       "fr-20261205-chatgpt-enterprise-trial",
@@ -1342,6 +1351,7 @@
       "google-ai-hidden-trial-offerid-20261209",
       "google-ai-pro-cloudshell-bypass",
       "google-ai-pro-coursera-3months-20261231",
+      "google-ai-pro-dev-credits-10usd-20261214",
       "google-ai-pro-developer-credits-10usd-monthly",
       "google-ai-pro-jp-first-3m-10pct-20261209",
       "google-ai-pro-plus-hidden-offerid-dec2026",
@@ -1503,6 +1513,7 @@
       "ios-habit-tracker-widget-free-cn-20261206",
       "ios-horizon-calendar-free",
       "ios-icoffeeman-pro-unlock-free-2026-12-13",
+      "ios-icoffeeman-pro-unlock-free-20261214",
       "ios-kadence-free-20261211",
       "ios-kidmint-free-20261213",
       "ios-little-compass-growth-2026-12-11",
@@ -1523,7 +1534,9 @@
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
+      "ios-receiptvaults-pro-free-20261214",
       "ios-remotemymac-free-20261212",
+      "ios-revplay-lifetime-free-20261214",
       "ios-rotaeno-free-20261211",
       "ios-simplchores-free-20261212",
       "ios-slotted-workout-planner-2026-12-11",
@@ -2372,6 +2385,7 @@
       "zhipu-autoclaw-5000-credits-20261208",
       "zhipu-autoclaw-xiaohongshu-1000-points-20261210",
       "zhipu-glm-coding-7day-2026-12-10",
+      "zhipu-glm-coding-plan-trial-2000-20261213",
       "zhipu-zcode-newuser-5day-8m-daily-20261210",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
       "zoro-ai-trial-20261205",
@@ -2385,6 +2399,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-14T03:24:24.479Z"
+    "freshestAt": "2026-12-14T03:54:21.987Z"
   }
 }
