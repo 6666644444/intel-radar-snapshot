@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T03:25:07+08:00",
+  "generatedAt": "2026-12-15T03:54:50+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-14T19:24:29.121Z"
+      "exportedAt": "2026-12-14T19:54:27.105Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-15T03:24:31.303+08:00"
+      "exportedAt": "2026-12-15T03:54:29.314+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 2,
+    "reset": 1,
+    "free": 17,
+    "total": 20,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-14T19:24:29.121Z",
+    "updatedAt": "2026-12-14T19:54:27.105Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 162,
+      "platforms": 164,
       "scored": 25,
       "purchasable": 4,
-      "pending": 215
+      "pending": 216
     },
     "allIds": [
       "api-108-186-180-92",
@@ -96,6 +96,7 @@
       "api-bmcca",
       "api-boxying",
       "api-bunnyclaude",
+      "api-buytoken",
       "api-buzz",
       "api-bytecat",
       "api-ccsub",
@@ -177,6 +178,7 @@
       "api-swiftrelay",
       "api-teamorouter",
       "api-token2u",
+      "api-token4research",
       "api-tokenmix",
       "api-tokenpapa",
       "api-tokensmind",
@@ -236,8 +238,16 @@
   },
   "reset": {
     "title": "Reset Radar",
-    "updatedAt": "2026-12-12T04:09:00.000Z",
+    "updatedAt": "2026-12-13T16:00:00.000Z",
     "latest": [
+      {
+        "id": "128",
+        "title": "Google AI Pro用户称Antigravity中Gemini 4 Hydrogen额度已达上限至12月20日",
+        "grade": "B",
+        "occurredAt": "2026-12-13T16:00:00.000Z",
+        "product": "Antigravity",
+        "sourceUrl": "https://discuss.ai.google.dev/t/account-shows-pro-badge-but-antigravity-ide-blocks-gemini-4-hydrogen-with-model-quota-reached-until-20-12-2026/213441"
+      },
       {
         "id": "105",
         "title": "复核：Codex 下一次全局重置时间——多家追踪站记录12月12日发生全局重置",
@@ -253,19 +263,11 @@
         "occurredAt": "2026-12-05T22:05:00.000Z",
         "product": "Antigravity",
         "sourceUrl": "https://antigravityreset.net/?utm_source=aigclist.com&utm_medium=referral&utm_campaign=navigation"
-      },
-      {
-        "id": "125",
-        "title": "多家追踪站记录Google于2026年12月5日统一重置Antigravity的Gemini额度",
-        "grade": "A",
-        "occurredAt": "2026-12-04T16:00:00.000Z",
-        "product": "Antigravity",
-        "sourceUrl": "https://geminireset.org/"
       }
     ],
     "totals": {
-      "events": 121,
-      "confirmed": 54,
+      "events": 122,
+      "confirmed": 55,
       "pending": null,
       "products": null
     },
@@ -298,6 +300,7 @@
       "125",
       "126",
       "127",
+      "128",
       "23",
       "28",
       "29",
@@ -395,7 +398,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-15T03:24:31.303+08:00",
+    "updatedAt": "2026-12-15T03:54:29.314+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿Token资源包券今日截止领取",
@@ -439,10 +442,10 @@
       }
     ],
     "totals": {
-      "offers": 2030,
-      "active": 585,
+      "offers": 2046,
+      "active": 586,
       "verified": 56,
-      "unverified": 1178,
+      "unverified": 1185,
       "expired": 139,
       "queue": 488,
       "expiredExcluded": 32
@@ -639,7 +642,6 @@
       "2125",
       "2126",
       "2127",
-      "2128",
       "2129",
       "2130",
       "2131",
@@ -736,6 +738,7 @@
       "aliyun-bailian-gpu-ecs-trial-2026-12-10",
       "aliyun-bailian-kb-720h",
       "aliyun-bailian-new-user-free-quota",
+      "aliyun-bailian-newuser-70m-tokens-2026-12",
       "aliyun-double12-bailian-70m-20261214",
       "aliyun-double12-free-tokens-20261230",
       "aliyun-ecs-free-trial-20261205",
@@ -813,6 +816,7 @@
       "asari-ai-20usd-newuser-20261231",
       "asari-ai-new-user-20usd-20261211",
       "asari-ai-new-user-20usd-20261231",
+      "asari-ai-newuser-20usd-2026-12-31",
       "asari-ai-newuser-20usd-20261231",
       "ashampoo-backup-pro-26-free-20261209",
       "ashampoo-sharpen-5-lifetime-free-20261208",
@@ -916,6 +920,7 @@
       "chatgpt-business-plugin-290-2026-12",
       "chatgpt-business-plugin-5500-credits-202612",
       "chatgpt-business-plugin-6000-20261212",
+      "chatgpt-business-plugin-credits-2026-12",
       "chatgpt-business-plugin-credits-20261209",
       "chatgpt-business-plugin-credits-6000-dec2026",
       "chatgpt-business-plugins-290-20261210",
@@ -984,6 +989,7 @@
       "coze-daily-120-credits-20261215",
       "coze-daily-120-points-20261215",
       "coze-daily-120-points-dec15",
+      "coze-daily-login-120-credits-2026-12-15",
       "coze-daily-login-120-credits-20261215",
       "coze-trae-lite-daily-120-20261215",
       "crab-ai-kivio-double12-trial-5-20261208",
@@ -1008,6 +1014,7 @@
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
       "daytona-xin-hao-song-200-suan-li",
       "dddai-free-image-3yuan-20261214",
+      "dddai-free-image-group-3yuan-2026-12",
       "dearcc-ai-credits-25-20261209",
       "deepgram-200usd-free-credit",
       "deepgram-zhu-ce-zeng-200-mian-fei-e-deepgram-zhu-ce-zeng-200",
@@ -1449,6 +1456,7 @@
       "greptile-starter-mian-fei-dang-mei-yue-50-greptile-starter-dang",
       "grok-build-hobby",
       "grok-campus-leads-1yr-ultra-20261210",
+      "grok-campus-leads-spring2027",
       "grok-for-builders-20261206",
       "grok-for-builders-ultra",
       "grok-for-builders-ultra-2026-12",
@@ -1480,6 +1488,7 @@
       "hoonify-signup-10usd",
       "hoonify-signup-10usd-20261213",
       "hoonify-signup-10usd-glm53",
+      "hoonify-signup-10usd-glm53-2026-12",
       "hoonify-signup-10usd-glm53-20261213",
       "hoplite-free-tier-20261205",
       "hotcar-pro-ios-free-cn-20261206",
@@ -1499,6 +1508,7 @@
       "huawei-dev-space-180h",
       "huawei-deveco-code-deepseek-daily-500m",
       "huawei-deveco-code-deepseek-free",
+      "huawei-deveco-code-free-deepseek-2026-12",
       "huawei-deveco-free-models-20261214",
       "hugging-face-inference-providers-zhang-hao-zi-dong-huo-de-0-10",
       "hugging-face-zerogpu-mian-fei-zhang-hao-mei-hugging-face",
@@ -1549,6 +1559,7 @@
       "ios-decimal-free-20261212",
       "ios-devgantry-free-20261213",
       "ios-dictionbot-free-20261212",
+      "ios-docport-free-2026-12-14",
       "ios-docport-free-20261214",
       "ios-file-explorer-player-pro-free-2026-12-12",
       "ios-file-explorer-player-pro-free-20261210",
@@ -1596,6 +1607,7 @@
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
+      "ios-receiptvaults-pro-free-2026-12-14",
       "ios-receiptvaults-pro-free-20261214",
       "ios-remotemymac-free-20261212",
       "ios-revplay-lifetime-free-20261214",
@@ -1649,6 +1661,7 @@
       "keyruo-linuxdo-100-20261213",
       "keyruo-linuxdo-100-20261218",
       "keyruo-linuxdo-100-credit",
+      "keyruo-linuxdo-100-credits-2026-12",
       "keyruo-linuxdo-100-credits-20261213",
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
       "kimi-for-science",
@@ -1680,6 +1693,7 @@
       "langsmith-plus-free-new-20261231",
       "langsmith-plus-free-new-subscribers-2026",
       "langsmith-plus-free-new-subscribers-2026-12-31",
+      "langsmith-plus-free-seat-2026-12-31",
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
       "leaflow-fleet-free",
       "leaflow-fleet-free-20261205",
@@ -1869,6 +1883,7 @@
       "ovhcloud-ai-endpoints-mian-zhu-ce-ni-ming-ovhcloud-ai-endpoints",
       "packet-ai-token-factory-free",
       "packet-ai-token-factory-free-2026-12",
+      "packet-ai-token-factory-free-2026-12-16",
       "packet-ai-token-factory-free-20261216",
       "packet-free-20261216",
       "packet-token-factory-free-20261216",
@@ -1892,6 +1907,7 @@
       "pika-dang-ke-yong-pika-2-5-mo-xing",
       "pinecone-embedding-double",
       "pinecone-starter-mian-fei-dang-xiang-liang-shu-pinecone-starter",
+      "pirouter-gpt-free-2026-12-16",
       "pirouter-gpt-free-20261216",
       "pirouter-gpt62-astra-free-20261215",
       "pitch-mian-fei-dang-ai-yan-shi-wen-pitch-dang",
@@ -2068,6 +2084,7 @@
       "siliconflow-free-until-1215-20261209",
       "siliconflow-guo-ji-zhan-zhu-ce-zeng-1-guo-ji-zhan-xin-zhang-hao",
       "siliconflow-xing41-free",
+      "siliconflow-xing41-free-2026-12-15",
       "siliconflow-xing41-free-20261207",
       "siliconflow-xing41-free-20261215",
       "siliconflow-xing41-preview-free-20261215",
@@ -2225,6 +2242,7 @@
       "tianyi-ai-1b-tokens-xing41-2026-12",
       "tianyi-ai-cloud-pc-1month-20261211",
       "tianyi-ai-xing41-10b-tokens-20261210",
+      "tianyi-ai-xing41-1b-tokens-2026-12-15",
       "tianyi-ai-xing41-1b-tokens-dec2026",
       "tianyi-cloud-pc-1month-20261230",
       "tianyi-cloud-pc-free-1mo-20261230",
@@ -2329,6 +2347,7 @@
       "videoproc-christmas-giveaway-20261213",
       "videoproc-digiarty-videoproc-sheng-dan-jiang-lin-li-27-kuan",
       "videoproc-vlogger-lifetime-20261214",
+      "videoproc-vlogger-lifetime-christmas-2026",
       "vidu-ai-mei-ri-deng-lu-zeng-song-ji-fen",
       "vidu-sheng-shu-ke-ji-vidu",
       "viktor-code-free-100",
@@ -2482,6 +2501,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-14T19:24:29.121Z"
+    "freshestAt": "2026-12-14T19:54:27.105Z"
   }
 }
