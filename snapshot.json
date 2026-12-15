@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T17:24:59+08:00",
+  "generatedAt": "2026-12-15T17:54:45+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-15T09:24:33.423Z"
+      "exportedAt": "2026-12-15T09:54:26.199Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-15T09:24:35.053Z"
+      "exportedAt": "2026-12-15T09:54:27.634Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-15T17:24:39.317+08:00"
+      "exportedAt": "2026-12-15T17:54:31.865+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 1,
-    "free": 0,
-    "total": 1,
+    "free": 1,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-15T09:24:33.423Z",
+    "updatedAt": "2026-12-15T09:54:26.199Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -271,7 +271,7 @@
       }
     ],
     "totals": {
-      "events": 130,
+      "events": 131,
       "confirmed": 60,
       "pending": 14,
       "products": 20
@@ -314,6 +314,7 @@
       "134",
       "135",
       "136",
+      "137",
       "23",
       "28",
       "29",
@@ -411,7 +412,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-15T17:24:39.317+08:00",
+    "updatedAt": "2026-12-15T17:54:31.865+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿Token资源包券今日截止领取",
@@ -455,10 +456,10 @@
       }
     ],
     "totals": {
-      "offers": 2110,
+      "offers": 2111,
       "active": 601,
       "verified": 56,
-      "unverified": 1215,
+      "unverified": 1216,
       "expired": 187,
       "queue": 492,
       "expiredExcluded": 3
@@ -683,6 +684,7 @@
       "2201",
       "2202",
       "2203",
+      "2232",
       "276",
       "277",
       "334",
@@ -2578,6 +2580,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-15T09:24:33.423Z"
+    "freshestAt": "2026-12-15T09:54:26.199Z"
   }
 }
