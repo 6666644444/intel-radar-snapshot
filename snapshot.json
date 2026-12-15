@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T15:55:08+08:00",
+  "generatedAt": "2026-12-15T16:25:38+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-15T07:54:28.317Z"
+      "exportedAt": "2026-12-15T08:24:41.298Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-15T07:54:29.797Z"
+      "exportedAt": "2026-12-15T08:24:40.612Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-15T15:54:30.417+08:00"
+      "exportedAt": "2026-12-15T16:24:46.384+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 18,
-    "total": 18,
+    "api": 1,
+    "reset": 1,
+    "free": 0,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-15T07:54:28.317Z",
+    "updatedAt": "2026-12-15T08:24:41.298Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 168,
+      "platforms": 169,
       "scored": 25,
       "purchasable": 4,
-      "pending": 219
+      "pending": 220
     },
     "allIds": [
       "api-108-186-180-92",
@@ -87,6 +87,7 @@
       "api-aipipe",
       "api-aliapi",
       "api-api-快连",
+      "api-api456-me",
       "api-apimaster",
       "api-apimoor",
       "api-apinebula",
@@ -242,8 +243,16 @@
   },
   "reset": {
     "title": "Reset Radar",
-    "updatedAt": "2026-12-13T16:00:00.000Z",
+    "updatedAt": "2026-12-14T16:00:00.000Z",
     "latest": [
+      {
+        "id": "135",
+        "title": "Google Antigravity官方更新日志12月15日新增手动计划刷新功能",
+        "grade": "S",
+        "occurredAt": "2026-12-14T16:00:00.000Z",
+        "product": "Antigravity",
+        "sourceUrl": "https://antigravity.google:443/docs/changelog/"
+      },
       {
         "id": "128",
         "title": "Google AI Pro用户称Antigravity中Gemini 4 Hydrogen额度已达上限至12月20日",
@@ -259,19 +268,11 @@
         "occurredAt": "2026-12-12T04:09:00.000Z",
         "product": "Codex",
         "sourceUrl": "https://opentherank.com/codex-reset/"
-      },
-      {
-        "id": "91",
-        "title": "Google Antigravity 12月6日凌晨全球统一重置 Gemini 额度",
-        "grade": "B",
-        "occurredAt": "2026-12-05T22:05:00.000Z",
-        "product": "Antigravity",
-        "sourceUrl": "https://antigravityreset.net/?utm_source=aigclist.com&utm_medium=referral&utm_campaign=navigation"
       }
     ],
     "totals": {
-      "events": 128,
-      "confirmed": 58,
+      "events": 129,
+      "confirmed": 59,
       "pending": 14,
       "products": 20
     },
@@ -311,6 +312,7 @@
       "132",
       "133",
       "134",
+      "135",
       "23",
       "28",
       "29",
@@ -408,7 +410,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-15T15:54:30.417+08:00",
+    "updatedAt": "2026-12-15T16:24:46.384+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿Token资源包券今日截止领取",
@@ -2575,6 +2577,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-15T07:54:28.317Z"
+    "freshestAt": "2026-12-15T08:24:41.298Z"
   }
 }
