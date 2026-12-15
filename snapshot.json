@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T01:25:27+08:00",
+  "generatedAt": "2026-12-16T01:54:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-15T17:24:45.444Z"
+      "exportedAt": "2026-12-15T17:54:25.771Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-15T17:54:26.901Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-16T01:25:11.918+08:00"
+      "exportedAt": "2026-12-16T01:54:32.248+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 14,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-15T17:24:45.444Z",
+    "updatedAt": "2026-12-15T17:54:25.771Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -298,10 +298,10 @@
       }
     ],
     "totals": {
-      "events": 136,
+      "events": 137,
       "confirmed": 60,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -347,6 +347,7 @@
       "140",
       "141",
       "142",
+      "143",
       "23",
       "28",
       "29",
@@ -444,7 +445,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-16T01:25:11.918+08:00",
+    "updatedAt": "2026-12-16T01:54:32.248+08:00",
     "top": [
       {
         "title": "天翼AI：Xing4.1-Preview 10亿Token资源包0元领",
@@ -488,10 +489,10 @@
       }
     ],
     "totals": {
-      "offers": 2150,
-      "active": 577,
+      "offers": 2164,
+      "active": 591,
       "verified": 56,
-      "unverified": 1233,
+      "unverified": 1236,
       "expired": 192,
       "queue": 492,
       "expiredExcluded": 27
@@ -542,6 +543,7 @@
       "1116",
       "115-18th-anniversary-20261210",
       "115-18th-anniversary-space-2026-12-10",
+      "115-18th-storage-2027-02-20",
       "115-life-anniversary-storage-2026",
       "115-life-storage-20261212",
       "1193",
@@ -730,6 +732,7 @@
       "2269",
       "2270",
       "2271",
+      "2272",
       "276",
       "277",
       "334",
@@ -812,6 +815,7 @@
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alibaba-cloud-ai-catalyst-2b-20261210",
       "alipay-free-1kwh-2026-12",
+      "alipay-pengyoujie-2026-12-27",
       "alipay-pengyoujie-2yuan-20261227",
       "alipayhk-esim-5gb-2-2hkd-20261206",
       "aliyun-bailian-70m-20261207",
@@ -1024,6 +1028,7 @@
       "china-telecom-yearend-credit-20261211",
       "china-telecom-yearend-phone-credit-20261206",
       "chroma-cloud-xiang-liang-shu-ju-ku-starter-chroma-cloud-xiang",
+      "chunkify-10usd-welcome",
       "civitai-bai-piao-buzz-de-san-tiao-guan-fang",
       "claude-dang-an-gun-dong-5-xiao-shi-hui-5-xiao-shi-claude",
       "claude-duet-500-weekly-2026-12",
@@ -1189,6 +1194,7 @@
       "enzonic-free-vps-512mb",
       "epic-bunnyhop-free-20270101",
       "epic-discord-nitro-1month-20270107",
+      "epic-discord-nitro-2027-01-07",
       "epic-discord-nitro-20270107",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
@@ -1560,6 +1566,7 @@
       "greptile-starter-mian-fei-dang-mei-yue-50-greptile-starter-dang",
       "grok-build-hobby",
       "grok-campus-leads-1yr-ultra-20261210",
+      "grok-campus-leads-2027-spring",
       "grok-campus-leads-spring2027",
       "grok-for-builders-20261206",
       "grok-for-builders-ultra",
@@ -1688,6 +1695,7 @@
       "ios-free-cn-3-apps-20261206",
       "ios-free-dec9-2026-batch",
       "ios-free-percentage-calculator-20261205",
+      "ios-fyi-mileage-2026-12-15",
       "ios-gratitu-lifetime-free-20261210",
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
@@ -1811,6 +1819,7 @@
       "kuai-shou-codeflicker-free-ji-hua-50-ji-kuai-shou-codeflicker",
       "landingai-ade-1000-credits-20261210",
       "langchain-academy-agentic-advent-free-exam-code-20261210",
+      "langsmith-plus-free-2026-12-31",
       "langsmith-plus-free-new-20261231",
       "langsmith-plus-free-new-subscribers-2026",
       "langsmith-plus-free-new-subscribers-2026-12-31",
@@ -1928,6 +1937,7 @@
       "morph-mian-fei-dang-fast-apply-warpgrep-compact-morph-dang-200",
       "moss-kai-fang-ping-tai-moss-vl-shi-moss-guan-fang-mo-xing-wen",
       "moss-live-1-1-free-2026-12",
+      "moss-live-11-free-2026-12-20",
       "moss-vl-free",
       "motiff-miao-duo-gai-chan-pin-yi-ting-zhi-fu-wu",
       "moviejack-free-year-20261215",
@@ -2081,6 +2091,7 @@
       "qiniu-conatus-free-daily-100m",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
+      "qoder-bot-1000-2026-12-17",
       "qoder-cn-daily-credits",
       "qoder-cn-minimax-m4-free-20261212",
       "qoder-cn-newbie-giftcard-2026-12",
@@ -2163,6 +2174,7 @@
       "runway-ji-hua-wei-yi-ci-xing-fa-fang-125-ji-fen",
       "runway-mian-fei-dang-yi-ci-xing-125-runway-dang-125credits",
       "sail-research-tui-li-api-mei-yue-5-sail-research-tui-li-api-5",
+      "sakana-code-10usd-2027-01-31",
       "sakana-code-10usd-20270131",
       "sambanova-cloud-wei-bang-ding-zhi-fu-fang-shi-zi-20-ci",
       "sandbase-100-free-calls-daily",
@@ -2227,6 +2239,7 @@
       "slowedlab-free-20261205",
       "smallest-ai-yu-yin-api-zhu-ce-song-smallest-ai-yu-yin-api-10",
       "smol-machines-100usd-20261214",
+      "smol-machines-100usd-credit",
       "smol-machines-100usd-signup",
       "smol-machines-signup-100usd-2026-12-14",
       "smol-machines-signup-100usd-20261214",
@@ -2489,6 +2502,7 @@
       "videoproc-christmas-advent-27-software-20261205",
       "videoproc-christmas-giveaway-20261213",
       "videoproc-digiarty-videoproc-sheng-dan-jiang-lin-li-27-kuan",
+      "videoproc-vlogger-lifetime-2026",
       "videoproc-vlogger-lifetime-20261214",
       "videoproc-vlogger-lifetime-christmas-2026",
       "vidu-ai-mei-ri-deng-lu-zeng-song-ji-fen",
@@ -2610,6 +2624,7 @@
       "yunamo-nic-domain-claim-20270315",
       "yuqi-ai-v2ex-18usd-20261214",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
+      "zai-glm-trial-card-round3",
       "zapier-mcp-free",
       "zcode-glm54-100m",
       "zcode-glm54-100m-20261205",
@@ -2651,6 +2666,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-15T17:24:45.444Z"
+    "freshestAt": "2026-12-15T17:54:25.771Z"
   }
 }
