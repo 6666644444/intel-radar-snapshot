@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T11:24:51+08:00",
+  "generatedAt": "2026-12-15T11:54:35+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-15T03:24:26.949Z"
+      "exportedAt": "2026-12-15T03:54:21.149Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-15T03:24:27.622Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-15T11:24:29.203+08:00"
+      "exportedAt": "2026-12-15T11:54:22.679+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 3,
     "reset": 0,
-    "free": 4,
-    "total": 4,
+    "free": 8,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-15T03:24:26.949Z",
+    "updatedAt": "2026-12-15T03:54:21.149Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 165,
+      "platforms": 168,
       "scored": 25,
       "purchasable": 4,
-      "pending": 217
+      "pending": 219
     },
     "allIds": [
       "api-108-186-180-92",
@@ -192,6 +192,7 @@
       "api-vilao-ai",
       "api-vx-api",
       "api-wangzi-us",
+      "api-wawapi-top",
       "api-westus-online",
       "api-wokey",
       "api-x6ai-api",
@@ -222,6 +223,7 @@
       "api-星辰大王",
       "api-智流-fluxlane",
       "api-枢码ai",
+      "api-清华中转站",
       "api-清华中转站-token4research",
       "api-灵渠ai网关",
       "api-灵眸ai",
@@ -231,6 +233,7 @@
       "api-维塔斯-ai",
       "api-蜂巢api",
       "api-蜂桥ai",
+      "api-词元交易市场",
       "api-超稳",
       "api-超稳ai中转站",
       "api-速蹬",
@@ -269,8 +272,8 @@
     "totals": {
       "events": 126,
       "confirmed": 57,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -403,7 +406,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-15T11:24:29.203+08:00",
+    "updatedAt": "2026-12-15T11:54:22.679+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿Token资源包券今日截止领取",
@@ -447,10 +450,10 @@
       }
     ],
     "totals": {
-      "offers": 2082,
-      "active": 589,
+      "offers": 2090,
+      "active": 591,
       "verified": 56,
-      "unverified": 1207,
+      "unverified": 1206,
       "expired": 186,
       "queue": 492,
       "expiredExcluded": 1
@@ -758,6 +761,7 @@
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alibaba-cloud-ai-catalyst-2b-20261210",
       "alipay-free-1kwh-2026-12",
+      "alipay-pengyoujie-2yuan-20261227",
       "alipayhk-esim-5gb-2-2hkd-20261206",
       "aliyun-bailian-70m-20261207",
       "aliyun-bailian-70m-tokens-free-trial-20261210",
@@ -1117,6 +1121,7 @@
       "elevenlabs-free-1usd",
       "elicit-basic-dang-san-xiang-bu-xian-liang-jian",
       "elicit-basic-mian-fei-dang-ai-wen-xian-elicit-basic-dang-0-mei",
+      "embedding-studio-10usd-credit-20261215",
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
       "enzonic-free-vps-2026-12",
@@ -1126,6 +1131,7 @@
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-hidden-around-world-2026-12-10",
+      "epic-horn-mobile-free-20261217",
       "epic-julai-zi-free-2026-12-14",
       "epic-julai-zi-free-20261214",
       "epic-mafia-hotel-free-2026-12",
@@ -1466,6 +1472,7 @@
       "google-colab-mian-fei-gpu-google-colab-16gb",
       "google-colab-nei-zhi-antigravity-cli",
       "google-flow-50-credits-zuo-veo-3-1-50credits",
+      "google-gemini-agent-live-free-20261214",
       "google-gemini-dang-an-suan-li-yong-liang-ji-liang-5-xiao-shi",
       "google-imagefx-zhang-hao-mei-ri-yue-ke-sheng-cheng-80-zhang",
       "google-jules-mian-fei-dang-mei-24-xiao-google-jules-dang-24",
@@ -1579,6 +1586,7 @@
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
+      "ios-agistly-pro-lifetime-free-20261215",
       "ios-amperes4-free-20261211",
       "ios-apps-just-went-free-rfs-20261208",
       "ios-arithmo-slayer-full-unlock-free-2026-12-13",
@@ -1646,6 +1654,7 @@
       "ios-rotaeno-free-20261211",
       "ios-scrollbreeze-free-20261213",
       "ios-simplchores-free-20261212",
+      "ios-slideshow-frames-premium-free-20261215",
       "ios-slotted-workout-planner-2026-12-11",
       "ios-smart-closet-free-20261213",
       "ios-sortn-free-20261213",
@@ -1664,6 +1673,7 @@
       "ios-vector-z-free-099-20261210",
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-weight-diary-bmi-free-20261213",
+      "ios-workplan-calendar-free-20261215",
       "ios-worthglade-ex-libris-free-2026-12-13",
       "ios-yoktopix-free-20261213",
       "ios-yoktotext-free-20261214",
@@ -1909,6 +1919,7 @@
       "openference-api-glm-jin-ri-zui-hou-yi-glm",
       "openrouter-flint-11-free-20261214",
       "openrouter-free-mian-fei-mo-xing-openrouter",
+      "openrouter-glm53-free-20261214",
       "opper-kolibri-free",
       "oppo-xiao-bu-zhu-shou-wang-ye-ban-deng-lu-oppo-yi-jia-realme",
       "opusclip-dang-60-fen-zhong-shi-pin-chu-li-60-fen-zhong",
@@ -2542,6 +2553,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-15T03:24:26.949Z"
+    "freshestAt": "2026-12-15T03:54:21.149Z"
   }
 }
