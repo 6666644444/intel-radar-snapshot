@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-15T09:24:49+08:00",
+  "generatedAt": "2026-12-15T09:54:54+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-15T01:24:23.720Z"
+      "exportedAt": "2026-12-15T01:54:43.441Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-15T01:24:24.226Z"
+      "exportedAt": "2026-12-15T01:54:37.942Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-15T09:24:25.354+08:00"
+      "exportedAt": "2026-12-15T09:54:52.168+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 9,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-15T01:24:23.720Z",
+    "updatedAt": "2026-12-15T01:54:43.441Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -267,7 +267,7 @@
       }
     ],
     "totals": {
-      "events": 124,
+      "events": 125,
       "confirmed": 56,
       "pending": 14,
       "products": 20
@@ -304,6 +304,7 @@
       "128",
       "129",
       "130",
+      "131",
       "23",
       "28",
       "29",
@@ -401,7 +402,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-15T09:24:25.354+08:00",
+    "updatedAt": "2026-12-15T09:54:52.168+08:00",
     "top": [
       {
         "title": "天翼AI Xing4.1-Preview 10亿Token资源包券今日截止领取",
@@ -445,10 +446,10 @@
       }
     ],
     "totals": {
-      "offers": 2069,
+      "offers": 2078,
       "active": 590,
       "verified": 56,
-      "unverified": 1199,
+      "unverified": 1203,
       "expired": 186,
       "queue": 488,
       "expiredExcluded": 0
@@ -783,6 +784,7 @@
       "amd-dev-525h-gpu-20261208",
       "amd-dev-program-w7900d-20261208",
       "amd-developer-cloud-ai-developer-program-zeng-jin-amd-developer",
+      "amd-instinct-dev-cloud-100usd-202612",
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
       "amd-radeon-token-factory-cn-20261214",
@@ -867,6 +869,7 @@
       "azure-for-students-100-e-du-chang-zhu-azure-for-students",
       "azure-speech-services-f0-mian-fei-ceng-azure-speech-services-50",
       "azure-translator-f0-2m-chars-20261213",
+      "back-then-permanent-free-20261208",
       "bai-chuan-zhi-neng-baichuan-ai-bai-chuan-zhi-neng-xin-zhang-hao",
       "bai-du-fan-yi-kai-fang-ping-tai-tong-yong-wen-ben-fan-yi-api-zi",
       "bai-du-fei-jiang-ai-studio-mei-ri-mei-ri-yun-xing-xiang-mu-ji",
@@ -926,6 +929,7 @@
       "ccode-10-usd-monthly-20261206",
       "ccode-free-10-usd-monthly-2026-12",
       "ccode-free-10usd",
+      "cerebellum-labs-5usd-credits-202612",
       "cerebras-inference-free-trial-zeng-jin-cerebras-inference-5-mei",
       "cerebras-xin-zhang-hao-bang-ding-bing-yan-zheng-192tokens",
       "character-ai-dang-bu-xian-xiao-xi-shu-guan-fang",
@@ -1574,6 +1578,7 @@
       "ios-apps-just-went-free-rfs-20261208",
       "ios-arithmo-slayer-full-unlock-free-2026-12-13",
       "ios-backtrainer-free-2026-12-10",
+      "ios-calm-down-now-free-20261212",
       "ios-chord-free-20261213",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
@@ -1611,6 +1616,7 @@
       "ios-kadence-free-20261211",
       "ios-kidmint-free-20261213",
       "ios-little-compass-growth-2026-12-11",
+      "ios-minpick-free-20261214",
       "ios-moment-pro-camera-ii-free-20261212",
       "ios-moni-yangwa-pro-lifetime-20261212",
       "ios-moni-yangwa-pro-lifetime-20261214",
@@ -1633,11 +1639,13 @@
       "ios-remotemymac-free-20261212",
       "ios-revplay-lifetime-free-20261214",
       "ios-rotaeno-free-20261211",
+      "ios-scrollbreeze-free-20261213",
       "ios-simplchores-free-20261212",
       "ios-slotted-workout-planner-2026-12-11",
       "ios-smart-closet-free-20261213",
       "ios-sortn-free-20261213",
       "ios-split-screen-browser-pro-free-20261213",
+      "ios-squared-circle-tycoon-free-20261213",
       "ios-ssl-tls-2slots-free-20261215",
       "ios-story-time-read-play-learn-2026-12-11",
       "ios-super-investor-sec-filings-free-20261213",
@@ -1652,6 +1660,7 @@
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-weight-diary-bmi-free-20261213",
       "ios-worthglade-ex-libris-free-2026-12-13",
+      "ios-yoktopix-free-20261213",
       "ios-yoktotext-free-20261214",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
@@ -2446,6 +2455,7 @@
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
       "wuwen-ai-45m-tokens-dec-20261209",
       "wuwen-ai-dec-token-ticket-45m-20261205",
+      "x6ai-linuxdo-2000-credits-202612",
       "xai-grok-api-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-ji-song-yue",
       "xbox-diablo-iv-free-play-days-2026-12",
       "xbox-rubber-bandits-we-were-here-forever-2026-12",
@@ -2527,6 +2537,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-15T01:24:23.720Z"
+    "freshestAt": "2026-12-15T01:54:43.441Z"
   }
 }
