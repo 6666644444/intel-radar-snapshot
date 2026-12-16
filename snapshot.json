@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T19:55:06+08:00",
+  "generatedAt": "2026-12-16T20:24:50+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-16T11:54:35.654Z"
+      "exportedAt": "2026-12-16T12:24:27.897Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-16T12:24:28.508Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-16T19:54:57.460+08:00"
+      "exportedAt": "2026-12-16T20:24:29.651+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 18,
-    "total": 18,
+    "free": 0,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-16T11:54:35.654Z",
+    "updatedAt": "2026-12-16T12:24:27.897Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 197,
+      "platforms": 198,
       "scored": 25,
       "purchasable": 4,
-      "pending": 232
+      "pending": 233
     },
     "allIds": [
       "api-108-186-180-92",
@@ -158,6 +158,7 @@
       "api-nexotoken",
       "api-noonoo-ai",
       "api-novamodelhub",
+      "api-oairoute",
       "api-ohmygpt",
       "api-omniakey",
       "api-onepay",
@@ -301,8 +302,8 @@
     "totals": {
       "events": 147,
       "confirmed": 63,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -456,7 +457,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-16T19:54:57.460+08:00",
+    "updatedAt": "2026-12-16T20:24:29.651+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -504,9 +505,9 @@
       "active": 637,
       "verified": 52,
       "unverified": 1303,
-      "expired": 230,
+      "expired": 231,
       "queue": 496,
-      "expiredExcluded": 1
+      "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -2794,6 +2795,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-16T11:54:35.654Z"
+    "freshestAt": "2026-12-16T12:24:27.897Z"
   }
 }
