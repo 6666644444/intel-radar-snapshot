@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T17:24:54+08:00",
+  "generatedAt": "2026-12-16T17:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-16T09:24:27.286Z"
+      "exportedAt": "2026-12-16T09:54:28.653Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-16T09:24:27.988Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-16T17:24:29.752+08:00"
+      "exportedAt": "2026-12-16T17:54:30.640+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 9,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-16T09:24:27.286Z",
+    "updatedAt": "2026-12-16T09:54:28.653Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -301,8 +301,8 @@
     "totals": {
       "events": 147,
       "confirmed": 63,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -456,7 +456,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-16T17:24:29.752+08:00",
+    "updatedAt": "2026-12-16T17:54:30.640+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -500,10 +500,10 @@
       }
     ],
     "totals": {
-      "offers": 2254,
-      "active": 630,
+      "offers": 2263,
+      "active": 631,
       "verified": 52,
-      "unverified": 1283,
+      "unverified": 1291,
       "expired": 230,
       "queue": 496,
       "expiredExcluded": 1
@@ -957,6 +957,7 @@
       "azure-for-students-100-e-du-chang-zhu-azure-for-students",
       "azure-speech-services-f0-mian-fei-ceng-azure-speech-services-50",
       "azure-translator-f0-2m-chars-20261213",
+      "b2proxy-christmas-free-trial-20261216",
       "back-then-permanent-free-20261208",
       "bai-chuan-zhi-neng-baichuan-ai-bai-chuan-zhi-neng-xin-zhang-hao",
       "bai-du-fan-yi-kai-fang-ping-tai-tong-yong-wen-ben-fan-yi-api-zi",
@@ -996,6 +997,7 @@
       "blockrun-free-nemotron-no-key",
       "blueservers-she-hui-zhi-chi-ji-hua-tuan-1gb",
       "boc-15rmb-wechat-coupon-20261207",
+      "bohr-science-space-photons-20261216",
       "bolt-new-dang-shuang-zhong-shang-xian-zui-duo-300-000tokens",
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "botscanner-1-free-credit-20261213",
@@ -1221,6 +1223,7 @@
       "elicit-basic-mian-fei-dang-ai-wen-xian-elicit-basic-dang-0-mei",
       "embedding-studio-10usd-credit-20261215",
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
+      "enhanced-radar-1000-api-credits-20261214",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
       "enzonic-free-proxy-50gb-2026-12",
       "enzonic-free-vps-2026-12",
@@ -1285,6 +1288,7 @@
       "firefox-builtin-vpn-unlimited-20270131",
       "fireworks-ai-zhu-ce-zi-dong-huo-de-1-wu-100-wan-token",
       "fireworks-buildathon-nexus-pro-40credits-20261213",
+      "fireworks-free-training-inkling-glm-20270107",
       "fireworks-glimmer-free-finetune-20261207",
       "fireworks-nexus-pro-free-trial-1w-2026-12",
       "fireworks-nexus-pro-trial-20261205",
@@ -1792,10 +1796,12 @@
       "ios-squared-circle-tycoon-free-20261213",
       "ios-ssl-tls-2slots-free-20261215",
       "ios-stackisle-free-2026-12-16",
+      "ios-store-forget-promo-20261216",
       "ios-story-time-read-play-learn-2026-12-11",
       "ios-super-investor-sec-filings-free-20261213",
       "ios-sword-paw-free-20261213",
       "ios-taplist-free-20261213",
+      "ios-termini-ssh-iap-free-20261216",
       "ios-text-bubble-lifetime-2026-12-11",
       "ios-tidium-lifetime-free-20261215",
       "ios-timer4-lifetime-free-2026-12-16",
@@ -1914,6 +1920,7 @@
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
       "luma-dream-machine-dang-wei-xian-liang-ji-fen-guan-fang-5-ci",
       "lumen5-mian-fei-dang-ai-wen-zhang-zhuan-lumen5-dang-0-mei-yuan",
+      "mac-deskcover-paid-free-20261216",
       "macaly-mian-fei-dang-ai-jian-zhan-agent-macaly-dang-100-wan",
       "macrorit-data-wiper-pro-892-free-key-20261209",
       "magic-ntfs-mac-basic-lifetime-20261216",
@@ -2014,6 +2021,7 @@
       "nameslink-xyz-domain-free-20261211",
       "nameslink-xyz-domain-free-year-20261211",
       "nameslink-xyz-free-year-20261211",
+      "nanopocket-100-free-credits-20261216",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
       "nasv-pro-code-nasv3pro-20261215",
@@ -2501,6 +2509,7 @@
       "token-lab-5-points-2026-12-11",
       "tokenplus-step5-free-20261211",
       "tokenplus-step5-free-20261212",
+      "tokenrouter-deepseek-glm-free-20261216",
       "tong-yi-ling-ma-yi-geng-ming-qoder-tong-yi-ling-ma-100-ji-fen",
       "tong-yi-ling-ma-yi-yu-2026-05-20-geng-ming-wei-000credits",
       "tong-yi-qian-wen-kai-fa-zhe-ce-guan-fang-ming-ma-2025-nian",
@@ -2767,6 +2776,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-16T09:24:27.286Z"
+    "freshestAt": "2026-12-16T09:54:28.653Z"
   }
 }
