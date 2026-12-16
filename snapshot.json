@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T15:24:46+08:00",
+  "generatedAt": "2026-12-16T15:54:50+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-16T07:24:32.568Z"
+      "exportedAt": "2026-12-16T07:54:26.291Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-16T15:24:43.063+08:00"
+      "exportedAt": "2026-12-16T15:54:28.335+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-16T07:24:32.568Z",
+    "updatedAt": "2026-12-16T07:54:26.291Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -299,7 +299,7 @@
       }
     ],
     "totals": {
-      "events": 146,
+      "events": 147,
       "confirmed": 63,
       "pending": null,
       "products": null
@@ -358,6 +358,7 @@
       "150",
       "151",
       "152",
+      "153",
       "23",
       "28",
       "29",
@@ -455,7 +456,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-16T15:24:43.063+08:00",
+    "updatedAt": "2026-12-16T15:54:28.335+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -499,13 +500,13 @@
       }
     ],
     "totals": {
-      "offers": 2241,
-      "active": 620,
+      "offers": 2254,
+      "active": 630,
       "verified": 52,
-      "unverified": 1281,
+      "unverified": 1283,
       "expired": 230,
       "queue": 496,
-      "expiredExcluded": 0
+      "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -905,6 +906,7 @@
       "apimoor-lottery-hk-cloud-20261210",
       "apimoor-lottery-hk-cloud-4c4g-20261211",
       "apimoor-reply-30usd-vps-draw-20261215",
+      "apisfreellm-free-api-202612",
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
@@ -980,6 +982,7 @@
       "baseten-zhu-ce-zeng-jin-xin-jian-workspace-yi-ci-xing-huo-zeng",
       "beautiful-ai-student-pro-12mo-2026-12",
       "beautiful-ai-student-pro-12mo-20261215",
+      "bee-cell-free-2m-tokens-202612",
       "berget-ai-rui-dian-tuo-guan-tui-li-serverless-inference-de",
       "bero-host-advent-calendar-20261206",
       "bigmodel-glm-flash-free",
@@ -1113,6 +1116,7 @@
       "coze-daily-login-120-credits-20261215",
       "coze-daily-login-120-ends-2026-12-15",
       "coze-trae-lite-daily-120-20261215",
+      "crab-ai-300-free-astra-20261217",
       "crab-ai-kivio-double12-trial-5-20261208",
       "croli-free-3500-credits-opus-20261211",
       "ct-1point-guangyao-20261214",
@@ -1619,6 +1623,7 @@
       "hai-luo-ai-minimax-hai-luo-ai-25-ji-fen-minimax",
       "haimian-music-daily",
       "haiper-ke-shi-pin-sheng-cheng-guan-fang-gei-50-ji-fen",
+      "hancom-nomadian-us-beta-20261215",
       "hanzo-5usd",
       "happy-scribe-mian-fei-dang-hui-yi-lu-happy-scribe-dang-10-fen",
       "happycapy-mian-fei-dang-yun-duan-sha-he-happycapy-dang",
@@ -1631,6 +1636,7 @@
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
       "hibido-pro-ios-free-20261209",
+      "hidencloud-free-server-202612",
       "hoonify-10usd-glm53",
       "hoonify-signup-10usd",
       "hoonify-signup-10usd-20261213",
@@ -1694,6 +1700,7 @@
       "inferx-deepseek-v41-flash-zero-20261210",
       "infinall-fable-5-2-1000-credits-20261206",
       "infinall-year-end-unlimited-0-credits-2026-12-12",
+      "infisical-homelab-license-202612",
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "intern-inkstone-token-plan-4-free-models",
@@ -1725,6 +1732,7 @@
       "ios-free-100-apps-20261208",
       "ios-free-20261205",
       "ios-free-20261207-batch",
+      "ios-free-20261215-360reader-89apps",
       "ios-free-3-apps-smzdm-20261208",
       "ios-free-apps-2026-12-06-360reader",
       "ios-free-apps-20261205-360reader",
@@ -1804,6 +1812,7 @@
       "ios-yoktotext-free-20261214",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
+      "iproyal-scraping-500-credits-20261231",
       "ipv64-ddns",
       "ipv64-free-ddns-20261205",
       "isaacus-song-100-api",
@@ -1977,6 +1986,7 @@
       "modelscope-notebook-free-20261205",
       "modelscope-notebook-free-compute-20261206",
       "modelscope-notebook-free-cpu-20261209",
+      "molab-free-gpu-notebook-202612",
       "moni-yangwa-pro-lifetime-free-ios-20261213",
       "monid-1-usd-trial-20261209",
       "moniyangwa-free-20261213",
@@ -2191,6 +2201,7 @@
       "remote-iap-free-ios-cn",
       "remote-mouse-keyboard-iap-free-2026-12-14",
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
+      "replit-pro-2months-holiday-20261231",
       "replit-starter-dang-agent-yong-liang-wei-mei-ri",
       "requesty-200-requests-daily-20261208",
       "requesty-ai-wang-guan-mian-fei-ceng-requesty-200-ci-deepseek",
@@ -2321,6 +2332,7 @@
       "speechmatics-xin-zhang-hao-zeng-100-e-du-xin-zhang-hao-zeng-100",
       "spoilalert-pro-ios-free-2026-12-05",
       "spoilalert-pro-ios-free-cn-20261206",
+      "st-hosting-giveaway-10-vps-20261221",
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
       "starship-troopers-free-weekend-20261205",
@@ -2357,6 +2369,7 @@
       "subslexa-lifetime-premium-giveaway-20261214",
       "suno-dang-shua-xin-50-ji-fen-guan-fang-50-ji-fen",
       "suno-mian-fei-dang-mei-ri-50-credits-suno-dang-50credits",
+      "supadata-free-100-credits-202612",
       "superlinked-sie-serverless-20-credits",
       "supermemory-free-dang-ai-ji-yi-ceng-api-supermemory-free-dang",
       "supershot-pro-free-unlock-ios-2026-12",
@@ -2547,6 +2560,7 @@
       "unstructured-wen-dang-jie-xi-api-mian-fei-unstructured-wen-dang",
       "uppcoder-spark-free-20261212",
       "upscayl-hou-duan-agplv3-kai-yuan-wan-quan-wu",
+      "upstash-box-free-tier-202612",
       "upstash-vector-mian-fei-dang-xiang-liang-shu-upstash-vector",
       "uptime-polaris-monitor-20261205",
       "uu-remote-vip-year-lottery-20261218",
@@ -2753,6 +2767,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-16T07:24:32.568Z"
+    "freshestAt": "2026-12-16T07:54:26.291Z"
   }
 }
