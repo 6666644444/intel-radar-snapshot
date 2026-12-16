@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T01:24:43+08:00",
+  "generatedAt": "2026-12-17T01:54:54+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-16T17:24:23.749Z"
+      "exportedAt": "2026-12-16T17:54:36.756Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-16T17:24:24.159Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T01:24:25.471+08:00"
+      "exportedAt": "2026-12-17T01:54:49.969+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-16T17:24:23.749Z",
+    "updatedAt": "2026-12-16T17:54:36.756Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -302,8 +302,8 @@
     "totals": {
       "events": 148,
       "confirmed": 63,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -458,7 +458,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T01:24:25.471+08:00",
+    "updatedAt": "2026-12-17T01:54:49.969+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -502,10 +502,10 @@
       }
     ],
     "totals": {
-      "offers": 2306,
+      "offers": 2318,
       "active": 637,
       "verified": 52,
-      "unverified": 1312,
+      "unverified": 1318,
       "expired": 231,
       "queue": 496,
       "expiredExcluded": 18
@@ -890,6 +890,7 @@
       "anyscale-xin-zhang-hao-song-100-suan-li",
       "anythingllm-zhuo-mian-ban-mit-kai-yuan-wan-quan",
       "aomei-christmas-2026-20261210",
+      "aomei-christmas-2026-21apps",
       "aomei-christmas-21-20270108",
       "aomei-christmas-21-giveaway-20261205",
       "aomei-christmas-21-tools-2026-12",
@@ -903,6 +904,7 @@
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "apimoor-1212-reply-30-trial-vps-draw-2026",
+      "apimoor-30usd-trial-20261218",
       "apimoor-30usd-trial-vps-draw-dec2026",
       "apimoor-30usd-vps-draw-20261215",
       "apimoor-hk-cloud-lottery-20261211",
@@ -1237,6 +1239,7 @@
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
       "enhanced-radar-1000-api-credits-20261214",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
+      "enzonic-free-proxy-50gb",
       "enzonic-free-proxy-50gb-2026-12",
       "enzonic-free-vps-2026-12",
       "enzonic-free-vps-512mb",
@@ -1256,6 +1259,7 @@
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
       "epic-skull-and-bones-deluxe-2026-12",
+      "epic-skull-and-bones-deluxe-202612",
       "epic-skull-and-bones-deluxe-20261217",
       "epic-skull-and-bones-deluxe-free-2026-12",
       "epic-skull-and-bones-deluxe-free-20261217",
@@ -1771,6 +1775,7 @@
       "ios-free-percentage-calculator-20261205",
       "ios-fyi-mileage-2026-12-15",
       "ios-glosa-iap-free-20261216",
+      "ios-gnezdo-free-20261215",
       "ios-gratitu-lifetime-free-20261210",
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
@@ -1824,10 +1829,12 @@
       "ios-super-investor-sec-filings-free-20261213",
       "ios-sword-paw-free-20261213",
       "ios-symbocalc-free-20261215",
+      "ios-symbocalc-free-20261216",
       "ios-taplist-free-20261213",
       "ios-termini-ssh-iap-free-20261216",
       "ios-text-bubble-lifetime-2026-12-11",
       "ios-tidium-lifetime-free-20261215",
+      "ios-timer4-lifetime-20261217",
       "ios-timer4-lifetime-free-2026-12-16",
       "ios-timer4-lifetime-free-20261214",
       "ios-timer4-lifetime-free-20261216",
@@ -1872,6 +1879,7 @@
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
+      "keyruo-100-credits-20261218",
       "keyruo-100-draw-20261218",
       "keyruo-linuxdo-100-20261213",
       "keyruo-linuxdo-100-20261218",
@@ -2056,6 +2064,7 @@
       "nebius-builder-125-credits",
       "nebius-builder-125usd-20261215",
       "nebius-builder-credits-2026-12",
+      "nebius-builder-credits-202612",
       "nebius-builder-program-credits-2026-12",
       "nerdconf-merry-shipmas-100-openai-20261207",
       "nero-ai-video-upscaler-pro-free-1yr-20261211",
@@ -2493,6 +2502,7 @@
       "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
+      "tencent-tokenhub-newuser-20261231",
       "tencentcloud-openclaw-server-free-20261224",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
       "teng-xun-ima-ji-chu-zhi-shi-ku-ai-sou-suo-31-tian",
@@ -2686,6 +2696,7 @@
       "wen-xin-yi-yan-bai-du-wen-xin-yi-yan",
       "windsurf-dang-25-ge-prompt-credits-tab-bu-quan-25credits",
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
+      "winx-dvd-copy-pro-free-20261228",
       "winx-dvd-copy-pro-lifetime-20261215-28",
       "winx-mediatrans-free-20261214",
       "winxdvd-christmas-2026",
@@ -2723,6 +2734,7 @@
       "workbuddy-free-20261214",
       "workbuddy-hy4-flash-free",
       "workbuddy-hy4-flash-free-20261231",
+      "workbuddy-intl-checkin-credits",
       "workbuddy-intl-daily-checkin-20261216",
       "workbuddy-intl-deepseek-1214-free-2026-12",
       "workbuddy-intl-deepseek-free-20261214",
@@ -2821,6 +2833,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-16T17:24:23.749Z"
+    "freshestAt": "2026-12-16T17:54:36.756Z"
   }
 }
