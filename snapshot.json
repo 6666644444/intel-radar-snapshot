@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T07:24:58+08:00",
+  "generatedAt": "2026-12-17T07:54:53+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-16T23:24:31.224Z"
+      "exportedAt": "2026-12-16T23:54:26.847Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T07:24:33.804+08:00"
+      "exportedAt": "2026-12-17T07:54:29.111+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 2,
+    "free": 16,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-16T23:24:31.224Z",
+    "updatedAt": "2026-12-16T23:54:26.847Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -300,8 +300,8 @@
       }
     ],
     "totals": {
-      "events": 148,
-      "confirmed": 63,
+      "events": 150,
+      "confirmed": 64,
       "pending": null,
       "products": null
     },
@@ -361,6 +361,8 @@
       "152",
       "153",
       "154",
+      "155",
+      "156",
       "23",
       "28",
       "29",
@@ -458,7 +460,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T07:24:33.804+08:00",
+    "updatedAt": "2026-12-17T07:54:29.111+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -467,14 +469,6 @@
         "claimUrl": null,
         "provider": "TRAE 中国版（字节跳动）",
         "stableId": "trae-kuka-t-free-20261203"
-      },
-      {
-        "title": "TRAE Kuka-T（Coze-2.2-Turbo）限免至12月17日12:00",
-        "score": 88,
-        "endsAt": "2026-12-17 12:00",
-        "claimUrl": null,
-        "provider": "TRAE / 火山方舟",
-        "stableId": "trae-kuka-t-free-20261217"
       },
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -499,16 +493,24 @@
         "claimUrl": "https://free.aliyun.com/product/ai",
         "provider": "阿里云",
         "stableId": "aliyun-double12-free-tokens-20261230"
+      },
+      {
+        "title": "腾讯云 CloudBase：10亿 Tokens + 10万张图片生成，6个月有效",
+        "score": 88,
+        "endsAt": "2026-12-31",
+        "claimUrl": "https://bricksub.com/en/guides/free-ai-api-credits/",
+        "provider": "腾讯云 CloudBase",
+        "stableId": "tencent-cloudbase-10b-tokens-20261207"
       }
     ],
     "totals": {
-      "offers": 2341,
-      "active": 646,
+      "offers": 2357,
+      "active": 643,
       "verified": 52,
-      "unverified": 1324,
+      "unverified": 1338,
       "expired": 234,
       "queue": 496,
-      "expiredExcluded": 14
+      "expiredExcluded": 15
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -870,6 +872,7 @@
       "aliyun-double12-bailian-70m-20261214",
       "aliyun-double12-free-tokens-20261230",
       "aliyun-ecs-free-trial-20261205",
+      "aliyun-ecs-free-trial-300",
       "aliyun-ecs-free-trial-300-2026-12-13",
       "aliyun-ecs-free-trial-3months-20261213",
       "aliyun-ecs-free-trial-hk-300-20261213",
@@ -951,6 +954,7 @@
       "asari-ai-20usd-20261231",
       "asari-ai-20usd-credits-2026-12",
       "asari-ai-20usd-credits-20261231",
+      "asari-ai-20usd-new-user",
       "asari-ai-20usd-new-user-20261231",
       "asari-ai-20usd-newuser-20261231",
       "asari-ai-new-user-20usd-20261211",
@@ -989,6 +993,7 @@
       "azure-translator-f0-2m-chars-20261213",
       "b2proxy-christmas-free-trial-20261216",
       "back-then-permanent-free-20261208",
+      "back-to-earth-ios-free-20261226",
       "bai-chuan-zhi-neng-baichuan-ai-bai-chuan-zhi-neng-xin-zhang-hao",
       "bai-du-fan-yi-kai-fang-ping-tai-tong-yong-wen-ben-fan-yi-api-zi",
       "bai-du-fei-jiang-ai-studio-mei-ri-mei-ri-yun-xing-xiang-mu-ji",
@@ -1154,6 +1159,7 @@
       "coze-daily-login-120-ends-2026-12-15",
       "coze-trae-lite-daily-120-20261215",
       "crab-ai-300-free-astra-20261217",
+      "crab-ai-daily-300-20261217",
       "crab-ai-daily300-20261217",
       "crab-ai-kivio-double12-trial-5-20261208",
       "croli-free-3500-credits-opus-20261211",
@@ -1205,6 +1211,7 @@
       "devin-swe-2-1-free-2026-12-09",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
+      "devswarm-pro-slayhacks-2026",
       "devv-ai-dang-an-yue-fa-fang-ji-fen-ji",
       "dianping-pingyoujie-free-milk-tea-20261208",
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
@@ -1705,6 +1712,7 @@
       "huawei-codearts-300-credits-20261231",
       "huawei-codearts-300-daily50-20261231",
       "huawei-codearts-checkin-2026-12",
+      "huawei-codearts-checkin-20261231",
       "huawei-codearts-credits",
       "huawei-codearts-daily-50-register-300-20261231",
       "huawei-codearts-skill-contest",
@@ -2005,6 +2013,7 @@
       "merry-shipmas-100-openai-20261219",
       "merry-shipmas-100usd-20261219",
       "merry-shipmas-100usd-openai-20261219",
+      "merry-shipmas-hackathon-2026",
       "merry-shipmas-hackathon-20261212",
       "merry-shipmas-hackathon-20261219",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
@@ -2088,7 +2097,9 @@
       "nebius-builder-125usd-20261215",
       "nebius-builder-credits-2026-12",
       "nebius-builder-credits-202612",
+      "nebius-builder-free-credits",
       "nebius-builder-program-credits-2026-12",
+      "neoheberg-free-vps-restock-20261217",
       "nerdconf-merry-shipmas-100-openai-20261207",
       "nero-ai-video-upscaler-pro-free-1yr-20261211",
       "nero-ai-video-upscaler-pro-free-year-20261211",
@@ -2133,6 +2144,7 @@
       "openai-targeted-plus-business-offers-20261212",
       "openai-targeted-plus-pro-business-20261214",
       "openart-40-credits-20261215",
+      "opencode-deepseek-v41-flash-free",
       "opencode-deepseek-v41-flash-free-2026-12",
       "opencode-deepseek-v41-flash-free-20261216",
       "opencode-free-models",
@@ -2152,6 +2164,7 @@
       "orcarouter-glm-5-4-economy-20261209",
       "otter-ai-ji-chu-ban-mian-fei-mei-otter-ai-ji-chu-ban-300-fen",
       "outsystems-aws-cert-exam-draw-20261213",
+      "overhead-ios-free-20261221",
       "ovhcloud-ai-endpoints-mian-zhu-ce-ni-ming-ovhcloud-ai-endpoints",
       "packet-ai-token-factory-free",
       "packet-ai-token-factory-free-2026-12",
@@ -2320,6 +2333,7 @@
       "sail-research-tui-li-api-mei-yue-5-sail-research-tui-li-api-5",
       "sakana-code-10usd-2027-01-31",
       "sakana-code-10usd-20270131",
+      "sakana-code-10usd-credits",
       "sakana-code-10usd-credits-20261215",
       "sakana-code-login-10usd-2026-12",
       "sakana-code-login-10usd-20270131",
@@ -2332,6 +2346,7 @@
       "scaledown-5-models-dec-free",
       "scaledown-5-models-dec-free-2026-12",
       "scaledown-5-models-free-dec-20261231",
+      "scaledown-50m-free-tokens",
       "scaledown-dec-free",
       "scaledown-december-all-free-20261210",
       "scaledown-december-free-2026",
@@ -2518,6 +2533,7 @@
       "tencent-openclaw-server-20261224",
       "tencent-openclaw-server-free-2026-12",
       "tencent-openclaw-server-free-20261224",
+      "tencent-qclaw-migration-free-server",
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-1m-per-model-20261208",
       "tencent-tokenhub-1m-per-model-20261209",
@@ -2659,6 +2675,7 @@
       "vercel-fish-audio-free-2026-12-31",
       "vercel-fish-audio-s3-pro-free-20261231",
       "vercel-muse-ember-free-20261215",
+      "vercel-quiverai-arrow-free-20261218",
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "verifly-100-free-credits-20261215",
       "verizon-google-ai-pro-6mo-20261207",
@@ -2760,6 +2777,7 @@
       "workbuddy-intl-checkin-credits",
       "workbuddy-intl-daily-checkin-20261216",
       "workbuddy-intl-deepseek-1214-free-2026-12",
+      "workbuddy-intl-deepseek-flash-free-20261231",
       "workbuddy-intl-deepseek-free-20261214",
       "workbuddy-intl-deepseek-v41-flash-free-2026-12-31",
       "workbuddy-intl-newuser-250-credits-20261215",
@@ -2856,6 +2874,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-16T23:24:31.224Z"
+    "freshestAt": "2026-12-16T23:54:26.847Z"
   }
 }
