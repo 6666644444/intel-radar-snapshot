@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T05:24:53+08:00",
+  "generatedAt": "2026-12-17T05:54:43+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-16T21:24:36.488Z"
+      "exportedAt": "2026-12-16T21:54:33.214Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T05:24:49.629+08:00"
+      "exportedAt": "2026-12-17T05:54:36.080+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-16T21:24:36.488Z",
+    "updatedAt": "2026-12-16T21:54:33.214Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -458,7 +458,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T05:24:49.629+08:00",
+    "updatedAt": "2026-12-17T05:54:36.080+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -467,6 +467,14 @@
         "claimUrl": null,
         "provider": "TRAE 中国版（字节跳动）",
         "stableId": "trae-kuka-t-free-20261203"
+      },
+      {
+        "title": "TRAE Kuka-T（Coze-2.2-Turbo）限免至12月17日12:00",
+        "score": 88,
+        "endsAt": "2026-12-17 12:00",
+        "claimUrl": null,
+        "provider": "TRAE / 火山方舟",
+        "stableId": "trae-kuka-t-free-20261217"
       },
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -491,24 +499,16 @@
         "claimUrl": "https://free.aliyun.com/product/ai",
         "provider": "阿里云",
         "stableId": "aliyun-double12-free-tokens-20261230"
-      },
-      {
-        "title": "腾讯云 CloudBase：10亿 Tokens + 10万张图片生成，6个月有效",
-        "score": 88,
-        "endsAt": "2026-12-31",
-        "claimUrl": "https://bricksub.com/en/guides/free-ai-api-credits/",
-        "provider": "腾讯云 CloudBase",
-        "stableId": "tencent-cloudbase-10b-tokens-20261207"
       }
     ],
     "totals": {
-      "offers": 2330,
-      "active": 640,
+      "offers": 2341,
+      "active": 646,
       "verified": 52,
-      "unverified": 1322,
+      "unverified": 1324,
       "expired": 234,
       "queue": 496,
-      "expiredExcluded": 15
+      "expiredExcluded": 14
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -762,6 +762,17 @@
       "2449",
       "2450",
       "2451",
+      "2452",
+      "2453",
+      "2454",
+      "2455",
+      "2456",
+      "2457",
+      "2458",
+      "2459",
+      "2460",
+      "2461",
+      "2462",
       "276",
       "277",
       "334",
@@ -2845,6 +2856,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-16T21:24:36.488Z"
+    "freshestAt": "2026-12-16T21:54:33.214Z"
   }
 }
