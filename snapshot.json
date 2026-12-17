@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T17:25:32+08:00",
+  "generatedAt": "2026-12-17T17:55:16+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-17T09:24:40.057Z"
+      "exportedAt": "2026-12-17T09:54:50.714Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-17T09:24:40.666Z"
+      "exportedAt": "2026-12-17T09:55:00.407Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T17:24:41.859+08:00"
+      "exportedAt": "2026-12-17T17:55:12.018+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 7,
+    "total": 7,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-17T09:24:40.057Z",
+    "updatedAt": "2026-12-17T09:54:50.714Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -482,7 +482,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T17:24:41.859+08:00",
+    "updatedAt": "2026-12-17T17:55:12.018+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -526,10 +526,10 @@
       }
     ],
     "totals": {
-      "offers": 2395,
-      "active": 646,
+      "offers": 2402,
+      "active": 655,
       "verified": 51,
-      "unverified": 1365,
+      "unverified": 1363,
       "expired": 254,
       "queue": 501,
       "expiredExcluded": 2
@@ -876,6 +876,7 @@
       "aceframe-feedback-30d-pro-free",
       "acestes-cloud-free-trial-giveaway-20261216",
       "across-obelisk-free-weekend-20261205",
+      "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
       "agentbarn-10-usd-free-credits-20261206",
       "agentrouter-175-signup-20261209",
@@ -923,6 +924,7 @@
       "aliyun-pai-eas-500",
       "aliyun-security-dec-gifts-20261209",
       "aliyun-student-300",
+      "aliyun-yungongkaiwu-student-300-20261217",
       "altare-always-free",
       "altare-free-tier-2026-12",
       "amazon-comprehend-wen-ben-fen-xi-mian-fei-amazon-comprehend-wen",
@@ -960,6 +962,7 @@
       "anythingllm-zhuo-mian-ban-mit-kai-yuan-wan-quan",
       "aomei-christmas-2026-20261210",
       "aomei-christmas-2026-21apps",
+      "aomei-christmas-2026-21tools",
       "aomei-christmas-21-20270108",
       "aomei-christmas-21-giveaway-20261205",
       "aomei-christmas-21-tools-2026-12",
@@ -1097,6 +1100,7 @@
       "calculator-permille-ios-free-20261206",
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
+      "captions-free-200-credits-20261217",
       "carrier-points-to-credit-2026-12-12",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
       "ccb-shanghai-wechat-30-3305901",
@@ -1123,6 +1127,7 @@
       "chatgpt-business-plugin-6000-20261212",
       "chatgpt-business-plugin-credits-2026-12",
       "chatgpt-business-plugin-credits-20261209",
+      "chatgpt-business-plugin-credits-20261217",
       "chatgpt-business-plugin-credits-6000-dec2026",
       "chatgpt-business-plugins-290-20261210",
       "chatgpt-business-plugins-290-dec2026",
@@ -1322,6 +1327,7 @@
       "enzonic-free-vps-2026-12",
       "enzonic-free-vps-512mb",
       "enzonic-proxy-free-50gb-2026-12",
+      "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
       "epic-discord-nitro-1month-20270107",
       "epic-discord-nitro-2027-01-07",
@@ -2691,6 +2697,7 @@
       "trae-zi-jie-tiao-dong-trae-000-ci",
       "trickle-mian-fei-dang-ai-jian-zhan-yu-trickle-dang-70credits",
       "tripo-3d-mian-fei-dang-mei-yue-200-tripo-3d-dang-200credits",
+      "tripo-gamejam-25000-20261217",
       "tripzip-ios-free-20261209",
       "tt-voice-60-days-game-boost-20261206",
       "ttsmaker-dang-mei-zhou-20-000-zi-fu-bu-000-zi-fu",
@@ -2934,6 +2941,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-17T09:24:40.057Z"
+    "freshestAt": "2026-12-17T09:54:50.714Z"
   }
 }
