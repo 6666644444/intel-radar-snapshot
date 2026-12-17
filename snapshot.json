@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T21:25:09+08:00",
+  "generatedAt": "2026-12-17T21:55:07+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-17T13:24:30.033Z"
+      "exportedAt": "2026-12-17T13:54:31.509Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T21:24:33.203+08:00"
+      "exportedAt": "2026-12-17T21:54:33.031+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-17T13:24:30.033Z",
+    "updatedAt": "2026-12-17T13:54:31.509Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -485,7 +485,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T21:24:33.203+08:00",
+    "updatedAt": "2026-12-17T21:54:33.031+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -529,10 +529,10 @@
       }
     ],
     "totals": {
-      "offers": 2416,
-      "active": 658,
+      "offers": 2428,
+      "active": 665,
       "verified": 51,
-      "unverified": 1374,
+      "unverified": 1379,
       "expired": 257,
       "queue": 501,
       "expiredExcluded": 0
@@ -781,7 +781,6 @@
       "2441",
       "2442",
       "2443",
-      "2444",
       "2445",
       "2446",
       "2447",
@@ -891,6 +890,7 @@
       "agentrouter-daily-25-credits-20261206",
       "agentrouter-xin-50-api-e-du",
       "agnes-flash-free",
+      "agnes-flash-free-20261217",
       "ai-horde-free-tier-20261205",
       "ai-ping-xin-ren-li-bao-zhu-ce-ai-ping-li-bao-1-yuan",
       "ai21-labs-xin-zhang-hao-song-10-e-7-tian",
@@ -1108,6 +1108,7 @@
       "calculator-permille-ios-free-20261206",
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
+      "captions-200-credits-20261217",
       "captions-free-200-credits-20261217",
       "carrier-points-to-credit-2026-12-12",
       "cartesia-yu-yin-api-mian-fei-dang-mei-cartesia-yu-yin-api-dang",
@@ -1225,6 +1226,7 @@
       "crab-ai-daily-300-20261217",
       "crab-ai-daily300-20261217",
       "crab-ai-kivio-double12-trial-5-20261208",
+      "craft-education-free-20261217",
       "croli-free-3500-credits-opus-20261211",
       "ct-1point-guangyao-20261214",
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
@@ -1350,6 +1352,7 @@
       "epic-julai-zi-free-20261214",
       "epic-mafia-hotel-free-2026-12",
       "epic-mystery-game-1-holiday-2026-20261206",
+      "epic-mystery-game2-20261217",
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
       "epic-skull-and-bones-deluxe-2026-12",
@@ -1410,6 +1413,7 @@
       "fish-audio-s3-pro-free-month-20261206",
       "fish-audio-xin-10000-credits-10000credits",
       "fishaudio-s3pro-free-month-20261207",
+      "flopbay-kvm-draw-20261217",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
@@ -1628,6 +1632,7 @@
       "free-radar-20261213-win-pixelmark-luts",
       "freebuff-ad-supported-free-2026-12-15",
       "freebuff-buffy-unlimited-free-20261213",
+      "freebuff-free-ai-20261215",
       "freebuff-free-coding-agent-2026-12",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freedns-codes-star-perm-20261209",
@@ -1684,6 +1689,7 @@
       "google-ai-pro-plus-hidden-offerid-dec2026",
       "google-ai-pro-student-us",
       "google-ai-pro-tr-3305788",
+      "google-ai-studio-10-apps-20261215",
       "google-ai-studio-gemini-api-google-ai-studio-1500-ci-gemini",
       "google-ai-ultra-gemini4-coding-pilot-20270109",
       "google-ai-ultra-tw",
@@ -1711,6 +1717,7 @@
       "google-photos-frame-lifetime-20261225",
       "google-photos-frame-lifetime-christmaslaunch-20261225",
       "google-ultra-gemini4-pilot-2026-12-09",
+      "google-vids-25-free-20270131",
       "gotd-iphone-free-20261210-alice",
       "gotd-minitool-video-converter-61-20261207",
       "gotd-thundersoft-pc-optimizer-20261207",
@@ -2163,6 +2170,7 @@
       "nameslink-xyz-domain-free-year-20261211",
       "nameslink-xyz-free-year-20261211",
       "nanopocket-100-free-credits-20261216",
+      "nanopush-ios-free-20261216",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
       "nasv-pro-code-nasv3pro-20261215",
@@ -2170,6 +2178,7 @@
       "nebius-builder-125usd-20261215",
       "nebius-builder-credits-2026-12",
       "nebius-builder-credits-202612",
+      "nebius-builder-credits-20261215",
       "nebius-builder-free-credits",
       "nebius-builder-program-credits-2026-12",
       "neoheberg-free-vps-restock-20261217",
@@ -2357,6 +2366,7 @@
       "reducto-wen-dang-jie-xi-api-standard-dang-reducto-wen-dang-jie",
       "regolo-ai-30-tian-mian-fei-shi-yong-regolo-ai-30-tian-100-wan",
       "relayrouter-new-user-050-20261210",
+      "relayrouter-newuser-50cny-20261217",
       "relayrouter-newuser-credit-20261209",
       "remote-iap-free-ios-cn",
       "remote-mouse-keyboard-iap-free-2026-12-14",
@@ -2489,6 +2499,7 @@
       "smol-machines-signup-100usd-2026-12-14",
       "smol-machines-signup-100usd-20261214",
       "snowflake-30-tian-shi-yong-400-mei-yuan-snowflake-30-tian-400",
+      "solare-free-server-20261217",
       "solare-free-vps-2026-12-11",
       "somark-oxr-free",
       "sonix-mian-fei-shi-yong-xin-zhang-hao-sonix-30-fen-zhong",
@@ -2656,6 +2667,7 @@
       "tianyi-xing41-1b-tokens-20261215",
       "tibo-chatgpt-pro100-500-codes-20261213",
       "tidium-lifetime-iap-free-2026-12-15",
+      "timer4-lifetime-iap-free-20261217",
       "tinsel-alpha-free-20261209",
       "tinyfish-student-35-20261205",
       "tl-dv-mian-fei-dang-hui-yi-lu-tl-dv-dang-0-mei-yuan",
@@ -2958,6 +2970,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-17T13:24:30.033Z"
+    "freshestAt": "2026-12-17T13:54:31.509Z"
   }
 }
