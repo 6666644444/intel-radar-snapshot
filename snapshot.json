@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T15:25:14+08:00",
+  "generatedAt": "2026-12-17T15:55:13+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-17T07:24:31.253Z"
+      "exportedAt": "2026-12-17T07:54:32.911Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-17T07:24:31.337Z"
+      "exportedAt": "2026-12-17T07:54:33.803Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T15:24:32.811+08:00"
+      "exportedAt": "2026-12-17T15:54:35.721+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-17T07:24:31.253Z",
+    "updatedAt": "2026-12-17T07:54:32.911Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 217,
       "scored": 25,
       "purchasable": 4,
-      "pending": 249
+      "pending": 251
     },
     "allIds": [
       "api-108-186-180-92",
@@ -482,7 +482,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T15:24:32.811+08:00",
+    "updatedAt": "2026-12-17T15:54:35.721+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -526,10 +526,10 @@
       }
     ],
     "totals": {
-      "offers": 2380,
-      "active": 642,
+      "offers": 2395,
+      "active": 647,
       "verified": 51,
-      "unverified": 1353,
+      "unverified": 1365,
       "expired": 254,
       "queue": 501,
       "expiredExcluded": 1
@@ -813,6 +813,7 @@
       "2492",
       "2493",
       "2494",
+      "2502",
       "276",
       "277",
       "334",
@@ -940,6 +941,7 @@
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
       "amd-radeon-token-factory-cn-20261214",
+      "amd-radeon-token-factory-cn-20261217",
       "amd-token-factory-cn-free-2026-12",
       "amd-token-factory-daily",
       "analog-video-1-professional-free-20261207",
@@ -966,11 +968,13 @@
       "aomei-christmas-carnival-2026",
       "aomei-christmas-carnival-2026-20261206",
       "aomei-christmas-carnival-21-software-20261205",
+      "aomei-christmas21-20270108",
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
       "aomei-xmas-21-software-20261214",
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "apimoor-1212-reply-30-trial-vps-draw-2026",
+      "apimoor-30usd-20261218",
       "apimoor-30usd-trial-20261218",
       "apimoor-30usd-trial-vps-draw-dec2026",
       "apimoor-30usd-vps-draw-20261215",
@@ -1003,6 +1007,7 @@
       "asari-ai-newuser-20usd-2026-12-31",
       "asari-ai-newuser-20usd-20261231",
       "ashampoo-backup-pro-26-free-20261209",
+      "ashampoo-renamer-20261217",
       "ashampoo-sharpen-5-lifetime-free-20261208",
       "ashampoo-undeleter-free-2026-12",
       "assemblyai-yu-yin-zhuan-xie-mian-fei-ceng-assemblyai-yu-yin",
@@ -1338,6 +1343,7 @@
       "epic-skull-and-bones-deluxe-free-20261217",
       "epic-skull-bones-deluxe-20261217",
       "epic-skull-bones-free",
+      "epic-skullbones-20261217",
       "epic-strange-antiquities-free-20261208",
       "epic-strange-antiquities-free-20261209",
       "epic-strange-antiquities-free-20261211",
@@ -1612,6 +1618,7 @@
       "freegpt-image-share-20261210",
       "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
+      "freepi-deepseek-free-20261217",
       "fukediguo-gongyi-relay-20-20261209",
       "furrydns-nl-run-free-20261209",
       "gamma-400-credits-new-user-20261206",
@@ -1795,6 +1802,7 @@
       "inception-mercury-100m-tokens-20261228",
       "inception-mercury-2-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
+      "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
       "inferx-deepseek-v41-flash-free-20261210",
       "inferx-deepseek-v41-flash-zero-20261210",
@@ -2098,6 +2106,7 @@
       "mobileclaw-25m-tokens-20261209",
       "modal-starter-ji-hua-30-suan-li-e",
       "modal-starter-yue-du-mian-fei-suan-li-modal-starter",
+      "modelbest-100pts-20261217",
       "modelscope-amd-100h-gpu",
       "modelscope-amd-100h-gpu-20261231",
       "modelscope-daily-moli",
@@ -2288,6 +2297,7 @@
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
       "qoder-bot-1000-2026-12-17",
+      "qoder-bot-1000-20261217",
       "qoder-bot-1000-credits-20261217",
       "qoder-cn-daily-credits",
       "qoder-cn-minimax-m4-free-20261212",
@@ -2332,6 +2342,7 @@
       "remote-iap-free-ios-cn",
       "remote-mouse-keyboard-iap-free-2026-12-14",
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
+      "replit-pro-2mo-20261231",
       "replit-pro-2months-holiday-20261231",
       "replit-pro-2months-work-email-20261231",
       "replit-starter-dang-agent-yong-liang-wei-mei-ri",
@@ -2554,6 +2565,7 @@
       "teleai-xing41-1b-tokens-20261209",
       "teleai-xing41-1b-tokens-20261215",
       "telnyx-25usd",
+      "telnyx-pretrial-25-20261217",
       "telnyx-pretrial-25usd-ai-credits",
       "tencent-agent-platform-free-month",
       "tencent-cloud-openclaw-30days-20261224",
@@ -2721,6 +2733,7 @@
       "vercel-fish-audio-s3-pro-free-20261231",
       "vercel-muse-ember-free-20261215",
       "vercel-quiverai-arrow-free-20261218",
+      "vercel-quiverai-arrow25-20261218",
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "verifly-100-free-credits-20261215",
       "verizon-google-ai-pro-6mo-20261207",
@@ -2755,6 +2768,7 @@
       "vodafone-blinkist-premium-1m-20261210",
       "voidai-free-api-125k-daily-20261208",
       "volcengine-ark-newuser-500k-per-model-20261210",
+      "volcengine-ark-reward-20261217",
       "volcengine-viking-kb-30d",
       "vomni-linuxdo-434-20261215",
       "vovsoft-spreadsheet-combiner-lifetime-20261213",
@@ -2822,6 +2836,7 @@
       "workbuddy-intl-checkin-credits",
       "workbuddy-intl-daily-checkin-20261216",
       "workbuddy-intl-deepseek-1214-free-2026-12",
+      "workbuddy-intl-deepseek-20261231",
       "workbuddy-intl-deepseek-flash-free-20261231",
       "workbuddy-intl-deepseek-free-20261214",
       "workbuddy-intl-deepseek-v41-flash-free-2026-12-31",
@@ -2919,6 +2934,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-17T07:24:31.253Z"
+    "freshestAt": "2026-12-17T07:54:32.911Z"
   }
 }
