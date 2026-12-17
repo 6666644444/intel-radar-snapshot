@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T09:24:58+08:00",
+  "generatedAt": "2026-12-17T09:55:12+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-17T01:24:28.028Z"
+      "exportedAt": "2026-12-17T01:54:37.205Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-17T01:54:37.889Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T09:24:30.377+08:00"
+      "exportedAt": "2026-12-17T09:54:39.487+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-17T01:24:28.028Z",
+    "updatedAt": "2026-12-17T01:54:37.205Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -308,8 +308,8 @@
     "totals": {
       "events": 150,
       "confirmed": 64,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -466,7 +466,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T09:24:30.377+08:00",
+    "updatedAt": "2026-12-17T09:54:39.487+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -510,10 +510,10 @@
       }
     ],
     "totals": {
-      "offers": 2357,
-      "active": 643,
+      "offers": 2368,
+      "active": 646,
       "verified": 52,
-      "unverified": 1338,
+      "unverified": 1346,
       "expired": 252,
       "queue": 496,
       "expiredExcluded": 0
@@ -781,6 +781,17 @@
       "2460",
       "2461",
       "2462",
+      "2479",
+      "2480",
+      "2481",
+      "2482",
+      "2483",
+      "2484",
+      "2485",
+      "2486",
+      "2487",
+      "2488",
+      "2489",
       "276",
       "277",
       "334",
@@ -2880,6 +2891,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-17T01:24:28.028Z"
+    "freshestAt": "2026-12-17T01:54:37.205Z"
   }
 }
