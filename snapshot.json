@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T07:54:53+08:00",
+  "generatedAt": "2026-12-17T08:25:01+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-16T23:54:26.847Z"
+      "exportedAt": "2026-12-17T00:24:33.579Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T07:54:29.111+08:00"
+      "exportedAt": "2026-12-17T08:24:57.394+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 2,
-    "free": 16,
-    "total": 18,
+    "api": 6,
+    "reset": 0,
+    "free": 0,
+    "total": 6,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-16T23:54:26.847Z",
+    "updatedAt": "2026-12-17T00:24:33.579Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,15 +64,16 @@
       }
     ],
     "totals": {
-      "platforms": 198,
+      "platforms": 204,
       "scored": 25,
       "purchasable": 4,
-      "pending": 240
+      "pending": 244
     },
     "allIds": [
       "api-108-186-180-92",
       "api-4router",
       "api-59api",
+      "api-66api",
       "api-88code",
       "api-8stoken",
       "api-9527code",
@@ -94,6 +95,7 @@
       "api-apimoor",
       "api-apinebula",
       "api-apione",
+      "api-apiporter",
       "api-autorouter",
       "api-bestrelay",
       "api-bin-api",
@@ -106,6 +108,7 @@
       "api-ccgo",
       "api-ccsub",
       "api-cheapai",
+      "api-cheaprouter",
       "api-cloudbridge",
       "api-code0-ai",
       "api-code2ai-codex",
@@ -130,6 +133,7 @@
       "api-foxrouter",
       "api-fun123-ai",
       "api-gguuai",
+      "api-giao",
       "api-gpteam",
       "api-h-api",
       "api-hao-ai",
@@ -190,6 +194,7 @@
       "api-spicygate",
       "api-spiderai",
       "api-sssaicode",
+      "api-subrouter",
       "api-sudocode",
       "api-sudocode-us",
       "api-swiftrelay",
@@ -216,6 +221,7 @@
       "api-wangzi-us",
       "api-wawapi-top",
       "api-westus-online",
+      "api-windsky",
       "api-wokey",
       "api-x6ai-api",
       "api-xcli-si",
@@ -460,7 +466,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T07:54:29.111+08:00",
+    "updatedAt": "2026-12-17T08:24:57.394+08:00",
     "top": [
       {
         "title": "TRAE 中国版 Kuka-T 匿名模型限免两周",
@@ -508,9 +514,9 @@
       "active": 643,
       "verified": 52,
       "unverified": 1338,
-      "expired": 234,
+      "expired": 252,
       "queue": 496,
-      "expiredExcluded": 15
+      "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -2874,6 +2880,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-16T23:54:26.847Z"
+    "freshestAt": "2026-12-17T00:24:33.579Z"
   }
 }
