@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T17:55:16+08:00",
+  "generatedAt": "2026-12-17T18:25:02+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-17T09:54:50.714Z"
+      "exportedAt": "2026-12-17T10:24:27.560Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-17T09:55:00.407Z"
+      "exportedAt": "2026-12-17T10:24:28.083Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-17T17:55:12.018+08:00"
+      "exportedAt": "2026-12-17T18:24:29.437+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 7,
-    "total": 7,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-17T09:54:50.714Z",
+    "updatedAt": "2026-12-17T10:24:27.560Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -482,7 +482,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-17T17:55:12.018+08:00",
+    "updatedAt": "2026-12-17T18:24:29.437+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -2941,6 +2941,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-17T09:54:50.714Z"
+    "freshestAt": "2026-12-17T10:24:27.560Z"
   }
 }
