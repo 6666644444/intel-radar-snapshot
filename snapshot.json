@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T05:26:12+08:00",
+  "generatedAt": "2026-12-18T05:57:27+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-17T21:25:48.854Z"
+      "exportedAt": "2026-12-17T21:55:01.573Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-17T21:25:59.258Z"
+      "exportedAt": "2026-12-17T21:55:00.769Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-18T05:25:22.487+08:00"
+      "exportedAt": "2026-12-18T05:55:02.880+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-17T21:25:48.854Z",
+    "updatedAt": "2026-12-17T21:55:01.573Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -487,7 +487,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-18T05:25:22.487+08:00",
+    "updatedAt": "2026-12-18T05:55:02.880+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -531,13 +531,13 @@
       }
     ],
     "totals": {
-      "offers": 2479,
-      "active": 665,
+      "offers": 2487,
+      "active": 667,
       "verified": 51,
-      "unverified": 1399,
+      "unverified": 1405,
       "expired": 258,
       "queue": 501,
-      "expiredExcluded": 4
+      "expiredExcluded": 6
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -944,6 +944,7 @@
       "aliyun-pai-eas-500",
       "aliyun-security-dec-gifts-20261209",
       "aliyun-student-300",
+      "aliyun-student-300-20261217",
       "aliyun-student300-20261217",
       "aliyun-yungongkaiwu-student-300-20261217",
       "aliyun-yungongkaiwu-student-300cny",
@@ -994,6 +995,7 @@
       "aomei-christmas-21-tools-2026-12",
       "aomei-christmas-21-tools-20261214-20270108",
       "aomei-christmas-21-tools-20270108",
+      "aomei-christmas-21tools-20270108",
       "aomei-christmas-carnival-2026",
       "aomei-christmas-carnival-2026-20261206",
       "aomei-christmas-carnival-21-software-20261205",
@@ -1383,6 +1385,7 @@
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
       "epic-sandrock-20261218",
+      "epic-sandrock-free-20261218",
       "epic-skull-and-bones-deluxe-2026-12",
       "epic-skull-and-bones-deluxe-202612",
       "epic-skull-and-bones-deluxe-20261217",
@@ -1444,6 +1447,7 @@
       "flightready-e6b-ios-free-2026-12-16",
       "flopbay-kvm-20261217",
       "flopbay-kvm-draw-20261217",
+      "flopbay-kvm-draw-20261224",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
@@ -1691,6 +1695,7 @@
       "genspark-ban-mei-ri-100-200-credits-he-xin-200credits",
       "german-advent-calendar-door-7-20261207",
       "getip-tw-ipv6-free-20261214",
+      "gforce-ob-ez-free-202612",
       "gforce-oberheim-ob-ez-free-20261216",
       "gigsky-visa-free-esim-20261208",
       "gitee-ai-mo-li-fang-zhou-serverless-api-mei-ri-100-ci-api-diao",
@@ -2504,6 +2509,7 @@
       "sensenova-token-plan-free",
       "sensenova-token-plan-free-20261213",
       "sensenova-token-plan-free-beta",
+      "sensetime-raccoon-9000-202612",
       "sensetime-raccoon-9000-20261210",
       "sensetime-raccoon-9000-credits-2026-12",
       "sensetime-raccoon-9000-credits-20261210",
@@ -2677,6 +2683,7 @@
       "tencent-tokenhub-1m-per-model-20261209",
       "tencent-tokenhub-1m-per-model-20261210",
       "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
+      "tencent-tokenhub-newcomer-20261231",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "tencent-tokenhub-newuser-20261231",
@@ -2840,6 +2847,7 @@
       "videoproc-digiarty-videoproc-sheng-dan-jiang-lin-li-27-kuan",
       "videoproc-vlogger-lifetime-2026",
       "videoproc-vlogger-lifetime-20261214",
+      "videoproc-vlogger-lifetime-20261227",
       "videoproc-vlogger-lifetime-advent-202612",
       "videoproc-vlogger-lifetime-christmas-2026",
       "vidu-ai-mei-ri-deng-lu-zeng-song-ji-fen",
@@ -3023,6 +3031,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-17T21:25:48.854Z"
+    "freshestAt": "2026-12-17T21:55:01.573Z"
   }
 }
