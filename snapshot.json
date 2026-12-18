@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T13:24:54+08:00",
+  "generatedAt": "2026-12-18T13:54:46+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T05:24:28.214Z"
+      "exportedAt": "2026-12-18T05:54:26.472Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-18T13:24:30.232+08:00"
+      "exportedAt": "2026-12-18T13:54:28.583+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 3,
+    "free": 15,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T05:24:28.214Z",
+    "updatedAt": "2026-12-18T05:54:26.472Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -322,8 +322,8 @@
       }
     ],
     "totals": {
-      "events": 164,
-      "confirmed": 69,
+      "events": 167,
+      "confirmed": 70,
       "pending": null,
       "products": null
     },
@@ -399,6 +399,9 @@
       "168",
       "169",
       "170",
+      "171",
+      "172",
+      "173",
       "23",
       "28",
       "29",
@@ -496,7 +499,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-18T13:24:30.232+08:00",
+    "updatedAt": "2026-12-18T13:54:28.583+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -540,10 +543,10 @@
       }
     ],
     "totals": {
-      "offers": 2502,
-      "active": 669,
+      "offers": 2517,
+      "active": 679,
       "verified": 51,
-      "unverified": 1418,
+      "unverified": 1423,
       "expired": 274,
       "queue": 505,
       "expiredExcluded": 0
@@ -1061,6 +1064,7 @@
       "ashampoo-undeleter-free-2026-12",
       "assemblyai-yu-yin-zhuan-xie-mian-fei-ceng-assemblyai-yu-yin",
       "asus-google-ai-pro-script",
+      "ateve-free-2000-requests-20261217",
       "atomcode-codingplan-daily-free-202612",
       "atomgit-atomcode-codingplan-xian-shi-mian-fei-lite-atomgit",
       "audials-one-2024-free-2026-12",
@@ -1137,6 +1141,7 @@
       "botscanner-1-free-credit-20261213",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
       "bria-mian-fei-dang-100-ci-tu-xiang-bria-dang-100-ci",
+      "bright-data-free-tier-5000-20261218",
       "brimstone-brawlers-steam-keep-20261219",
       "browsec-vpn-free-20261205",
       "browserbase-free-dang-ai-agent-yun-liu-lan-browserbase-free",
@@ -1218,6 +1223,7 @@
       "claude-guest-pass-7day-pro",
       "claude-guest-pass-7day-pro-2026-12",
       "claude-guest-pass-7day-pro-2026-12-15",
+      "claude-quick-write-free-20261217",
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
       "claude-usage-reset-2026-12-10",
@@ -1307,6 +1313,7 @@
       "deepl-kai-fa-zhe-api-free-dang-500-000-000-zi-fu",
       "deepseek-guan-fang-app-wang-ye-wang-ye-app-xiao-cheng-xu-shi",
       "deepseek-harness-deng-lu-ji-ling-6-zeng-deepseek",
+      "denoise-projects-2-pro-free-20261217",
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
       "devin-cli-swe21-free-20261209",
       "devin-for-startups-15000",
@@ -1879,6 +1886,7 @@
       "iflytek-10b-tokens-20261206",
       "iflytek-spark-10b-20261205",
       "imagefree-zimage-turbo",
+      "impulse-ai-free-tier-20261218",
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
       "inception-mercury-100m-20261207",
       "inception-mercury-100m-tokens-20261228",
@@ -1896,6 +1904,7 @@
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
       "ios-adhd-reader-3rd-books-iap-free-20261216",
+      "ios-agentaudit-pro-lifetime-free-20261218",
       "ios-agistly-pro-lifetime-free-20261215",
       "ios-aloud-iap-free-20261216",
       "ios-amperes4-free-20261211",
@@ -1908,6 +1917,7 @@
       "ios-calm-down-now-free-20261212",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
+      "ios-cut-for-stories-free-20261218",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
       "ios-decimal-free-20261212",
@@ -1922,6 +1932,7 @@
       "ios-flexstreak-free-2026-12-16",
       "ios-flexstreak-free-20261214",
       "ios-flight-focus-free-2026-12-12",
+      "ios-food-handler-101-free-20261218",
       "ios-footprint-timeline-free-20261215",
       "ios-forescene-free-20261216",
       "ios-frameforge-pro-free-20261209",
@@ -1984,6 +1995,7 @@
       "ios-revplay-lifetime-free-20261214",
       "ios-rotaeno-free-20261211",
       "ios-scrollbreeze-free-20261213",
+      "ios-sheep-emojis-free-20261218",
       "ios-simplchores-free-20261212",
       "ios-slideshow-frames-premium-free-20261215",
       "ios-slotted-workout-planner-2026-12-11",
@@ -2010,6 +2022,7 @@
       "ios-tripzip-free-20261209",
       "ios-tritab-calc-flex-free-20261212",
       "ios-vector-z-free-099-20261210",
+      "ios-video-image-edit-free-20261218",
       "ios-vinylcrate-free-20261216",
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-wb-ec135-20261217",
@@ -2106,6 +2119,7 @@
       "lg-k-exaone-free-api-20261209",
       "lian-xiang-openai-lian-xiang-yu-zhuang-ji-bai-ling-100-gpt",
       "liblibai-li-bu-li-bu-deng-lu-hou-mei-ri-ke-20-ji-20-ji-fen",
+      "lightcanvas-free-image-api-20261215",
       "lightning-ai-mian-fei-gpu-studio-shi-zhang-lightning-ai-80-xiao",
       "lightvela-free-2months-20261212",
       "linen-ai-free-20261215",
@@ -2126,6 +2140,7 @@
       "lovable-mian-fei-dang-mei-ri-5-ge-lovable-dang",
       "lovable-mobile-app-20-credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
+      "luckyg-final-free-20261224",
       "luma-dream-machine-dang-wei-xian-liang-ji-fen-guan-fang-5-ci",
       "lumen5-mian-fei-dang-ai-wen-zhang-zhuan-lumen5-dang-0-mei-yuan",
       "mac-deskcover-paid-free-20261216",
@@ -2239,6 +2254,7 @@
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
       "napkin-ai-mian-fei-dang-mei-zhou-500-napkin-ai-dang",
       "nasv-pro-code-nasv3pro-20261215",
+      "nbapi-linuxdo-10usd-20261218",
       "nebius-builder-125-credits",
       "nebius-builder-125usd-20261215",
       "nebius-builder-20261215",
@@ -2911,6 +2927,7 @@
       "wen-xin-kuai-ma-comate-ge-ren-kai-fa-zhe-biao-zhun-ban",
       "wen-xin-yi-ge-bai-du-wen-xin-yi-ge",
       "wen-xin-yi-yan-bai-du-wen-xin-yi-yan",
+      "windows-speed-tuner-lifetime-20261223",
       "windsurf-dang-25-ge-prompt-credits-tab-bu-quan-25credits",
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
       "winx-dvd-copy-pro-free-20261228",
@@ -3044,6 +3061,7 @@
       "zhipu-glm-coding-plan-trial-2000-20261213",
       "zhipu-zcode-newuser-5day-8m-daily-20261210",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
+      "zone-cf-free-domain-20261218",
       "zoro-ai-trial-20261205",
       "zylora-free-tier-5-gpu-20261205",
       "zz-gongyi-linuxdo-5-credit",
@@ -3055,6 +3073,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T05:24:28.214Z"
+    "freshestAt": "2026-12-18T05:54:26.472Z"
   }
 }
