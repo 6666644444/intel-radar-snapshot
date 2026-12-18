@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T11:25:04+08:00",
+  "generatedAt": "2026-12-18T11:55:26+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T03:24:32.805Z"
+      "exportedAt": "2026-12-18T03:54:29.807Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-18T11:24:34.821+08:00"
+      "exportedAt": "2026-12-18T11:54:32.540+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 4,
-    "total": 4,
+    "reset": 2,
+    "free": 9,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T03:24:32.805Z",
+    "updatedAt": "2026-12-18T03:54:29.807Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -322,8 +322,8 @@
       }
     ],
     "totals": {
-      "events": 162,
-      "confirmed": 67,
+      "events": 164,
+      "confirmed": 69,
       "pending": null,
       "products": null
     },
@@ -397,6 +397,8 @@
       "166",
       "167",
       "168",
+      "169",
+      "170",
       "23",
       "28",
       "29",
@@ -494,7 +496,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-18T11:24:34.821+08:00",
+    "updatedAt": "2026-12-18T11:54:32.540+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -538,10 +540,10 @@
       }
     ],
     "totals": {
-      "offers": 2493,
-      "active": 667,
+      "offers": 2502,
+      "active": 669,
       "verified": 51,
-      "unverified": 1411,
+      "unverified": 1418,
       "expired": 274,
       "queue": 505,
       "expiredExcluded": 0
@@ -1131,6 +1133,7 @@
       "bohrium-kimi-10000-photons-20261221",
       "bolt-new-dang-shuang-zhong-shang-xian-zui-duo-300-000tokens",
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
+      "bosagent-pair-2000-credits-20261218",
       "botscanner-1-free-credit-20261213",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
       "bria-mian-fei-dang-100-ci-tu-xiang-bria-dang-100-ci",
@@ -1186,6 +1189,7 @@
       "chatgpt-plus-1m-free",
       "chatgpt-plus-first-month-0-dec2026",
       "chatgpt-plus-first-month-0-targeted-20261209",
+      "chatgpt-pro-62500-credits-expire-20261231",
       "chatgpt-pro-first-month-20-20261208",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
       "china-mobile-lingxi-coupon-20261217",
@@ -1392,8 +1396,10 @@
       "epic-julai-zi-free-2026-12-14",
       "epic-julai-zi-free-20261214",
       "epic-mafia-hotel-free-2026-12",
+      "epic-mobile-dark-meadow-20261217",
       "epic-my-time-at-sandrock-2026-12-17",
       "epic-mystery-game-1-holiday-2026-20261206",
+      "epic-mystery-game-3-20261219",
       "epic-mystery-game2-20261217",
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
@@ -1959,6 +1965,7 @@
       "ios-nasv-pro-code-2026-12",
       "ios-nomo-widgets-free-20261207",
       "ios-paid-apps-gone-free-20261209",
+      "ios-palzo-lifetime-free-20261218",
       "ios-phone-drive-pro-free-20261213",
       "ios-phone-storage-cleaner-shiny-2026-12-11",
       "ios-photoriver-classic-iap-free-20261210",
@@ -2117,6 +2124,7 @@
       "loomy-5000",
       "lovable-gong-zuo-qu-fa-5-ge-build-credits-6-tian",
       "lovable-mian-fei-dang-mei-ri-5-ge-lovable-dang",
+      "lovable-mobile-app-20-credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
       "luma-dream-machine-dang-wei-xian-liang-ji-fen-guan-fang-5-ci",
       "lumen5-mian-fei-dang-ai-wen-zhang-zhuan-lumen5-dang-0-mei-yuan",
@@ -2272,6 +2280,7 @@
       "ola-cv-free-domain-1y-20261209",
       "ola-cv-free-domain-haxin26-202612",
       "ollama-wu-ren-he-e-du-gai-nian-mit",
+      "omniai-register-88-signin-288-unverified",
       "oo-diskimage22-free-20261213",
       "oo-diskimage22-free-serial",
       "openai-academic-researchers-50k",
@@ -2392,6 +2401,7 @@
       "qoder-cn-newbie-giftcard-2026-12",
       "qoder-dev-pass-ultra-oss",
       "qoder-developer-pass-oss-ultra-1mo",
+      "qoder-flova-200-credits-20261222",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
       "qoder-minimax-m4-2026-12-10",
       "qoder-minimax-m4-free-2026-12-08",
@@ -2933,6 +2943,7 @@
       "wisecleaner-xmas-aomei-backupper-20261216",
       "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
+      "wonderfox-christmas-giveaway-2026",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
       "workbuddy-deepseek-1214-free-dec2026",
       "workbuddy-deepseek-v41-flash-1214-free-20261231",
@@ -3044,6 +3055,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T03:24:32.805Z"
+    "freshestAt": "2026-12-18T03:54:29.807Z"
   }
 }
