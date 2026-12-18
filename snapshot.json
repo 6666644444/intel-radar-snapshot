@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T23:24:46+08:00",
+  "generatedAt": "2026-12-18T23:54:42+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T15:24:26.120Z"
+      "exportedAt": "2026-12-18T15:54:23.953Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-18T23:24:28.614+08:00"
+      "exportedAt": "2026-12-18T23:54:25.969+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T15:24:26.120Z",
+    "updatedAt": "2026-12-18T15:54:23.953Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -506,14 +506,14 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-18T23:24:28.614+08:00",
+    "updatedAt": "2026-12-18T23:54:25.969+08:00",
     "top": [
       {
-        "title": "ZCode周末送1亿GLM-5.4 Token，12月18日22点第一批领取",
-        "score": 92,
-        "endsAt": "2026-12-21T10:00:00+08:00",
-        "claimUrl": "https://jidan.si/free/580-zcode-weekend-100m-glm-5-4-tokens-1218",
-        "provider": "智谱ZCode",
+        "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日第二批）",
+        "score": 88,
+        "endsAt": "2026-12-21T09:00:00+08:00",
+        "claimUrl": null,
+        "provider": "智谱 ZCode",
         "stableId": "zcode-weekend-100m-glm54-20261218"
       },
       {
@@ -550,10 +550,10 @@
       }
     ],
     "totals": {
-      "offers": 2558,
-      "active": 689,
+      "offers": 2572,
+      "active": 701,
       "verified": 51,
-      "unverified": 1443,
+      "unverified": 1446,
       "expired": 274,
       "queue": 505,
       "expiredExcluded": 0
@@ -928,6 +928,7 @@
       "a-li-yun-xiang-liang-jian-suo-fu-a-li-yun-guan-fang-dashvector",
       "a-li-yun-zhi-neng-yu-yin-jiao-3-ge-yue-lu-yin-wen-jian-shi-2",
       "a-li-yun-zi-ran-yu-yan-chu-kai-tong-a-li-yun-zi-ran-yu-50-wan-ci",
+      "abelssoft-antibrowserspy-2026-free-20261220",
       "abelssoft-routerguard-2026se-giveaway",
       "ace-music-daily",
       "acecloud-mian-bang-ka-song-yue-200-e-30-tian",
@@ -960,6 +961,7 @@
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alibaba-cloud-ai-catalyst-2b-20261210",
       "alipay-free-1kwh-2026-12",
+      "alipay-maas-1000-points-20261218",
       "alipay-pengyoujie-2026-12",
       "alipay-pengyoujie-2026-12-27",
       "alipay-pengyoujie-2yuan-2026-12",
@@ -1066,9 +1068,11 @@
       "arena-50-api-credit-2026-12-12",
       "arena-ai-50-starter",
       "articul8-bivia-1b-20261205",
+      "articul8-bivia-1b-tokens-20261216",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "asari-20usd-20261231",
       "asari-20usd-credits-20261231",
+      "asari-ai-20-credits-20261231",
       "asari-ai-20-usd-credits-20261231",
       "asari-ai-20usd-20261231",
       "asari-ai-20usd-credits-2026-12",
@@ -1880,6 +1884,7 @@
       "huawei-codearts-checkin-2026-12",
       "huawei-codearts-checkin-202612",
       "huawei-codearts-checkin-20261231",
+      "huawei-codearts-checkin-50-20261231",
       "huawei-codearts-checkin-50-register-300-2026-12-31",
       "huawei-codearts-credits",
       "huawei-codearts-daily-50-register-300-20261231",
@@ -1916,6 +1921,7 @@
       "iflytek-spark-10b-20261205",
       "imagefree-zimage-turbo",
       "impulse-ai-free-tier-20261218",
+      "inception-100m-tokens-ends-20261228",
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
       "inception-mercury-100m-20261207",
       "inception-mercury-100m-tokens-20261228",
@@ -2266,6 +2272,7 @@
       "morph-mian-fei-dang-fast-apply-warpgrep-compact-morph-dang-200",
       "moss-kai-fang-ping-tai-moss-vl-shi-moss-guan-fang-mo-xing-wen",
       "moss-live-1-1-free-2026-12",
+      "moss-live-11-api-free-20261220",
       "moss-live-11-free-2026-12-20",
       "moss-live-11-free-202612",
       "moss-live-11-free-api-20261220",
@@ -2292,6 +2299,7 @@
       "nasv-pro-code-nasv3pro-20261215",
       "nbapi-linuxdo-10usd-20261218",
       "nebius-builder-125-credits",
+      "nebius-builder-125-credits-20261215",
       "nebius-builder-125usd-20261215",
       "nebius-builder-20261215",
       "nebius-builder-credits-2026-12",
@@ -2507,11 +2515,13 @@
       "replit-starter-dang-agent-yong-liang-wei-mei-ri",
       "requesty-200-requests-daily-20261208",
       "requesty-ai-wang-guan-mian-fei-ceng-requesty-200-ci-deepseek",
+      "requesty-free-200-daily-20261218",
       "resemble-builders-grant-30k-20261209",
       "retell-ai-yu-yin-agent-ping-tai-zhu-retell-ai-yu-yin-agent-ping",
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
       "rhymelo-iap-free-20261206",
+      "rhymelo-iap-free-20261218",
       "rhymelo-ios-iap-free-20261218",
       "rhymelo-unlock-all-rhymes-free-20261206",
       "rhymelo-unlock-all-rhymes-iap-free-2026-12-05",
@@ -2548,6 +2558,7 @@
       "runway-mian-fei-dang-yi-ci-xing-125-runway-dang-125credits",
       "sail-research-tui-li-api-mei-yue-5-sail-research-tui-li-api-5",
       "sakana-10usd-20270131",
+      "sakana-code-10-credits-5000",
       "sakana-code-10usd-2027-01-31",
       "sakana-code-10usd-20270131",
       "sakana-code-10usd-credits",
@@ -2569,6 +2580,7 @@
       "scaledown-december-all-free-20261210",
       "scaledown-december-free-2026",
       "scaledown-december-free-unlimited-2026",
+      "scaledown-december-unlimited-free-2026",
       "scaledown-five-models-free-20261210",
       "scaledown-five-models-free-dec-2026",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
@@ -2761,6 +2773,7 @@
       "tencent-openclaw-server-20261224",
       "tencent-openclaw-server-free-2026-12",
       "tencent-openclaw-server-free-20261224",
+      "tencent-qclaw-4months-server-restock-20261217",
       "tencent-qclaw-migration-free-server",
       "tencent-qclaw-openclaw-server-free-20261206",
       "tencent-tokenhub-1m-per-model-20261208",
@@ -3005,6 +3018,7 @@
       "wisecleaner-xmas-aomei-backupper-20261216",
       "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
+      "wonderfox-christmas-5-licenses-20261218",
       "wonderfox-christmas-giveaway-2026",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
       "workbuddy-deepseek-1214-free-dec2026",
@@ -3121,6 +3135,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T15:24:26.120Z"
+    "freshestAt": "2026-12-18T15:54:23.953Z"
   }
 }
