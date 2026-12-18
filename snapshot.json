@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T21:24:48+08:00",
+  "generatedAt": "2026-12-18T21:54:52+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T13:24:25.451Z"
+      "exportedAt": "2026-12-18T13:54:26.275Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-18T21:24:27.882+08:00"
+      "exportedAt": "2026-12-18T21:54:28.687+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 8,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T13:24:25.451Z",
+    "updatedAt": "2026-12-18T13:54:26.275Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -322,8 +322,8 @@
       }
     ],
     "totals": {
-      "events": 173,
-      "confirmed": 72,
+      "events": 174,
+      "confirmed": 73,
       "pending": null,
       "products": null
     },
@@ -408,6 +408,7 @@
       "177",
       "178",
       "179",
+      "180",
       "23",
       "28",
       "29",
@@ -505,8 +506,16 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-18T21:24:27.882+08:00",
+    "updatedAt": "2026-12-18T21:54:28.687+08:00",
     "top": [
+      {
+        "title": "ZCode周末送1亿GLM-5.4 Token，12月18日22点第一批领取",
+        "score": 92,
+        "endsAt": "2026-12-21T10:00:00+08:00",
+        "claimUrl": "https://jidan.si/free/580-zcode-weekend-100m-glm-5-4-tokens-1218",
+        "provider": "智谱ZCode",
+        "stableId": "zcode-weekend-100m-glm54-20261218"
+      },
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
         "score": 88,
@@ -538,21 +547,13 @@
         "claimUrl": "https://bricksub.com/en/guides/free-ai-api-credits/",
         "provider": "腾讯云 CloudBase",
         "stableId": "tencent-cloudbase-10b-tokens-20261207"
-      },
-      {
-        "title": "Fish Audio S3 Pro 免费版 s3-pro-free：旗舰 TTS 模型 $0 调用至 12 月 31 日",
-        "score": 88,
-        "endsAt": "2026-12-31T23:59:59+08:00",
-        "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
-        "provider": "Fish Audio",
-        "stableId": "fish-audio-s3-pro-free-20261231"
       }
     ],
     "totals": {
-      "offers": 2550,
-      "active": 677,
+      "offers": 2558,
+      "active": 689,
       "verified": 51,
-      "unverified": 1446,
+      "unverified": 1443,
       "expired": 274,
       "queue": 505,
       "expiredExcluded": 0
@@ -604,6 +605,7 @@
       "115-18th-anniversary-20261210",
       "115-18th-anniversary-space-2026-12-10",
       "115-18th-storage-2027-02-20",
+      "115-life-18th-storage-20261231-claim",
       "115-life-anniversary-storage-2026",
       "115-life-storage-20261212",
       "1193",
@@ -2095,6 +2097,7 @@
       "keyruo-100-draw-20261218",
       "keyruo-linuxdo-100-20261213",
       "keyruo-linuxdo-100-20261218",
+      "keyruo-linuxdo-100-20261218-draw",
       "keyruo-linuxdo-100-credit",
       "keyruo-linuxdo-100-credits-2026-12",
       "keyruo-linuxdo-100-credits-20261213",
@@ -2168,6 +2171,7 @@
       "lovable-gong-zuo-qu-fa-5-ge-build-credits-6-tian",
       "lovable-mian-fei-dang-mei-ri-5-ge-lovable-dang",
       "lovable-mobile-20-credits-202612",
+      "lovable-mobile-20-credits-20261231",
       "lovable-mobile-app-20-credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
       "luckyg-deepseek-free-202612",
@@ -2482,6 +2486,7 @@
       "readdy-mian-fei-dang-ai-wang-ye-she-readdy-dang-250credits",
       "realtoxmedia-xmas-vps-s-099-2026-12-05",
       "recoveryfox-christmas-202612",
+      "recoveryfox-christmas-20261218",
       "recraft-dang-zi-dong-fa-fang-ji-fen-zha-1-ji-fen",
       "recraft-free-ban-mei-ri-50-dian-mei-zhong-feng-3-ci",
       "reducto-wen-dang-jie-xi-api-standard-dang-reducto-wen-dang-jie",
@@ -2507,6 +2512,7 @@
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
       "rhymelo-iap-free-20261206",
+      "rhymelo-ios-iap-free-20261218",
       "rhymelo-unlock-all-rhymes-free-20261206",
       "rhymelo-unlock-all-rhymes-iap-free-2026-12-05",
       "rhymelo-unlock-all-rhymes-ios-cn",
@@ -2585,6 +2591,7 @@
       "sensenova-token-plan-free-beta",
       "sensetime-raccoon-9000-202612",
       "sensetime-raccoon-9000-20261210",
+      "sensetime-raccoon-9000-credits",
       "sensetime-raccoon-9000-credits-2026-12",
       "sensetime-raccoon-9000-credits-20261210",
       "sensetime-raccoon-9000-credits-minimax-m4",
@@ -3041,6 +3048,7 @@
       "xiaomi-mimo-kai-fang-ping-tai-xin-ke-zhu-ce-xiaomi-mimo-kai",
       "xingchi-1000-daily300-20261207",
       "xkiro-free-plan-500k-daily-20261208",
+      "xkiro-telegram-30m-tokens",
       "xun-fei-kai-fang-ping-tai-ji-qi-xun-fei-kai-fang-ping-tai-ji-qi",
       "xun-fei-kai-fang-ping-tai-tong-sheng-xun-fei-kai-fang-ping-tai",
       "xun-fei-kai-fang-ping-tai-tong-yong-ge-ren-kai-fa-zhe-he-qi-ye",
@@ -3082,6 +3090,7 @@
       "zcode-start-plan-5day-20261205",
       "zcode-weekend-100m",
       "zcode-weekend-100m-glm54-20261207",
+      "zcode-weekend-100m-glm54-20261218",
       "zed-personal-mian-fei-ban-zed-personal-2000-ci",
       "zed-student-pro-1yr",
       "zed-trial-5usd",
@@ -3112,6 +3121,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T13:24:25.451Z"
+    "freshestAt": "2026-12-18T13:54:26.275Z"
   }
 }
