@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T23:54:42+08:00",
+  "generatedAt": "2026-12-19T00:24:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T15:54:23.953Z"
+      "exportedAt": "2026-12-18T16:24:30.749Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-18T23:54:25.969+08:00"
+      "exportedAt": "2026-12-19T00:24:41.649+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 14,
-    "total": 14,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T15:54:23.953Z",
+    "updatedAt": "2026-12-18T16:24:30.749Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -506,7 +506,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-18T23:54:25.969+08:00",
+    "updatedAt": "2026-12-19T00:24:41.649+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日第二批）",
@@ -551,12 +551,12 @@
     ],
     "totals": {
       "offers": 2572,
-      "active": 701,
+      "active": 695,
       "verified": 51,
       "unverified": 1446,
       "expired": 274,
       "queue": 505,
-      "expiredExcluded": 0
+      "expiredExcluded": 6
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -3135,6 +3135,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T15:54:23.953Z"
+    "freshestAt": "2026-12-18T16:24:30.749Z"
   }
 }
