@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T17:26:16+08:00",
+  "generatedAt": "2026-12-18T17:54:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T09:25:12.510Z"
+      "exportedAt": "2026-12-18T09:54:36.156Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-18T17:25:14.268+08:00"
+      "exportedAt": "2026-12-18T17:54:38.433+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 2,
+    "free": 19,
+    "total": 21,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T09:25:12.510Z",
+    "updatedAt": "2026-12-18T09:54:36.156Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -322,7 +322,7 @@
       }
     ],
     "totals": {
-      "events": 168,
+      "events": 170,
       "confirmed": 70,
       "pending": null,
       "products": null
@@ -403,6 +403,8 @@
       "172",
       "173",
       "174",
+      "175",
+      "176",
       "23",
       "28",
       "29",
@@ -500,7 +502,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-18T17:25:14.268+08:00",
+    "updatedAt": "2026-12-18T17:54:38.433+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -544,10 +546,10 @@
       }
     ],
     "totals": {
-      "offers": 2518,
-      "active": 679,
+      "offers": 2537,
+      "active": 680,
       "verified": 51,
-      "unverified": 1424,
+      "unverified": 1441,
       "expired": 274,
       "queue": 505,
       "expiredExcluded": 0
@@ -953,6 +955,7 @@
       "aliyun-bailian-newuser-70m-tokens-2026-12",
       "aliyun-double12-bailian-70m-20261214",
       "aliyun-double12-free-tokens-20261230",
+      "aliyun-double12-trial-202612",
       "aliyun-ecs-free-trial-20261205",
       "aliyun-ecs-free-trial-300",
       "aliyun-ecs-free-trial-300-2026-12-13",
@@ -997,6 +1000,7 @@
       "antares-vocal-reverb-free",
       "antares-vocal-reverb-free-20261213",
       "antares-vocal-reverb-free-license-202612",
+      "antdigital-maas-1000-credit-202612",
       "ante-gong-ju-ben-shen-bu-she-e-du",
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
       "anthropic-claude-oss-6mo-ultra-2026-12",
@@ -1095,6 +1099,7 @@
       "b2proxy-christmas-free-trial-20261216",
       "back-then-permanent-free-20261208",
       "back-to-earth-ios-free-2026-12-26",
+      "back-to-earth-ios-free-202612",
       "back-to-earth-ios-free-20261226",
       "bai-chuan-zhi-neng-baichuan-ai-bai-chuan-zhi-neng-xin-zhang-hao",
       "bai-du-fan-yi-kai-fang-ping-tai-tong-yong-wen-ben-fan-yi-api-zi",
@@ -1273,6 +1278,7 @@
       "coze-daily-login-120-ends-2026-12-15",
       "coze-trae-lite-daily-120-20261215",
       "crab-ai-300-free-astra-20261217",
+      "crab-ai-5usd-card-202612",
       "crab-ai-daily-300-20261217",
       "crab-ai-daily300-20261217",
       "crab-ai-kivio-double12-trial-5-20261208",
@@ -1407,6 +1413,7 @@
       "epic-mafia-hotel-free-2026-12",
       "epic-mobile-dark-meadow-20261217",
       "epic-my-time-at-sandrock-2026-12-17",
+      "epic-my-time-at-sandrock-20261218",
       "epic-mystery-game-1-holiday-2026-20261206",
       "epic-mystery-game-3-20261219",
       "epic-mystery-game2-20261217",
@@ -1782,6 +1789,7 @@
       "google-ultra-gemini4-pilot-2026-12-09",
       "google-vids-25-free-20270131",
       "google-vids-25-free-videos-2027-01-31",
+      "google-vids-25-videos-202612",
       "google-vids25-20270131",
       "gotd-iphone-free-20261210-alice",
       "gotd-minitool-video-converter-61-20261207",
@@ -1852,6 +1860,7 @@
       "huawei-codearts-300-credits-20261231",
       "huawei-codearts-300-daily50-20261231",
       "huawei-codearts-checkin-2026-12",
+      "huawei-codearts-checkin-202612",
       "huawei-codearts-checkin-20261231",
       "huawei-codearts-checkin-50-register-300-2026-12-31",
       "huawei-codearts-credits",
@@ -2047,6 +2056,7 @@
       "jarvis-gongyi-signin-300-20261213",
       "jetbrains-ai-assistant-mian-fei-ban-jetbrains-ai-assistant-3-ci",
       "jetbrains-junie-lite-free",
+      "jetbrains-junie-lite-free-202612",
       "ji-meng-ai-yong-hu-mei-ri-yue-zeng-song-60-90-ji-fen",
       "ji-shi-she-ji-guan-fang-kou-jing-ji-chu-ban-yong",
       "jie-yue-xing-chen-stepaudio-3-yu-yin-stepfun-kai-fang-ping-tai",
@@ -2064,6 +2074,7 @@
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
+      "keyruo-100-credit-202612",
       "keyruo-100-credits-20261218",
       "keyruo-100-draw-20261218",
       "keyruo-linuxdo-100-20261213",
@@ -2140,8 +2151,10 @@
       "loomy-5000",
       "lovable-gong-zuo-qu-fa-5-ge-build-credits-6-tian",
       "lovable-mian-fei-dang-mei-ri-5-ge-lovable-dang",
+      "lovable-mobile-20-credits-202612",
       "lovable-mobile-app-20-credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
+      "luckyg-deepseek-free-202612",
       "luckyg-final-free-20261224",
       "luma-dream-machine-dang-wei-xian-liang-ji-fen-guan-fang-5-ci",
       "lumen5-mian-fei-dang-ai-wen-zhang-zhuan-lumen5-dang-0-mei-yuan",
@@ -2173,6 +2186,7 @@
       "merry-shipmas-100usd-20261219",
       "merry-shipmas-100usd-openai-20261219",
       "merry-shipmas-hackathon-2026",
+      "merry-shipmas-hackathon-202612",
       "merry-shipmas-hackathon-20261212",
       "merry-shipmas-hackathon-20261219",
       "meshy-3d-mian-fei-dang-mei-yue-100-meshy-3d-dang-100-ji-fen",
@@ -2342,6 +2356,7 @@
       "packet-token-factory-free-20261216",
       "packetai-token-factory-free-20261216",
       "paddleocr-guan-wang-mian-fei-api-mei-ri-paddleocr-guan-wang-api",
+      "panshiapi-30-test-202612",
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
       "pause-premium-december-free-2026-12-10",
       "pause-premium-free-december-20261206",
@@ -2419,6 +2434,7 @@
       "qoder-cn-newbie-giftcard-2026-12",
       "qoder-dev-pass-ultra-oss",
       "qoder-developer-pass-oss-ultra-1mo",
+      "qoder-flova-200-credits-202612",
       "qoder-flova-200-credits-20261222",
       "qoder-guo-ji-ban-mian-fei-ceng-qoder-300credits",
       "qoder-minimax-m4-2026-12-10",
@@ -2449,6 +2465,7 @@
       "read-ai-mian-fei-dang-mei-yue-5-read-ai-dang",
       "readdy-mian-fei-dang-ai-wang-ye-she-readdy-dang-250credits",
       "realtoxmedia-xmas-vps-s-099-2026-12-05",
+      "recoveryfox-christmas-202612",
       "recraft-dang-zi-dong-fa-fang-ji-fen-zha-1-ji-fen",
       "recraft-free-ban-mei-ri-50-dian-mei-zhong-feng-3-ci",
       "reducto-wen-dang-jie-xi-api-standard-dang-reducto-wen-dang-jie",
@@ -2564,6 +2581,7 @@
       "shang-tang-ri-xin-sensenova-token-plan-gong-ce-qi-token-plan-zi",
       "shang-tang-xiao-huan-xiong-mian-fei-ban-shang-tang-xiao-huan",
       "sharewareonsale-100off-bundle-20261207",
+      "sheep-emojis-ios-free-202612",
       "shimo-private-free-5-seats",
       "shuyanai-signup-500k-tokens",
       "sichuan-telecom-free-phone-credit-20261209",
@@ -2609,6 +2627,7 @@
       "st-hosting-giveaway-10-vps-20261221",
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
+      "stampthis-pro-lifetime-202612",
       "starship-troopers-free-weekend-20261205",
       "steam-call-of-juarez-gunslinger-free-20261211",
       "steam-dying-light-hellraid-free-2026-12-14",
@@ -2620,6 +2639,7 @@
       "steam-free-weekend-across-the-obelisk-20261205",
       "steam-free-weekend-everybodys-golf-hot-shots-20261205",
       "steam-free-weekend-speed-freeks-20261205",
+      "steam-holiday-express-dlc-202612",
       "steam-marathon-ark-free-20261216",
       "steam-palworld-free-weekend-20261215",
       "steel-launch-30-credits-20261210",
@@ -2965,6 +2985,7 @@
       "wonderfox-christmas-giveaway-2026",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
       "workbuddy-deepseek-1214-free-dec2026",
+      "workbuddy-deepseek-flash-free-202612",
       "workbuddy-deepseek-v41-flash-1214-free-20261231",
       "workbuddy-deepseek1214-free-20261231",
       "workbuddy-ds-20261231",
@@ -3075,6 +3096,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T09:25:12.510Z"
+    "freshestAt": "2026-12-18T09:54:36.156Z"
   }
 }
