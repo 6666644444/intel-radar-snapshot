@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T00:54:41+08:00",
+  "generatedAt": "2026-12-19T01:24:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T16:54:25.538Z"
+      "exportedAt": "2026-12-18T17:24:32.276Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-19T00:54:27.608+08:00"
+      "exportedAt": "2026-12-19T01:24:34.901+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T16:54:25.538Z",
+    "updatedAt": "2026-12-18T17:24:32.276Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -506,7 +506,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-19T00:54:27.608+08:00",
+    "updatedAt": "2026-12-19T01:24:34.901+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日第二批）",
@@ -3135,6 +3135,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T16:54:25.538Z"
+    "freshestAt": "2026-12-18T17:24:32.276Z"
   }
 }
