@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T01:24:59+08:00",
+  "generatedAt": "2026-12-19T01:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-18T17:24:32.276Z"
+      "exportedAt": "2026-12-18T17:54:29.598Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-18T17:54:30.024Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-19T01:24:34.901+08:00"
+      "exportedAt": "2026-12-19T01:54:31.464+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-18T17:24:32.276Z",
+    "updatedAt": "2026-12-18T17:54:29.598Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -324,8 +324,8 @@
     "totals": {
       "events": 174,
       "confirmed": 73,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -506,7 +506,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-19T01:24:34.901+08:00",
+    "updatedAt": "2026-12-19T01:54:31.464+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日第二批）",
@@ -550,10 +550,10 @@
       }
     ],
     "totals": {
-      "offers": 2572,
-      "active": 695,
+      "offers": 2583,
+      "active": 701,
       "verified": 51,
-      "unverified": 1446,
+      "unverified": 1451,
       "expired": 274,
       "queue": 505,
       "expiredExcluded": 6
@@ -1253,6 +1253,7 @@
       "claude-guest-pass-7day-pro-2026-12",
       "claude-guest-pass-7day-pro-2026-12-15",
       "claude-quick-write-free-20261217",
+      "claude-sheets-free-ga-20261217",
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
       "claude-usage-reset-2026-12-10",
@@ -1441,6 +1442,7 @@
       "epic-mystery-game2-20261217",
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
+      "epic-plateup-free-20261219",
       "epic-sandrock-20261218",
       "epic-sandrock-free-20261218",
       "epic-skull-and-bones-deluxe-2026-12",
@@ -1473,6 +1475,7 @@
       "fal-seedance-2-5-free-videos-2026-12-17",
       "fal-seedance-week-free-2026-12-16",
       "fallout76-free-weekend-20261205",
+      "fanatical-breathedge-free-20261219",
       "fanatical-letter-quest-free-20261215",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
       "fathom-mian-fei-ban-ai-hui-yi-ji-fathom-ban",
@@ -1511,6 +1514,7 @@
       "focus-stacker-pro-giveaway-20261218",
       "focus-stacker-pro-lifetime-20261218",
       "focus-stacker-pro-lifetime-giveaway-20261218",
+      "forgehacks-dec2026-perks",
       "fortytwo-deepseek-daily-3m-20261208",
       "fortytwo-free-tier-daily",
       "fortytwo-free-tier-daily-tokens",
@@ -1779,6 +1783,7 @@
       "google-ai-pro-developer-credits-10usd-monthly",
       "google-ai-pro-jp-first-3m-10pct-20261209",
       "google-ai-pro-plus-hidden-offerid-dec2026",
+      "google-ai-pro-renew-free-year-email-20261218",
       "google-ai-pro-student-us",
       "google-ai-pro-tr-3305788",
       "google-ai-studio-10-apps-20261215",
@@ -1952,6 +1957,7 @@
       "ios-calm-down-now-free-20261212",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
+      "ios-cube-path-out-remove-ads-free-20261219",
       "ios-cut-for-stories-free-20261218",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
@@ -2012,6 +2018,7 @@
       "ios-nomo-widgets-free-20261207",
       "ios-paid-apps-gone-free-20261209",
       "ios-palzo-lifetime-free-20261218",
+      "ios-peekaboo-free-20261216",
       "ios-phone-drive-pro-free-20261213",
       "ios-phone-storage-cleaner-shiny-2026-12-11",
       "ios-photoriver-classic-iap-free-20261210",
@@ -2056,6 +2063,7 @@
       "ios-timer4-lifetime-free-20261216",
       "ios-tripzip-free-20261209",
       "ios-tritab-calc-flex-free-20261212",
+      "ios-txt-edit-free-20261216",
       "ios-vector-z-free-099-20261210",
       "ios-video-image-edit-free-20261218",
       "ios-vinylcrate-free-20261216",
@@ -2162,6 +2170,7 @@
       "lightvela-free-2months-20261212",
       "linen-ai-free-20261215",
       "linkup-sou-suo-api-zhu-ce-song-20-linkup-sou-suo-api-20-mei",
+      "linuxdo-bilibili-membership-lottery-20261219",
       "linuxdo-chatgpt-team-seat-draw-2026-12-13",
       "linuxdo-gpt-api-free-3rd-3307935",
       "linuxdo-gpt-free-pool-4000-20261207",
@@ -2403,6 +2412,7 @@
       "piclong-pro-free-ios",
       "piclong-pro-iap-free-2026-12-14",
       "pika-dang-ke-yong-pika-2-5-mo-xing",
+      "pika-paid-models-free-until-20261220",
       "pinecone-embedding-double",
       "pinecone-starter-mian-fei-dang-xiang-liang-shu-pinecone-starter",
       "pirouter-gpt-free-2026-12-16",
@@ -2676,6 +2686,7 @@
       "steam-free-weekend-speed-freeks-20261205",
       "steam-holiday-express-dlc-202612",
       "steam-marathon-ark-free-20261216",
+      "steam-metrolink-holiday-train-pack-free-20261219",
       "steam-palworld-free-weekend-20261215",
       "steel-launch-30-credits-20261210",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
@@ -3135,6 +3146,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-18T17:24:32.276Z"
+    "freshestAt": "2026-12-18T17:54:29.598Z"
   }
 }
