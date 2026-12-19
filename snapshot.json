@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T19:24:36+08:00",
+  "generatedAt": "2026-12-19T19:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-19T11:24:23.599Z"
+      "exportedAt": "2026-12-19T11:54:22.201Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-19T11:54:22.863Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-19T19:24:26.240+08:00"
+      "exportedAt": "2026-12-19T19:54:24.183+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 1,
+    "reset": 1,
+    "free": 13,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-19T11:24:23.599Z",
+    "updatedAt": "2026-12-19T11:54:22.201Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 224,
+      "platforms": 225,
       "scored": 25,
       "purchasable": 4,
-      "pending": 267
+      "pending": 269
     },
     "allIds": [
       "api-108-186-180-92",
@@ -185,6 +185,7 @@
       "api-opusvip",
       "api-orbis",
       "api-orbit1-lat",
+      "api-origincoder",
       "api-packycode",
       "api-patewayai",
       "api-pockyt-shop",
@@ -326,10 +327,10 @@
       }
     ],
     "totals": {
-      "events": 178,
+      "events": 179,
       "confirmed": 74,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -417,6 +418,7 @@
       "182",
       "183",
       "184",
+      "185",
       "23",
       "28",
       "29",
@@ -514,7 +516,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-19T19:24:26.240+08:00",
+    "updatedAt": "2026-12-19T19:54:24.183+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -558,10 +560,10 @@
       }
     ],
     "totals": {
-      "offers": 2646,
-      "active": 735,
+      "offers": 2659,
+      "active": 744,
       "verified": 51,
-      "unverified": 1476,
+      "unverified": 1480,
       "expired": 284,
       "queue": 509,
       "expiredExcluded": 1
@@ -1024,6 +1026,7 @@
       "aliyun-ecs-free-trial-300-2026-12-13",
       "aliyun-ecs-free-trial-3months-20261213",
       "aliyun-ecs-free-trial-hk-300-20261213",
+      "aliyun-free-trial-176-20261230",
       "aliyun-free-trial-center-20261209",
       "aliyun-pai-dsw-750",
       "aliyun-pai-dsw-a10-trial-750cu",
@@ -1060,6 +1063,7 @@
       "anchor-browser-free-dang-ai-agent-yun-liu-anchor-browser-free",
       "ant-ling-daily-500k",
       "ant-ling-monthly-10",
+      "ant-maas-credits-20261219",
       "antares-vocal-reverb-free",
       "antares-vocal-reverb-free-20261213",
       "antares-vocal-reverb-free-license-202612",
@@ -1113,8 +1117,10 @@
       "arena-ai-50-starter",
       "arena-api-25-suspected-20261219",
       "arena-gpt63-astra-direct-free-20261219",
+      "arena-gpt63-astra-free-20261221",
       "articul8-bivia-1b-20261205",
       "articul8-bivia-1b-tokens-20261216",
+      "articul8-bivia-1b-tokens-20261219",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "asari-20usd-20261231",
       "asari-20usd-credits-20261231",
@@ -1352,6 +1358,7 @@
       "coze-trae-lite-daily-120-20261215",
       "crab-ai-300-free-astra-20261217",
       "crab-ai-5usd-card-202612",
+      "crab-ai-5usd-card-20261219",
       "crab-ai-daily-300-20261217",
       "crab-ai-daily300-20261217",
       "crab-ai-kivio-double12-trial-5-20261208",
@@ -1472,6 +1479,7 @@
       "enzonic-free-vps-2026-12",
       "enzonic-free-vps-512mb",
       "enzonic-proxy-free-50gb-2026-12",
+      "enzonic-vpn-free-100gb-20261219",
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
       "epic-discord-nitro-1month-20270107",
@@ -1912,6 +1920,7 @@
       "hasleo-disk-clone-pro-1yr-giveaway-20261210",
       "hasleo-disk-clone-pro-free-20261211",
       "hasleo-wintousb-1yr-wisecleaner-20261206",
+      "heise-advent19-video-audio-downloader-20261219",
       "hetzner-inference-api-free-20261208",
       "hetzner-inference-api-shi-yan-qi-mian-fei-hetzner-inference-api",
       "heygen-dang-zui-duo-3-tiao-shi-pin-1080p",
@@ -1988,6 +1997,7 @@
       "inception-mercury-100m-tokens-20261228",
       "inception-mercury-2-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
+      "inferaft-5m-tokens-day-20261219",
       "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
       "inferway-free-2m-tokens-daily-20261219",
@@ -2583,6 +2593,7 @@
       "replit-pro-2-months-free-2026-12-31",
       "replit-pro-20261231",
       "replit-pro-2mo-20261231",
+      "replit-pro-2months-enterprise-20261231",
       "replit-pro-2months-holiday-20261231",
       "replit-pro-2months-work-email-20261231",
       "replit-pro-free-2months-20261231",
@@ -2964,6 +2975,7 @@
       "tu-si-ai-she-qu-duan-ke-zai-xian-chu-tu-0-01-yuan",
       "turboscribe-mian-fei-dang-mei-tian-zhuan-xie-turboscribe-dang",
       "tutkit-chip-advent-20261211",
+      "ua-topline-vocal-tune-free-20261231",
       "ucloud-astraflow-newuser-25-20261212",
       "udio-dang-10-ji-fen-yong-wan-hou-ke-10-ji-fen",
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
@@ -3051,6 +3063,7 @@
       "weaviate-cloud-yong-jiu-mian-fei-ji-qun-weaviate-cloud-yong-jiu",
       "website-x5-go-2026-lifetime-20261210",
       "wechat-cloudbase-10b-20261205",
+      "wechat-cloudbase-1b-token-20261231",
       "wechat-growth-plan-ai-pack-20261231",
       "wechat-licaitong-1rmb-10rmb-20261207",
       "wechat-mini-program-growth",
@@ -3096,6 +3109,7 @@
       "wisecleaner-xmas-aomei-backupper-20261216",
       "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
+      "wonderfox-christmas-2026-licenses",
       "wonderfox-christmas-5-licenses-20261218",
       "wonderfox-christmas-giveaway-2026",
       "wonderfox-recoveryfox-christmas-2026",
@@ -3133,6 +3147,7 @@
       "xfyun-spark-1b",
       "xfyun-spark-x26-10b-20261210",
       "xfyun-spark-x26-1b-token-2026-12-10",
+      "xfyun-spark-x26-1b-token-20261220",
       "xfyun-spark-x26-1b-tokens",
       "xfyun-spark-x26-1b-tokens-2026-12-20",
       "xfyun-spark-x26-1b-tokens-20261220",
@@ -3217,6 +3232,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-19T11:24:23.599Z"
+    "freshestAt": "2026-12-19T11:54:22.201Z"
   }
 }
