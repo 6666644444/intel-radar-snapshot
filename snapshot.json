@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T17:25:23+08:00",
+  "generatedAt": "2026-12-19T17:55:04+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-19T09:24:40.887Z"
+      "exportedAt": "2026-12-19T09:54:29.049Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-19T09:54:29.622Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-19T17:25:18.852+08:00"
+      "exportedAt": "2026-12-19T17:54:32.168+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-19T09:24:40.887Z",
+    "updatedAt": "2026-12-19T09:54:29.049Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -328,8 +328,8 @@
     "totals": {
       "events": 178,
       "confirmed": 74,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -514,7 +514,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-19T17:25:18.852+08:00",
+    "updatedAt": "2026-12-19T17:54:32.168+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -523,6 +523,14 @@
         "claimUrl": null,
         "provider": "智谱 ZCode",
         "stableId": "zcode-weekend-100m-glm54-20261219"
+      },
+      {
+        "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（第二批 12月20日 00:00）",
+        "score": 88,
+        "endsAt": "2026-12-21 09:00",
+        "claimUrl": "https://zcode.z.ai/",
+        "provider": "智谱 ZCode",
+        "stableId": "2755"
       },
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日第二批）",
@@ -547,21 +555,13 @@
         "claimUrl": null,
         "provider": "阿里云",
         "stableId": "1197"
-      },
-      {
-        "title": "阿里云双十二：新用户超7000万免费Token + 176款产品免费试用",
-        "score": 88,
-        "endsAt": "2026-12-30 24:00",
-        "claimUrl": "https://free.aliyun.com/product/ai",
-        "provider": "阿里云",
-        "stableId": "aliyun-double12-free-tokens-20261230"
       }
     ],
     "totals": {
-      "offers": 2633,
-      "active": 731,
+      "offers": 2646,
+      "active": 735,
       "verified": 51,
-      "unverified": 1467,
+      "unverified": 1476,
       "expired": 284,
       "queue": 509,
       "expiredExcluded": 1
@@ -900,7 +900,20 @@
       "2736",
       "2737",
       "2738",
+      "2755",
+      "2756",
+      "2757",
+      "2758",
+      "2759",
       "276",
+      "2760",
+      "2761",
+      "2762",
+      "2763",
+      "2764",
+      "2765",
+      "2766",
+      "2767",
       "277",
       "334",
       "348",
@@ -3204,6 +3217,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-19T09:24:40.887Z"
+    "freshestAt": "2026-12-19T09:54:29.049Z"
   }
 }
