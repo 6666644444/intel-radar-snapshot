@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T05:24:53+08:00",
+  "generatedAt": "2026-12-20T05:54:53+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-19T21:24:31.018Z"
+      "exportedAt": "2026-12-19T21:54:35.749Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T05:24:50.150+08:00"
+      "exportedAt": "2026-12-20T05:54:49.631+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 7,
+    "total": 7,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-19T21:24:31.018Z",
+    "updatedAt": "2026-12-19T21:54:35.749Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -518,7 +518,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T05:24:50.150+08:00",
+    "updatedAt": "2026-12-20T05:54:49.631+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -562,11 +562,11 @@
       }
     ],
     "totals": {
-      "offers": 2716,
-      "active": 762,
+      "offers": 2723,
+      "active": 766,
       "verified": 51,
-      "unverified": 1507,
-      "expired": 285,
+      "unverified": 1511,
+      "expired": 284,
       "queue": 509,
       "expiredExcluded": 11
     },
@@ -1819,6 +1819,7 @@
       "freebuff-free-coding-agent-2026-12",
       "freebuff-mian-fei-bian-cheng-agent-guang-gao-freebuff-bian",
       "freedns-codes-star-perm-20261209",
+      "freedns-zexera-fjkg-20261219",
       "freegpt-image-share-20261210",
       "freemodel-free-1m-20261205",
       "freemodel-free-1m-monthly",
@@ -2057,6 +2058,7 @@
       "ios-bloopblock-free-20261218",
       "ios-boosty-arnotes-free-20261217",
       "ios-calm-down-now-free-20261212",
+      "ios-cerevault-free-20261220",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
       "ios-consoles-free-20261219",
@@ -2108,6 +2110,7 @@
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
       "ios-kidmint-free-20261213",
+      "ios-laras123-unlock-free-20261220",
       "ios-little-compass-growth-2026-12-11",
       "ios-math-solver-pro-free-20261215",
       "ios-medicinetimes-pro-20261219",
@@ -2138,6 +2141,7 @@
       "ios-pxl-mosaic-free-20261208",
       "ios-receiptvaults-pro-free-2026-12-14",
       "ios-receiptvaults-pro-free-20261214",
+      "ios-reeflog-lifetime-free-20261220",
       "ios-remote-mouse-keyboard-free-20261214",
       "ios-remote-mouse-keyboard-iap-free-202612",
       "ios-remotemymac-free-20261212",
@@ -2322,6 +2326,7 @@
       "maxlayer-100-20261208",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
+      "meituan-longcat-26-flash-daily-5m-20261219",
       "mem0-hobby-dang-ai-ji-yi-ceng-api-mem0-hobby-dang-1-wan-ci",
       "mengma-50000-images-20261211",
       "meoo-newuser-5000",
@@ -2939,6 +2944,7 @@
       "teng-xun-yun-yu-yin-he-cheng-tts-zai-teng-xun-yun-yu-yin-he",
       "teng-xun-yun-yu-yin-shi-bie-asr-kai-tong-teng-xun-yun-yu-yin",
       "teng-xun-yun-zhi-neng-ti-kai-fa-teng-xun-yun-guan-fang-ji-fei",
+      "thinking-machines-inkling-free-preview-20261219",
       "three-routes-ios-lifetime-pro-free-20261210",
       "tian-yi-yun-ke-yan-zhu-shou-mian-tian-yi-yun-ke-yan-zhu-shou",
       "tian-yi-yun-pan-ai-huang-jin-bo-tian-yi-yun-pan-huang-jin-bo",
@@ -3216,6 +3222,7 @@
       "xingchi-1000-daily300-20261207",
       "xkiro-free-plan-500k-daily-20261208",
       "xkiro-telegram-30m-tokens",
+      "xmax-x22-600-free-credits-20261219",
       "xun-fei-kai-fang-ping-tai-ji-qi-xun-fei-kai-fang-ping-tai-ji-qi",
       "xun-fei-kai-fang-ping-tai-tong-sheng-xun-fei-kai-fang-ping-tai",
       "xun-fei-kai-fang-ping-tai-tong-yong-ge-ren-kai-fa-zhe-he-qi-ye",
@@ -3291,6 +3298,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-19T21:24:31.018Z"
+    "freshestAt": "2026-12-19T21:54:35.749Z"
   }
 }
