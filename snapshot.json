@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T07:27:37+08:00",
+  "generatedAt": "2026-12-20T07:55:04+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-19T23:25:04.218Z"
+      "exportedAt": "2026-12-19T23:54:24.658Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T07:25:06.074+08:00"
+      "exportedAt": "2026-12-20T07:54:27.082+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-19T23:25:04.218Z",
+    "updatedAt": "2026-12-19T23:54:24.658Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -519,7 +519,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T07:25:06.074+08:00",
+    "updatedAt": "2026-12-20T07:54:27.082+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -563,10 +563,10 @@
       }
     ],
     "totals": {
-      "offers": 2723,
-      "active": 765,
+      "offers": 2731,
+      "active": 773,
       "verified": 51,
-      "unverified": 1511,
+      "unverified": 1513,
       "expired": 284,
       "queue": 509,
       "expiredExcluded": 12
@@ -1094,6 +1094,7 @@
       "anthropic-claude-oss-6mo-ultra-2026-12",
       "antigravity-gemini-quota-reset-20261206",
       "antigravity-science-10k-waitlist",
+      "anyrouter-daily-free-credits-20261219",
       "anyscale-xin-yong-hu-100-e-du-ray-anyscale-100-e-du",
       "anyscale-xin-zhang-hao-song-100-suan-li",
       "anythingllm-zhuo-mian-ban-mit-kai-yuan-wan-quan",
@@ -1391,6 +1392,7 @@
       "craft-education-20261217",
       "craft-education-free-20261217",
       "craft-education-plan-free-12-months",
+      "creonai-500-free-credits-20261219",
       "croli-free-3500-credits-opus-20261211",
       "ct-1point-guangyao-20261214",
       "cto-new-mian-fei-dang-agent-dui-hua-cto-new-dang",
@@ -1554,6 +1556,7 @@
       "exa-search-api-10m-promo-codes-20261205",
       "exa-search-api-xin-zhang-hao-song-20-mei-yuan-chu-20-mei-yuan",
       "exa-starter-10-plus-10-2026-12-11",
+      "excire-christmas-draw-20261231",
       "explorerfocus-2-2-9-gotd-20261209",
       "fab-limited-time-free-20261215",
       "factory-droid-free-0",
@@ -1938,6 +1941,7 @@
       "groq-ceng-bu-xian-zong-liang-an-su-lv-30-ci",
       "groq-whisper-api-ceng-2-000-ci-qing-qiu-28-800-000-ci",
       "grovetab-ios-free-20261216",
+      "growspot-lifetime-plus-solstice-20261221",
       "grtsoft-audio-silence-cutter-zhong-shen-12-yue",
       "guangdian-50gb-12months-20261219",
       "guo-jia-chao-suan-hu-lian-wang-ling-1-ci-glm-5-3",
@@ -2108,6 +2112,7 @@
       "ios-horizon-calendar-free",
       "ios-icoffeeman-pro-unlock-free-2026-12-13",
       "ios-icoffeeman-pro-unlock-free-20261214",
+      "ios-isometry-free-20261218",
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
       "ios-kidmint-free-20261213",
@@ -2137,6 +2142,7 @@
       "ios-price-quote-free-20261219",
       "ios-printone-lifetime-iap-free-202612",
       "ios-pulsedrive-free-20261209",
+      "ios-putty-buddy-free-20261219",
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
       "ios-pxl-mosaic-free-20261208",
@@ -2497,6 +2503,7 @@
       "openrouter-free-mian-fei-mo-xing-openrouter",
       "openrouter-glm53-free-2026-12",
       "openrouter-glm53-free-20261214",
+      "openrouter-intellect-4-free-20261219",
       "opper-kolibri-free",
       "oppo-xiao-bu-zhu-shou-wang-ye-ban-deng-lu-oppo-yi-jia-realme",
       "opusclip-dang-60-fen-zhong-shi-pin-chu-li-60-fen-zhong",
@@ -2552,6 +2559,7 @@
       "poe-guan-fang-wei-gong-bu-dang-de-ju-24-xiao-shi",
       "poe-mian-fei-mei-ri-ji-fen-yi-poe-mei-ri-ji-fen-gpt",
       "pollinations-ai-mian-fei-wen-sheng-tu-wen-pollinations-ai",
+      "popcraft-100-free-credits-20261219",
       "ppio-pai-ou-yun-zhu-ce-zeng-song-jin-5-yuan",
       "presentations-ai-mian-fei-starter-dang-ai-zuo-presentations-ai",
       "priime-ios-free-20261206",
@@ -3299,6 +3307,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-19T23:25:04.218Z"
+    "freshestAt": "2026-12-19T23:54:24.658Z"
   }
 }
