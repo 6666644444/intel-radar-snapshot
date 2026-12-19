@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T15:24:54+08:00",
+  "generatedAt": "2026-12-19T15:54:53+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-19T07:24:40.897Z"
+      "exportedAt": "2026-12-19T07:54:28.694Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-19T15:24:42.766+08:00"
+      "exportedAt": "2026-12-19T15:54:31.420+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 1,
+    "reset": 1,
+    "free": 17,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-19T07:24:40.897Z",
+    "updatedAt": "2026-12-19T07:54:28.694Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 223,
+      "platforms": 224,
       "scored": 25,
       "purchasable": 4,
       "pending": 267
@@ -175,6 +175,7 @@
       "api-oairoute",
       "api-ohmygpt",
       "api-omniakey",
+      "api-omp-pass",
       "api-onepay",
       "api-open7x",
       "api-openlux",
@@ -325,7 +326,7 @@
       }
     ],
     "totals": {
-      "events": 177,
+      "events": 178,
       "confirmed": 74,
       "pending": null,
       "products": null
@@ -415,6 +416,7 @@
       "181",
       "182",
       "183",
+      "184",
       "23",
       "28",
       "29",
@@ -512,7 +514,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-19T15:24:42.766+08:00",
+    "updatedAt": "2026-12-19T15:54:31.420+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -556,10 +558,10 @@
       }
     ],
     "totals": {
-      "offers": 2616,
-      "active": 719,
+      "offers": 2633,
+      "active": 731,
       "verified": 51,
-      "unverified": 1462,
+      "unverified": 1467,
       "expired": 284,
       "queue": 509,
       "expiredExcluded": 1
@@ -897,6 +899,7 @@
       "2735",
       "2736",
       "2737",
+      "2738",
       "276",
       "277",
       "334",
@@ -964,6 +967,7 @@
       "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
       "agentbarn-10-usd-free-credits-20261206",
+      "agentphone-signup-5usd-20261219",
       "agentrouter-175-signup-20261209",
       "agentrouter-50-api-credits-20261207",
       "agentrouter-50-credits-20261206",
@@ -1094,6 +1098,8 @@
       "archil-holiday-hackathon-100-20261209",
       "arena-50-api-credit-2026-12-12",
       "arena-ai-50-starter",
+      "arena-api-25-suspected-20261219",
+      "arena-gpt63-astra-direct-free-20261219",
       "articul8-bivia-1b-20261205",
       "articul8-bivia-1b-tokens-20261216",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
@@ -1135,6 +1141,7 @@
       "aws-new-free-plan-200-credits-20261205",
       "aws-new-free-tier-200",
       "aws-quick-lite",
+      "aws-quick-new-user-30d-plus-20261219",
       "axforge-ou-zhou-tui-li-api-mei-30-axforge-ou-zhou-tui-li-api",
       "azure-ai-content-safety-mian-fei-ceng-mei-azure-ai-content",
       "azure-ai-foundry-xin-zhang-hao-tong-yong-azure-ai-foundry-30",
@@ -1252,6 +1259,8 @@
       "chatgpt-plus-first-month-0-targeted-20261209",
       "chatgpt-pro-62500-credits-expire-20261231",
       "chatgpt-pro-first-month-20-20261208",
+      "chatgpt-skydive-plus-free-20261219",
+      "chatgpt-targeted-offers-20261219",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
       "china-mobile-lingxi-coupon-20261217",
       "china-mobile-lingxi-huoguo-20261215",
@@ -1279,6 +1288,7 @@
       "claude-guest-pass-7day-pro",
       "claude-guest-pass-7day-pro-2026-12",
       "claude-guest-pass-7day-pro-2026-12-15",
+      "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
       "claude-usage-reset",
@@ -1515,6 +1525,7 @@
       "figma-starter-dang-1-ge-tuan-dui-1-ge",
       "finanzguru-plus-6m-gta6-20261209",
       "firecrawl-free-1000",
+      "firecrawl-keyless-mcp-free-20261219",
       "firecrawl-xue-sheng-ji-hua-ren-zheng-xue-firecrawl-xue-sheng-ji",
       "firefox-builtin-vpn-ios-20261210",
       "firefox-builtin-vpn-unlimited-20270131",
@@ -1542,6 +1553,7 @@
       "focus-stacker-pro-lifetime-20261218",
       "focus-stacker-pro-lifetime-giveaway-20261218",
       "forgehacks-dec2026-perks",
+      "formclub-ios-free-au-20261219",
       "fortytwo-deepseek-daily-3m-20261208",
       "fortytwo-free-tier-daily",
       "fortytwo-free-tier-daily-tokens",
@@ -1814,6 +1826,7 @@
       "google-ai-pro-student-us",
       "google-ai-pro-tr-3305788",
       "google-ai-studio-10-apps-20261215",
+      "google-ai-studio-10-free-apps-20261219",
       "google-ai-studio-gemini-api-google-ai-studio-1500-ci-gemini",
       "google-ai-ultra-gemini4-coding-pilot-20270109",
       "google-ai-ultra-tw",
@@ -1891,6 +1904,7 @@
       "heygen-dang-zui-duo-3-tiao-shi-pin-1080p",
       "heygen-mian-fei-dang-mei-yue-3-tiao-heygen-dang-1-fen-zhong",
       "heygen-voice-turbo-yu-yin-he-cheng-api-2026-11-30-qian-heygen",
+      "heyweb-first-1000-free-12mo-20261219",
       "hibido-pro-ios-free-20261209",
       "hidencloud-free-server-202612",
       "hoonify-10usd-glm53",
@@ -1963,6 +1977,7 @@
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
       "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
+      "inferway-free-2m-tokens-daily-20261219",
       "inferx-deepseek-v41-flash-free-20261210",
       "inferx-deepseek-v41-flash-zero-20261210",
       "infinall-fable-5-2-1000-credits-20261206",
@@ -2056,6 +2071,7 @@
       "ios-photoriver-classic-iap-free-20261210",
       "ios-pixsafe-iap-free-20261215",
       "ios-poca-pro-lifetime-free-20261209",
+      "ios-price-quote-free-20261219",
       "ios-printone-lifetime-iap-free-202612",
       "ios-pulsedrive-free-20261209",
       "ios-pxl-mosaic-art-free-20261206",
@@ -2333,6 +2349,7 @@
       "nameslink-xyz-domain-free-20261211",
       "nameslink-xyz-domain-free-year-20261211",
       "nameslink-xyz-free-year-20261211",
+      "nanoip-christmas-20261219",
       "nanopocket-100-free-credits-20261216",
       "nanopush-ios-free-20261216",
       "napkin-ai-dang-mian-xiang-ge-ren-yu-xiao-tuan",
@@ -2488,6 +2505,7 @@
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
       "qianwen-office-ecommerce",
+      "qingqing-ios-lifetime-pro-code-20261219",
       "qiniu-conatus-daily",
       "qiniu-conatus-daily-100m-20261208",
       "qiniu-conatus-daily-100m-20261231",
@@ -3091,6 +3109,7 @@
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
       "wuwen-ai-45m-tokens-dec-20261209",
       "wuwen-ai-dec-token-ticket-45m-20261205",
+      "wuxiankeneng-api-05-20261219",
       "x6ai-linuxdo-2000-credits-202612",
       "xai-grok-api-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-ji-song-yue",
       "xbox-diablo-iv-free-play-days-2026-12",
@@ -3185,6 +3204,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-19T07:24:40.897Z"
+    "freshestAt": "2026-12-19T07:54:28.694Z"
   }
 }
