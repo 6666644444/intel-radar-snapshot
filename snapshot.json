@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T19:25:17+08:00",
+  "generatedAt": "2026-12-20T19:54:43+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T11:24:53.451Z"
+      "exportedAt": "2026-12-20T11:54:24.662Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T19:24:56.115+08:00"
+      "exportedAt": "2026-12-20T19:54:27.038+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 10,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T11:24:53.451Z",
+    "updatedAt": "2026-12-20T11:54:24.662Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 228,
       "scored": 25,
       "purchasable": 4,
-      "pending": 276
+      "pending": 278
     },
     "allIds": [
       "api-108-186-180-92",
@@ -526,7 +526,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T19:24:56.115+08:00",
+    "updatedAt": "2026-12-20T19:54:27.038+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -570,13 +570,13 @@
       }
     ],
     "totals": {
-      "offers": 2796,
-      "active": 785,
+      "offers": 2806,
+      "active": 787,
       "verified": 51,
-      "unverified": 1557,
+      "unverified": 1566,
       "expired": 296,
       "queue": 513,
-      "expiredExcluded": 1
+      "expiredExcluded": 2
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1195,6 +1195,7 @@
       "asari-ai-20usd-new-user",
       "asari-ai-20usd-new-user-20261231",
       "asari-ai-20usd-newuser-20261231",
+      "asari-ai-new-user-20-20261231",
       "asari-ai-new-user-20-usd-2026-12-31",
       "asari-ai-new-user-20usd-20261211",
       "asari-ai-new-user-20usd-20261231",
@@ -2115,6 +2116,7 @@
       "ios-bloopblock-free-20261218",
       "ios-boosty-arnotes-free-20261217",
       "ios-calm-down-now-free-20261212",
+      "ios-calorie-one-facetone-lifetime-20261220",
       "ios-cerevault-free-20261220",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
@@ -2230,6 +2232,7 @@
       "ios-termini-ssh-iap-free-20261216",
       "ios-text-bubble-lifetime-2026-12-11",
       "ios-thinksync-20261220",
+      "ios-thinksync-pro-lifetime-free-20261220",
       "ios-tidium-lifetime-free-20261215",
       "ios-timer4-lifetime-20261217",
       "ios-timer4-lifetime-free-2026-12-16",
@@ -2295,6 +2298,7 @@
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
       "kilo-solar-mini-20261221",
       "kilo-solar-mini-45-free-20261221",
+      "kilo-solar-mini45-free-20261221",
       "kimi-for-science",
       "kimi-for-science-20000-api-20261208",
       "kimi-for-science-20261208",
@@ -2388,6 +2392,7 @@
       "marscode-zi-jie-marscode-2025-nian",
       "maxlayer-100-20261208",
       "maxlayer-100-credits-20261220",
+      "maxlayer-new-user-100-20261220",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "meituan-longcat-26-flash-daily-5m-20261219",
@@ -2513,6 +2518,7 @@
       "netcup-eos-200eur-monthly-beta",
       "netcup-eos-invite-lottery-20261212",
       "netlify-free-300-credits-20261220",
+      "netlify-free-300-credits-ai-gateway-20261220",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
       "nhn-cloud-startup-credits-20261211",
       "nodaroo-free-container-20261206",
@@ -2565,6 +2571,7 @@
       "openrouter-glm53-free-20261214",
       "openrouter-intellect-4-free-20261219",
       "openrouter-intellect4-free-20261219",
+      "openrouter-intellect4-free-20261220",
       "opper-kolibri-free",
       "oppo-xiao-bu-zhu-shou-wang-ye-ban-deng-lu-oppo-yi-jia-realme",
       "opusclip-dang-60-fen-zhong-shi-pin-chu-li-60-fen-zhong",
@@ -2805,6 +2812,7 @@
       "sembly-mian-fei-dang-ai-hui-yi-ji-sembly-dang-5-xiao-shi",
       "sensechat-raccoon-10500-20261210",
       "sensenova-free-20261213",
+      "sensenova-token-plan-beta-free-20261220",
       "sensenova-token-plan-free",
       "sensenova-token-plan-free-20261213",
       "sensenova-token-plan-free-beta",
@@ -2994,6 +3002,7 @@
       "tencent-tokenhub-1m-per-model-20261209",
       "tencent-tokenhub-1m-per-model-20261210",
       "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
+      "tencent-tokenhub-new-user-20261231",
       "tencent-tokenhub-newcomer-20261231",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
@@ -3253,6 +3262,7 @@
       "wonderfox-christmas-2026-5apps",
       "wonderfox-christmas-2026-giveaway",
       "wonderfox-christmas-2026-licenses",
+      "wonderfox-christmas-2026-round1",
       "wonderfox-christmas-5-licenses-20261218",
       "wonderfox-christmas-giveaway-2026",
       "wonderfox-recoveryfox-christmas-2026",
@@ -3379,6 +3389,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T11:24:53.451Z"
+    "freshestAt": "2026-12-20T11:54:24.662Z"
   }
 }
