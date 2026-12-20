@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T03:24:52+08:00",
+  "generatedAt": "2026-12-21T04:01:34+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T19:24:27.855Z"
+      "exportedAt": "2026-12-20T19:58:20.539Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-20T19:24:28.524Z"
+      "exportedAt": "2026-12-20T19:58:21.126Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T03:24:30.554+08:00"
+      "exportedAt": "2026-12-21T03:58:23.012+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 1,
+    "reset": 1,
+    "free": 10,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T19:24:27.855Z",
+    "updatedAt": "2026-12-20T19:58:20.539Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 228,
+      "platforms": 229,
       "scored": 25,
       "purchasable": 4,
-      "pending": 279
+      "pending": 282
     },
     "allIds": [
       "api-108-186-180-92",
@@ -225,6 +225,7 @@
       "api-tokenpapa",
       "api-tokenpilot",
       "api-tokensmind",
+      "api-toolcode",
       "api-toolcode-cc",
       "api-top-api",
       "api-topapi-io",
@@ -330,7 +331,7 @@
       }
     ],
     "totals": {
-      "events": 187,
+      "events": 188,
       "confirmed": 79,
       "pending": 14,
       "products": 20
@@ -430,6 +431,7 @@
       "191",
       "192",
       "193",
+      "194",
       "23",
       "28",
       "29",
@@ -527,7 +529,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T03:24:30.554+08:00",
+    "updatedAt": "2026-12-21T03:58:23.012+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送1亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -571,10 +573,10 @@
       }
     ],
     "totals": {
-      "offers": 2842,
-      "active": 788,
+      "offers": 2852,
+      "active": 790,
       "verified": 51,
-      "unverified": 1578,
+      "unverified": 1586,
       "expired": 306,
       "queue": 513,
       "expiredExcluded": 16
@@ -1436,6 +1438,7 @@
       "context-dev-mian-fei-dang-mei-yue-1000-context-dev-dang-1000",
       "contextual-ai-rag-zhi-neng-ti-ping-tai-on-demand-dang-ye-mian",
       "continue-apache-2-0-kai-yuan-vs-code-jetbrains-mistral",
+      "coolmuster-pdf-creator-pro-1y-20261221",
       "coursera-google-ai-pro",
       "coze-120-20261215",
       "coze-cn-daily-120-20261215",
@@ -1586,6 +1589,7 @@
       "epic-discord-nitro-20270107",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
+      "epic-graveyard-keeper-20261221",
       "epic-hidden-around-world-2026-12-10",
       "epic-horn-mobile-free-20261217",
       "epic-julai-zi-free-2026-12-14",
@@ -2158,8 +2162,10 @@
       "ios-dictionbot-free-20261212",
       "ios-docport-free-2026-12-14",
       "ios-docport-free-20261214",
+      "ios-drover-herdr-rex-free-20261220",
       "ios-expire-free-20261216",
       "ios-facetone-lifetime-free-20261220",
+      "ios-fap-trainer-free-20261220",
       "ios-file-explorer-player-pro-free-2026-12-12",
       "ios-file-explorer-player-pro-free-20261210",
       "ios-file-explorer-player-pro-free-20261212",
@@ -2186,6 +2192,7 @@
       "ios-free-dec9-2026-batch",
       "ios-free-percentage-calculator-20261205",
       "ios-fyi-mileage-2026-12-15",
+      "ios-ghost-town-treasure-free-20261221",
       "ios-glosa-iap-free-20261216",
       "ios-gnezdo-free-20261215",
       "ios-gratitu-lifetime-free-20261210",
@@ -2201,6 +2208,8 @@
       "ios-kidmint-free-20261213",
       "ios-laras123-unlock-free-20261220",
       "ios-little-compass-growth-2026-12-11",
+      "ios-lost-fountain-free-20261221",
+      "ios-mactrip-free-20261220",
       "ios-math-solver-pro-free-20261215",
       "ios-medicinetimes-pro-20261219",
       "ios-minpick-free-20261214",
@@ -2238,6 +2247,7 @@
       "ios-revplay-lifetime-free-20261214",
       "ios-rotaeno-free-20261211",
       "ios-scrollbreeze-free-20261213",
+      "ios-sequincer-loops-free-20261220",
       "ios-sheep-emojis-free-20261218",
       "ios-simplchores-free-20261212",
       "ios-simplify-square-root-free-20261219",
@@ -2265,6 +2275,7 @@
       "ios-timer4-lifetime-free-2026-12-16",
       "ios-timer4-lifetime-free-20261214",
       "ios-timer4-lifetime-free-20261216",
+      "ios-treekling-plus-au-free-20261221",
       "ios-tripzip-free-20261209",
       "ios-tritab-calc-flex-free-20261212",
       "ios-txt-edit-free-20261216",
@@ -2932,6 +2943,7 @@
       "steam-vampire-party-free-20261220",
       "steel-launch-30-credits-20261210",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
+      "steelsub-lifetime-free-20261220",
       "step5-opencode-free-2026-12-08",
       "step5-opencode-free-20261208",
       "step5-opencode-free-dec2026",
@@ -3426,6 +3438,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T19:24:27.855Z"
+    "freshestAt": "2026-12-20T19:58:20.539Z"
   }
 }
