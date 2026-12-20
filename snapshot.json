@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T05:24:57+08:00",
+  "generatedAt": "2026-12-21T05:55:13+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T21:24:31.680Z"
+      "exportedAt": "2026-12-20T21:54:41.584Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-20T21:24:31.485Z"
+      "exportedAt": "2026-12-20T21:54:42.055Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T05:24:33.223+08:00"
+      "exportedAt": "2026-12-21T05:54:43.024+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 7,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T21:24:31.680Z",
+    "updatedAt": "2026-12-20T21:54:41.584Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -331,8 +331,8 @@
       }
     ],
     "totals": {
-      "events": 188,
-      "confirmed": 79,
+      "events": 189,
+      "confirmed": 80,
       "pending": 14,
       "products": 20
     },
@@ -432,6 +432,7 @@
       "192",
       "193",
       "194",
+      "195",
       "23",
       "28",
       "29",
@@ -529,7 +530,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T05:24:33.223+08:00",
+    "updatedAt": "2026-12-21T05:54:43.024+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送1亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -573,10 +574,10 @@
       }
     ],
     "totals": {
-      "offers": 2852,
-      "active": 790,
+      "offers": 2859,
+      "active": 791,
       "verified": 51,
-      "unverified": 1586,
+      "unverified": 1591,
       "expired": 306,
       "queue": 513,
       "expiredExcluded": 16
@@ -1075,6 +1076,7 @@
       "aiva-mian-fei-ban-ai-zuo-qu-mei-aiva-ban-3-ci",
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alibaba-cloud-ai-catalyst-2b-20261210",
+      "alipay-ai-fulishe-zhipu-7day-20261220",
       "alipay-free-1kwh-2026-12",
       "alipay-maas-1000-points-20261218",
       "alipay-pengyoujie-2026-12",
@@ -1176,6 +1178,7 @@
       "apimoor-1212-reply-30-trial-vps-draw-2026",
       "apimoor-30-20261221",
       "apimoor-30-trial-hk-draw-2026-12-21",
+      "apimoor-30-trial-hk-server-20261221",
       "apimoor-30usd-20261218",
       "apimoor-30usd-20261219",
       "apimoor-30usd-hk-server-20261219",
@@ -1206,6 +1209,7 @@
       "arena-gpt63-astra-direct-free-20261219",
       "arena-gpt63-astra-free-20261221",
       "articul8-bivia-1b-20261205",
+      "articul8-bivia-1b-tokens",
       "articul8-bivia-1b-tokens-20261216",
       "articul8-bivia-1b-tokens-20261219",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
@@ -2285,6 +2289,7 @@
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-wb-ec135-20261217",
       "ios-weight-diary-bmi-free-20261213",
+      "ios-wonder-circuits-free-20261220",
       "ios-workplan-calendar-free-20261215",
       "ios-world-studio-free-20261219",
       "ios-worthglade-ex-libris-free-2026-12-13",
@@ -2431,6 +2436,7 @@
       "marscode-zi-jie-marscode-2025-nian",
       "maxlayer-100-20261208",
       "maxlayer-100-credits-2026-12",
+      "maxlayer-100-credits-202612",
       "maxlayer-100-credits-20261220",
       "maxlayer-new-user-100-20261220",
       "mead-homebrew-gui-20261205",
@@ -2898,6 +2904,7 @@
       "slimverb-2-free-code-slim2free-20261210",
       "slowedlab-free-20261205",
       "smallbanana-daily-50-2026-12-20",
+      "smallbanana-free-image-20261220",
       "smallest-ai-yu-yin-api-zhu-ce-song-smallest-ai-yu-yin-api-10",
       "smol-machines-100usd-202612",
       "smol-machines-100usd-20261214",
@@ -3360,6 +3367,7 @@
       "xingchi-1000-daily300-20261207",
       "xkiro-free-plan-500k-daily-20261208",
       "xkiro-telegram-30m-tokens",
+      "xmax-x22-600-credits-20261219",
       "xmax-x22-600-free-credits-20261219",
       "xun-fei-kai-fang-ping-tai-ji-qi-xun-fei-kai-fang-ping-tai-ji-qi",
       "xun-fei-kai-fang-ping-tai-tong-sheng-xun-fei-kai-fang-ping-tai",
@@ -3438,6 +3446,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T21:24:31.680Z"
+    "freshestAt": "2026-12-20T21:54:41.584Z"
   }
 }
