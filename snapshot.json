@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T23:54:39+08:00",
+  "generatedAt": "2026-12-21T00:24:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T15:54:23.143Z"
+      "exportedAt": "2026-12-20T16:24:30.613Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-20T16:24:31.231Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T23:54:25.140+08:00"
+      "exportedAt": "2026-12-21T00:24:31.955+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 16,
-    "total": 16,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T15:54:23.143Z",
+    "updatedAt": "2026-12-20T16:24:30.613Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -332,8 +332,8 @@
     "totals": {
       "events": 187,
       "confirmed": 79,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -527,16 +527,8 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T23:54:25.140+08:00",
+    "updatedAt": "2026-12-21T00:24:31.955+08:00",
     "top": [
-      {
-        "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
-        "score": 92,
-        "endsAt": "2026-12-21",
-        "claimUrl": null,
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-weekend-100m-glm54-20261219"
-      },
       {
         "title": "智谱 ZCode 周末送1亿 GLM-5.4 Token（12月20日00:00第二批）",
         "score": 92,
@@ -568,16 +560,24 @@
         "claimUrl": "https://cloud.tencent.com/act/pro/datamigration",
         "provider": "腾讯云",
         "stableId": "free-radar-20261208-tencent-openclaw-qclaw"
+      },
+      {
+        "title": "阿里云双十二：新用户超 7000 万免费 Token + 160+ 云产品 0 元试用",
+        "score": 88,
+        "endsAt": "2026-12-30",
+        "claimUrl": null,
+        "provider": "阿里云",
+        "stableId": "1197"
       }
     ],
     "totals": {
       "offers": 2839,
-      "active": 808,
+      "active": 788,
       "verified": 51,
       "unverified": 1576,
       "expired": 300,
       "queue": 513,
-      "expiredExcluded": 1
+      "expiredExcluded": 21
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -3423,6 +3423,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T15:54:23.143Z"
+    "freshestAt": "2026-12-20T16:24:30.613Z"
   }
 }
