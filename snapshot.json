@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T15:25:05+08:00",
+  "generatedAt": "2026-12-20T15:55:32+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T07:24:26.458Z"
+      "exportedAt": "2026-12-20T07:54:53.133Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-20T07:24:26.970Z"
+      "exportedAt": "2026-12-20T07:55:06.315Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T15:24:28.307+08:00"
+      "exportedAt": "2026-12-20T15:55:12.531+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 9,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T07:24:26.458Z",
+    "updatedAt": "2026-12-20T07:54:53.133Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -525,7 +525,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T15:24:28.307+08:00",
+    "updatedAt": "2026-12-20T15:55:12.531+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -569,10 +569,10 @@
       }
     ],
     "totals": {
-      "offers": 2772,
+      "offers": 2781,
       "active": 786,
       "verified": 51,
-      "unverified": 1538,
+      "unverified": 1545,
       "expired": 296,
       "queue": 513,
       "expiredExcluded": 1
@@ -1174,6 +1174,7 @@
       "arena-api-25-suspected-20261219",
       "arena-gpt63-astra-direct-20261221",
       "arena-gpt63-astra-direct-20261222",
+      "arena-gpt63-astra-direct-72h",
       "arena-gpt63-astra-direct-free-20261219",
       "arena-gpt63-astra-free-20261221",
       "articul8-bivia-1b-20261205",
@@ -1533,6 +1534,7 @@
       "elicit-basic-mian-fei-dang-ai-wen-xian-elicit-basic-dang-0-mei",
       "embedding-studio-10usd-credit-20261215",
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
+      "emluma-pro-lifetime-ios-free",
       "enhanced-radar-1000-api-credits-20261214",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
       "enzonic-50g-20261217",
@@ -2003,6 +2005,7 @@
       "heyweb-first-1000-free-12mo-20261219",
       "hibido-pro-ios-free-20261209",
       "hidencloud-free-server-202612",
+      "hive-20usd-starter-credits",
       "hive-early-access-free-20261220",
       "hoonify-10usd-glm53",
       "hoonify-signup-10-usd-glm53-2026-12",
@@ -2081,6 +2084,7 @@
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
       "inferway-daily-2m-20261220",
       "inferway-free-2m-tokens-daily-20261219",
+      "inferway-free-daily-tokens",
       "inferx-deepseek-v41-flash-free-20261210",
       "inferx-deepseek-v41-flash-zero-20261210",
       "infinall-fable-5-2-1000-credits-20261206",
@@ -2485,6 +2489,7 @@
       "nebius-builder-credits-20261215",
       "nebius-builder-free-credits",
       "nebius-builder-free-credits-20261215",
+      "nebius-builder-program-credits",
       "nebius-builder-program-credits-2026-12",
       "nebius-builder-program-free-credits-2026-12",
       "neoheberg-free-vps-restock-20261217",
@@ -2662,6 +2667,7 @@
       "qoder-research-20k-20261205",
       "qoder-research-20k-20261210",
       "qoder-research-plan",
+      "qoder-research-program-20000",
       "qoder-research-support-20000-points-2026-12",
       "qoder-ultimate-daily-free-20261216",
       "qoder-ultimate-free-20261221",
@@ -3041,6 +3047,7 @@
       "tong-yi-ting-wu-90-tian-shi-ji-lu-48-xiao-shi-48-xiao-shi",
       "tong-yi-wan-xiang-a-li-yun-bai-lian-yue-50-zhang-50-zhang",
       "toolstone-ssd-agent-se-free-1yr-20261210",
+      "tothost-flappy-santa-20261220",
       "tothost-vps-trial",
       "tpsrouter-flopbay-6usd-20261212",
       "trae-agent-team-free-2026-12",
@@ -3219,6 +3226,7 @@
       "wisecleaner-magic-recovery-key-20261209",
       "wisecleaner-moviejack-2026-12-13",
       "wisecleaner-videoproc-20261221",
+      "wisecleaner-videoproc-ai-20261219",
       "wisecleaner-videoproc-ai-20261221",
       "wisecleaner-xenarmor-2026-12-10",
       "wisecleaner-xmas-aomei-backupper-20261216",
@@ -3308,6 +3316,7 @@
       "zai-glm-coding-plan-trial-round3-20261215",
       "zai-glm-trial-card-round3",
       "zapier-mcp-free",
+      "zcode-100m-glm54-weekend-20261218",
       "zcode-glm54-100m",
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-20261213-batch2",
@@ -3354,6 +3363,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T07:24:26.458Z"
+    "freshestAt": "2026-12-20T07:54:53.133Z"
   }
 }
