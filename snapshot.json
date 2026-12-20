@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T07:25:04+08:00",
+  "generatedAt": "2026-12-21T07:55:10+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T23:24:27.302Z"
+      "exportedAt": "2026-12-20T23:54:31.453Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-20T23:24:26.501Z"
+      "exportedAt": "2026-12-20T23:54:31.947Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T07:24:28.778+08:00"
+      "exportedAt": "2026-12-21T07:54:33.430+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 17,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T23:24:27.302Z",
+    "updatedAt": "2026-12-20T23:54:31.453Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 229,
+      "platforms": 230,
       "scored": 25,
       "purchasable": 4,
-      "pending": 282
+      "pending": 283
     },
     "allIds": [
       "api-108-186-180-92",
@@ -107,6 +107,7 @@
       "api-buytoken",
       "api-buzz",
       "api-bytecat",
+      "api-cc-api",
       "api-ccgo",
       "api-ccsub",
       "api-cctq",
@@ -530,7 +531,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T07:24:28.778+08:00",
+    "updatedAt": "2026-12-21T07:54:33.430+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送1亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -574,13 +575,13 @@
       }
     ],
     "totals": {
-      "offers": 2859,
-      "active": 791,
+      "offers": 2876,
+      "active": 799,
       "verified": 51,
-      "unverified": 1591,
+      "unverified": 1599,
       "expired": 306,
       "queue": 513,
-      "expiredExcluded": 16
+      "expiredExcluded": 17
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -985,6 +986,23 @@
       "2960",
       "2961",
       "2962",
+      "2981",
+      "2982",
+      "2983",
+      "2984",
+      "2985",
+      "2986",
+      "2987",
+      "2988",
+      "2989",
+      "2990",
+      "2991",
+      "2992",
+      "2993",
+      "2994",
+      "2995",
+      "2996",
+      "2997",
       "334",
       "348",
       "352",
@@ -3446,6 +3464,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T23:24:27.302Z"
+    "freshestAt": "2026-12-20T23:54:31.453Z"
   }
 }
