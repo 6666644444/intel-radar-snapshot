@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T13:24:55+08:00",
+  "generatedAt": "2026-12-20T13:55:04+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T05:24:27.050Z"
+      "exportedAt": "2026-12-20T05:54:32.177Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-20T05:24:27.544Z"
+      "exportedAt": "2026-12-20T05:54:30.996Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T13:24:29.637+08:00"
+      "exportedAt": "2026-12-20T13:54:33.077+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 19,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T05:24:27.050Z",
+    "updatedAt": "2026-12-20T05:54:32.177Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -524,7 +524,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T13:24:29.637+08:00",
+    "updatedAt": "2026-12-20T13:54:33.077+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -568,10 +568,10 @@
       }
     ],
     "totals": {
-      "offers": 2753,
+      "offers": 2772,
       "active": 786,
       "verified": 51,
-      "unverified": 1522,
+      "unverified": 1538,
       "expired": 296,
       "queue": 513,
       "expiredExcluded": 1
@@ -942,6 +942,25 @@
       "2866",
       "2867",
       "2868",
+      "2875",
+      "2876",
+      "2877",
+      "2878",
+      "2879",
+      "2880",
+      "2881",
+      "2882",
+      "2883",
+      "2884",
+      "2885",
+      "2886",
+      "2887",
+      "2888",
+      "2889",
+      "2890",
+      "2891",
+      "2892",
+      "2893",
       "334",
       "348",
       "352",
@@ -3334,6 +3353,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T05:24:27.050Z"
+    "freshestAt": "2026-12-20T05:54:32.177Z"
   }
 }
