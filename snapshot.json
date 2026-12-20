@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T09:26:52+08:00",
+  "generatedAt": "2026-12-20T09:58:12+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T01:25:00.084Z"
+      "exportedAt": "2026-12-20T01:56:09.535Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T09:25:01.730+08:00"
+      "exportedAt": "2026-12-20T09:57:53.709+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T01:25:00.084Z",
+    "updatedAt": "2026-12-20T01:56:09.535Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -519,7 +519,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T09:25:01.730+08:00",
+    "updatedAt": "2026-12-20T09:57:53.709+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -554,19 +554,19 @@
         "stableId": "zcode-glm54-100m-20261218"
       },
       {
-        "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日第二批）",
+        "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
         "score": 88,
-        "endsAt": "2026-12-21T09:00:00+08:00",
-        "claimUrl": null,
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-weekend-100m-glm54-20261218"
+        "endsAt": "2026-12-24",
+        "claimUrl": "https://cloud.tencent.com/act/pro/datamigration",
+        "provider": "腾讯云",
+        "stableId": "free-radar-20261208-tencent-openclaw-qclaw"
       }
     ],
     "totals": {
-      "offers": 2731,
-      "active": 773,
+      "offers": 2742,
+      "active": 780,
       "verified": 51,
-      "unverified": 1513,
+      "unverified": 1517,
       "expired": 296,
       "queue": 509,
       "expiredExcluded": 1
@@ -908,7 +908,6 @@
       "2755",
       "2756",
       "2757",
-      "2758",
       "2759",
       "276",
       "2760",
@@ -932,6 +931,7 @@
       "2821",
       "2822",
       "2823",
+      "2853",
       "334",
       "348",
       "352",
@@ -1087,6 +1087,7 @@
       "antares-vocal-reverb-free-license-202612",
       "antdigital-maas-1000-credit",
       "antdigital-maas-1000-credit-202612",
+      "antdigital-maas-free-1000-credit",
       "antdigital-maas-new-user-credits-20261218",
       "antdigital-maas-newuser-1000credit",
       "ante-gong-ju-ben-shen-bu-she-e-du",
@@ -1121,6 +1122,7 @@
       "apimoor-30usd-20261218",
       "apimoor-30usd-hk-server-20261219",
       "apimoor-30usd-hk-server-20261221",
+      "apimoor-30usd-reply-20261221",
       "apimoor-30usd-server-draw-20261221",
       "apimoor-30usd-trial-20261218",
       "apimoor-30usd-trial-vps-draw-dec2026",
@@ -1141,6 +1143,7 @@
       "arena-ai-50-starter",
       "arena-api-25-suspected-20261219",
       "arena-gpt63-astra-direct-20261221",
+      "arena-gpt63-astra-direct-20261222",
       "arena-gpt63-astra-direct-free-20261219",
       "arena-gpt63-astra-free-20261221",
       "articul8-bivia-1b-20261205",
@@ -1509,6 +1512,7 @@
       "enzonic-proxy-free-50gb-2026-12",
       "enzonic-vpn-free-100gb-20261219",
       "epic-1000xresist-20261220",
+      "epic-1000xresist-free-20261220",
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
       "epic-dark-meadow-mobile-20261224",
@@ -1944,6 +1948,7 @@
       "growspot-lifetime-plus-solstice-20261221",
       "grtsoft-audio-silence-cutter-zhong-shen-12-yue",
       "guangdian-50gb-12months-20261219",
+      "guangdian-50gb-12months-20261231",
       "guo-jia-chao-suan-hu-lian-wang-ling-1-ci-glm-5-3",
       "guo-jia-fan-zha-zhong-xin-ai-nei-rong-jian-ding-wan-quan-mei-10",
       "hai-luo-ai-hailuo-hai-luo-ai",
@@ -2030,6 +2035,7 @@
       "imagefree-zimage-turbo",
       "impulse-ai-free-tier-20261218",
       "inception-100m-tokens-ends-20261228",
+      "inception-100m-tokens-shutdown-20261228",
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
       "inception-mercury-100m-20261207",
       "inception-mercury-100m-tokens-20261228",
@@ -2078,6 +2084,7 @@
       "ios-docport-free-2026-12-14",
       "ios-docport-free-20261214",
       "ios-expire-free-20261216",
+      "ios-facetone-lifetime-free-20261220",
       "ios-file-explorer-player-pro-free-2026-12-12",
       "ios-file-explorer-player-pro-free-20261210",
       "ios-file-explorer-player-pro-free-20261212",
@@ -2504,6 +2511,7 @@
       "openrouter-glm53-free-2026-12",
       "openrouter-glm53-free-20261214",
       "openrouter-intellect-4-free-20261219",
+      "openrouter-intellect4-free-20261219",
       "opper-kolibri-free",
       "oppo-xiao-bu-zhu-shou-wang-ye-ban-deng-lu-oppo-yi-jia-realme",
       "opusclip-dang-60-fen-zhong-shi-pin-chu-li-60-fen-zhong",
@@ -3043,6 +3051,7 @@
       "ucloud-astraflow-newuser-25-20261212",
       "udio-dang-10-ji-fen-yong-wan-hou-ke-10-ji-fen",
       "ultralytics-free-25usd-20261219",
+      "ultralytics-free-5-25-credit",
       "ultralytics-free-5-25usd-gpu-credit",
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
       "ulzix-deepseek-v4-1-flash-free-unlimited-20261206",
@@ -3174,6 +3183,7 @@
       "wisecleaner-magic-recovery-key-20261209",
       "wisecleaner-moviejack-2026-12-13",
       "wisecleaner-videoproc-20261221",
+      "wisecleaner-videoproc-ai-20261221",
       "wisecleaner-xenarmor-2026-12-10",
       "wisecleaner-xmas-aomei-backupper-20261216",
       "wisecleaner-xmas-magic-recovery-20261208",
@@ -3181,6 +3191,7 @@
       "wonderfox-christmas-1year-20261219",
       "wonderfox-christmas-2026",
       "wonderfox-christmas-2026-5apps",
+      "wonderfox-christmas-2026-giveaway",
       "wonderfox-christmas-2026-licenses",
       "wonderfox-christmas-5-licenses-20261218",
       "wonderfox-christmas-giveaway-2026",
@@ -3307,6 +3318,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T01:25:00.084Z"
+    "freshestAt": "2026-12-20T01:56:09.535Z"
   }
 }
