@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T17:25:07+08:00",
+  "generatedAt": "2026-12-20T17:54:43+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T09:24:38.231Z"
+      "exportedAt": "2026-12-20T09:54:27.954Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-20T17:25:00.087+08:00"
+      "exportedAt": "2026-12-20T17:54:29.151+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 15,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T09:24:38.231Z",
+    "updatedAt": "2026-12-20T09:54:27.954Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -330,7 +330,7 @@
       }
     ],
     "totals": {
-      "events": 185,
+      "events": 186,
       "confirmed": 79,
       "pending": null,
       "products": null
@@ -428,6 +428,7 @@
       "189",
       "190",
       "191",
+      "192",
       "23",
       "28",
       "29",
@@ -525,7 +526,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-20T17:25:00.087+08:00",
+    "updatedAt": "2026-12-20T17:54:29.151+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -569,10 +570,10 @@
       }
     ],
     "totals": {
-      "offers": 2781,
-      "active": 786,
+      "offers": 2796,
+      "active": 785,
       "verified": 51,
-      "unverified": 1545,
+      "unverified": 1557,
       "expired": 296,
       "queue": 513,
       "expiredExcluded": 1
@@ -1027,6 +1028,7 @@
       "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
       "agentbarn-10-usd-free-credits-20261206",
+      "agentphone-5-20261220",
       "agentphone-5usd-20261219",
       "agentphone-signup-5usd-20261219",
       "agentrouter-175-signup-20261209",
@@ -1115,6 +1117,7 @@
       "antares-vocal-reverb-free",
       "antares-vocal-reverb-free-20261213",
       "antares-vocal-reverb-free-license-202612",
+      "antdigital-dtmaas-20261219",
       "antdigital-maas-1000-credit",
       "antdigital-maas-1000-credit-202612",
       "antdigital-maas-free-1000-credit",
@@ -1149,6 +1152,7 @@
       "apart-adaption-500-credits-20261207",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "apimoor-1212-reply-30-trial-vps-draw-2026",
+      "apimoor-30-20261221",
       "apimoor-30usd-20261218",
       "apimoor-30usd-hk-server-20261219",
       "apimoor-30usd-hk-server-20261221",
@@ -1359,6 +1363,7 @@
       "claude-duet-weekly-500-20270108",
       "claude-for-open-source",
       "claude-for-open-source-fu-he-tiao-jian-claude-for-open-source",
+      "claude-for-oss-20261220",
       "claude-for-oss-6m-ultra-20261206",
       "claude-for-startups-20261205",
       "claude-free-full-usage-reset-20261210",
@@ -1545,6 +1550,7 @@
       "enzonic-proxy-free-50gb-2026-12",
       "enzonic-vpn-free-100gb-20261219",
       "epic-1000xresist-20261220",
+      "epic-1000xresist-20261221",
       "epic-1000xresist-free-20261220",
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
@@ -2070,6 +2076,7 @@
       "iflytek-spark-10b-20261205",
       "imagefree-zimage-turbo",
       "impulse-ai-free-tier-20261218",
+      "inception-100m-20261228",
       "inception-100m-tokens-20261228",
       "inception-100m-tokens-ends-20261228",
       "inception-100m-tokens-shutdown-20261228",
@@ -2161,6 +2168,7 @@
       "ios-isometry-free-20261218",
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
+      "ios-keepr-20261220",
       "ios-kidmint-free-20261213",
       "ios-laras123-unlock-free-20261220",
       "ios-little-compass-growth-2026-12-11",
@@ -2221,6 +2229,7 @@
       "ios-taplist-free-20261213",
       "ios-termini-ssh-iap-free-20261216",
       "ios-text-bubble-lifetime-2026-12-11",
+      "ios-thinksync-20261220",
       "ios-tidium-lifetime-free-20261215",
       "ios-timer4-lifetime-20261217",
       "ios-timer4-lifetime-free-2026-12-16",
@@ -2284,6 +2293,7 @@
       "keyruo-linuxdo-100-credits-lottery-2026-12-18",
       "keyruo-signup-100-compensation-1000-202612",
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
+      "kilo-solar-mini-20261221",
       "kilo-solar-mini-45-free-20261221",
       "kimi-for-science",
       "kimi-for-science-20000-api-20261208",
@@ -2377,6 +2387,7 @@
       "maritaca-ai-s5-free-xian-shi-mian-fei-maritaca-ai-s5-free-xian",
       "marscode-zi-jie-marscode-2025-nian",
       "maxlayer-100-20261208",
+      "maxlayer-100-credits-20261220",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "meituan-longcat-26-flash-daily-5m-20261219",
@@ -2483,6 +2494,7 @@
       "nebius-builder-125-credits-20261215",
       "nebius-builder-125usd-20261215",
       "nebius-builder-20261215",
+      "nebius-builder-20261220",
       "nebius-builder-credits",
       "nebius-builder-credits-2026-12",
       "nebius-builder-credits-202612",
@@ -2797,6 +2809,7 @@
       "sensenova-token-plan-free-20261213",
       "sensenova-token-plan-free-beta",
       "sensetime-raccoon-10000-points-20261219",
+      "sensetime-raccoon-20261220",
       "sensetime-raccoon-9000",
       "sensetime-raccoon-9000-202612",
       "sensetime-raccoon-9000-20261210",
@@ -3048,8 +3061,10 @@
       "tong-yi-wan-xiang-a-li-yun-bai-lian-yue-50-zhang-50-zhang",
       "toolstone-ssd-agent-se-free-1yr-20261210",
       "tothost-flappy-santa-20261220",
+      "tothost-santa-20270101",
       "tothost-vps-trial",
       "tpsrouter-flopbay-6usd-20261212",
+      "trae-agent-team-20261220",
       "trae-agent-team-free-2026-12",
       "trae-agent-team-free-20261220",
       "trae-agent-team-member-free-2026-12-20",
@@ -3232,6 +3247,7 @@
       "wisecleaner-xmas-aomei-backupper-20261216",
       "wisecleaner-xmas-magic-recovery-20261208",
       "wispr-flow-mian-fei-ban-yu-yin-ting-wispr-flow-ban",
+      "wonderfox-20261227",
       "wonderfox-christmas-1year-20261219",
       "wonderfox-christmas-2026",
       "wonderfox-christmas-2026-5apps",
@@ -3363,6 +3379,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T09:24:38.231Z"
+    "freshestAt": "2026-12-20T09:54:27.954Z"
   }
 }
