@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T05:55:13+08:00",
+  "generatedAt": "2026-12-21T06:24:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-20T21:54:41.584Z"
+      "exportedAt": "2026-12-20T22:24:30.150Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-20T21:54:42.055Z"
+      "exportedAt": "2026-12-20T22:24:30.892Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T05:54:43.024+08:00"
+      "exportedAt": "2026-12-21T06:24:32.489+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 1,
-    "free": 7,
-    "total": 8,
+    "reset": 0,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-20T21:54:41.584Z",
+    "updatedAt": "2026-12-20T22:24:30.150Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -530,7 +530,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T05:54:43.024+08:00",
+    "updatedAt": "2026-12-21T06:24:32.489+08:00",
     "top": [
       {
         "title": "智谱 ZCode 周末送1亿 GLM-5.4 Token（12月20日00:00第二批）",
@@ -3446,6 +3446,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-20T21:54:41.584Z"
+    "freshestAt": "2026-12-20T22:24:30.150Z"
   }
 }
