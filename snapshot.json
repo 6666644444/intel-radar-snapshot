@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T05:25:16+08:00",
+  "generatedAt": "2026-12-22T05:57:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T21:24:29.409Z"
+      "exportedAt": "2026-12-21T21:55:30.748Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-21T21:24:28.728Z"
+      "exportedAt": "2026-12-21T21:55:30.128Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-22T05:24:30.850+08:00"
+      "exportedAt": "2026-12-22T05:55:32.513+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 1,
-    "free": 0,
-    "total": 1,
+    "reset": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T21:24:29.409Z",
+    "updatedAt": "2026-12-21T21:55:30.748Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -536,7 +536,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-22T05:24:30.850+08:00",
+    "updatedAt": "2026-12-22T05:55:32.513+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -580,10 +580,10 @@
       }
     ],
     "totals": {
-      "offers": 2986,
-      "active": 819,
+      "offers": 2997,
+      "active": 823,
       "verified": 51,
-      "unverified": 1663,
+      "unverified": 1670,
       "expired": 340,
       "queue": 513,
       "expiredExcluded": 12
@@ -1310,6 +1310,7 @@
       "ashampoo-renamer-20261217",
       "ashampoo-sharpen-5-lifetime-free-20261208",
       "ashampoo-undeleter-free-2026-12",
+      "ashampoo-uninstaller-16-free-20261219",
       "assemblyai-yu-yin-zhuan-xie-mian-fei-ceng-assemblyai-yu-yin",
       "asus-google-ai-pro-script",
       "ateve-free-2000-requests-20261217",
@@ -1483,6 +1484,7 @@
       "claude-guest-pass-7day-pro-2026-12",
       "claude-guest-pass-7day-pro-2026-12-15",
       "claude-guest-pass-7day-pro-20261221",
+      "claude-holiday-double-usage-20261221",
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
@@ -2092,6 +2094,7 @@
       "grammarly-mian-fei-dang-ying-wen-xie-zuo-grammarly-dang-100-ci",
       "gratisvps-2-he-2g-vps-yong-yi-nian-1-nian",
       "greptile-starter-mian-fei-dang-mei-yue-50-greptile-starter-dang",
+      "grok-bot-referral-14day-premium-20261221",
       "grok-build-hobby",
       "grok-campus-leads-1yr-ultra-20261210",
       "grok-campus-leads-2027-spring",
@@ -2133,6 +2136,7 @@
       "heyweb-first-1000-free-12mo-20261219",
       "hibido-pro-ios-free-20261209",
       "hidencloud-free-server-202612",
+      "higgsfield-signup-10-credits-20261221",
       "hive-20usd-starter-credits",
       "hive-early-access-free-20261220",
       "hoonify-10usd-glm53",
@@ -2172,6 +2176,7 @@
       "huawei-deveco-code-deepseek-free",
       "huawei-deveco-code-free-deepseek-2026-12",
       "huawei-deveco-free-models-20261214",
+      "hubspot-chatgpt-business-bundle-20261221",
       "hugging-face-inference-providers-zhang-hao-zi-dong-huo-de-0-10",
       "hugging-face-zerogpu-mian-fei-zhang-hao-mei-hugging-face",
       "huggingchat-hugging-face-guan-fang-mian-fei-liao-huggingchat",
@@ -2312,6 +2317,7 @@
       "ios-little-compass-growth-2026-12-11",
       "ios-lost-fountain-free-20261221",
       "ios-mactrip-free-20261220",
+      "ios-markdown-master-free-20261220",
       "ios-math-solver-pro-free-20261215",
       "ios-medicinetimes-pro-20261219",
       "ios-minpick-free-20261214",
@@ -2353,6 +2359,7 @@
       "ios-sheep-emojis-free-20261218",
       "ios-simplchores-free-20261212",
       "ios-simplify-square-root-free-20261219",
+      "ios-situationmonitor-analyst-free-20261221",
       "ios-slideshow-frames-premium-free-20261215",
       "ios-slotted-workout-planner-2026-12-11",
       "ios-smart-closet-free-20261213",
@@ -2747,6 +2754,7 @@
       "outsystems-aws-cert-exam-draw-20261213",
       "overhead-ios-free-20261221",
       "ovhcloud-ai-endpoints-mian-zhu-ce-ni-ming-ovhcloud-ai-endpoints",
+      "oya-signup-github-10usd-credits-20261221",
       "packet-ai-token-factory-free",
       "packet-ai-token-factory-free-2026-12",
       "packet-ai-token-factory-free-2026-12-16",
@@ -2762,6 +2770,7 @@
       "pause-premium-free-december-20261206",
       "pdf-office-student-free-1yr",
       "pdfco-10000-trial-credits-no-card",
+      "pdfolio-light-12month-giveaway-20261220",
       "peek-calendar-ios-free-20261209",
       "perch-ai-starter-20k-pt-2026-12-11",
       "perch-deepseek-v41-flash-free-20261221",
@@ -3314,6 +3323,7 @@
       "unisound-u-plan-free-weekly-2500",
       "unisound-u2-decision-free",
       "unisound-uplan-weekly",
+      "unklip-api-25-signup-credits-20261221",
       "unreal-speech-mian-fei-dang-wen-ben-zhuan-unreal-speech-dang-25",
       "unstructured-10000-pages-free",
       "unstructured-wen-dang-jie-xi-api-mian-fei-unstructured-wen-dang",
@@ -3399,6 +3409,7 @@
       "wechat-miniprogram-growth-10b-tokens",
       "wechat-miniprogram-growth-ai-pack-20261213",
       "wechat-miniprogram-growth-plan-2",
+      "weeny-cloud-free-hosting-waitlist-20261221",
       "wei-ruan-copilot-dang-15-ge-boosts-yong-yu-sheng-cheng-24-xiao",
       "wei-xin-xiao-cheng-xu-cheng-zhang-ji-cheng-gong-bao-ming-xiao",
       "wen-xin-kuai-ma-comate-ge-ren-kai-fa-zhe-biao-zhun-ban",
@@ -3579,6 +3590,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T21:24:29.409Z"
+    "freshestAt": "2026-12-21T21:55:30.748Z"
   }
 }
