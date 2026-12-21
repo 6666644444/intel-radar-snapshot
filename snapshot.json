@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T08:54:48+08:00",
+  "generatedAt": "2026-12-21T09:25:05+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T00:54:25.550Z"
+      "exportedAt": "2026-12-21T01:24:40.173Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-21T00:54:26.113Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T08:54:27.664+08:00"
+      "exportedAt": "2026-12-21T09:24:58.877+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T00:54:25.550Z",
+    "updatedAt": "2026-12-21T01:24:40.173Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -334,8 +334,8 @@
     "totals": {
       "events": 189,
       "confirmed": 80,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -531,32 +531,8 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T08:54:27.664+08:00",
+    "updatedAt": "2026-12-21T09:24:58.877+08:00",
     "top": [
-      {
-        "title": "智谱 ZCode 周末送1亿 GLM-5.4 Token（12月20日00:00第二批）",
-        "score": 92,
-        "endsAt": "2026-12-21T09:00:00+08:00",
-        "claimUrl": null,
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-weekend-100m-glm54-20261220"
-      },
-      {
-        "title": "智谱ZCode周末送1亿GLM-5.4 Token第二批",
-        "score": 90,
-        "endsAt": "2026-12-21T09:00:00+08:00",
-        "claimUrl": null,
-        "provider": "智谱ZCode",
-        "stableId": "zcode-glm54-100m-20261218"
-      },
-      {
-        "title": "智谱 ZCode 周末送 1 亿 GLM-5.4 Token（第二批 12月20日 00:00）",
-        "score": 88,
-        "endsAt": "2026-12-21 09:00",
-        "claimUrl": "https://zcode.z.ai/",
-        "provider": "智谱 ZCode",
-        "stableId": "2755"
-      },
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
         "score": 88,
@@ -572,16 +548,40 @@
         "claimUrl": null,
         "provider": "阿里云",
         "stableId": "1197"
+      },
+      {
+        "title": "阿里云双十二：新用户超7000万免费Token + 176款产品免费试用",
+        "score": 88,
+        "endsAt": "2026-12-30 24:00",
+        "claimUrl": "https://free.aliyun.com/product/ai",
+        "provider": "阿里云",
+        "stableId": "aliyun-double12-free-tokens-20261230"
+      },
+      {
+        "title": "腾讯云 CloudBase：10亿 Tokens + 10万张图片生成，6个月有效",
+        "score": 88,
+        "endsAt": "2026-12-31",
+        "claimUrl": "https://bricksub.com/en/guides/free-ai-api-credits/",
+        "provider": "腾讯云 CloudBase",
+        "stableId": "tencent-cloudbase-10b-tokens-20261207"
+      },
+      {
+        "title": "Fish Audio S3 Pro 免费版 s3-pro-free：旗舰 TTS 模型 $0 调用至 12 月 31 日",
+        "score": 88,
+        "endsAt": "2026-12-31T23:59:59+08:00",
+        "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
+        "provider": "Fish Audio",
+        "stableId": "fish-audio-s3-pro-free-20261231"
       }
     ],
     "totals": {
       "offers": 2876,
-      "active": 799,
+      "active": 795,
       "verified": 51,
       "unverified": 1599,
       "expired": 327,
       "queue": 513,
-      "expiredExcluded": 0
+      "expiredExcluded": 4
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -3464,6 +3464,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T00:54:25.550Z"
+    "freshestAt": "2026-12-21T01:24:40.173Z"
   }
 }
