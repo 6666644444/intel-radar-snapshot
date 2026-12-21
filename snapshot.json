@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T15:25:13+08:00",
+  "generatedAt": "2026-12-21T15:55:00+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T07:24:30.145Z"
+      "exportedAt": "2026-12-21T07:54:48.602Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-21T07:24:30.553Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T15:24:31.838+08:00"
+      "exportedAt": "2026-12-21T15:54:55.707+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T07:24:30.145Z",
+    "updatedAt": "2026-12-21T07:54:48.602Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -334,8 +334,8 @@
     "totals": {
       "events": 190,
       "confirmed": 81,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -532,7 +532,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T15:24:31.838+08:00",
+    "updatedAt": "2026-12-21T15:54:55.707+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -576,10 +576,10 @@
       }
     ],
     "totals": {
-      "offers": 2912,
-      "active": 814,
+      "offers": 2926,
+      "active": 818,
       "verified": 51,
-      "unverified": 1611,
+      "unverified": 1621,
       "expired": 334,
       "queue": 513,
       "expiredExcluded": 2
@@ -1360,6 +1360,7 @@
       "bing-tu-xiang-chuang-zuo-guan-fang-bang-zhu-ye-kou-jing-15-15-ci",
       "binzzz-10-usd-promo-20261207",
       "blaxel-200-free-credits-20261209",
+      "blink-mercurial-tones-free-20261225",
       "blink-mian-fei-dang-ai-quan-zhan-ying-blink-dang-0-mei-yuan",
       "blockrun-free-nemotron-no-key",
       "blueservers-she-hui-zhi-chi-ji-hua-tuan-1gb",
@@ -1466,6 +1467,7 @@
       "claude-usage-reset-2026-12-10",
       "claude-usage-reset-20261211",
       "claude-usage-reset-dec2026",
+      "clawifi-free-tier-20261221",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
       "cloady-free-tier-20261216",
@@ -1476,6 +1478,7 @@
       "cloudways-ai-agent-5day-free-20261202",
       "cmb-beijing-20yuan-yuecanyueyouqian-20261213",
       "cmb-digital-rmb-18-20261208",
+      "cmb-mastercard-debit-30-20261231",
       "coarena-daily-free-api-20261208",
       "coarena-free-api-daily-20261206",
       "codebuddy-teng-xun-codebuddy-500credits",
@@ -1971,10 +1974,12 @@
       "gcp-express-mode-gemini-90d-20261209",
       "ge-zhe-ppt-guan-fang-gong-gao-kou-jing-yong-jiu",
       "geeksforgeeks-build-with-codex-free-invite",
+      "geeksforgeeks-openai-chatgpt-plus-20261221",
       "gemini-app-free-wang-ye-app-shi-yong-shen-du-si-gemini",
       "gemini-cli-free",
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
       "gemini-decisions-api-free-tier-20261208",
+      "gemini-helium-ai-studio-free-20261221",
       "gemini-nano-banana-3-free-20261209",
       "gemini-pro-coursera-3months-20261231",
       "gemini-team-30day-trial-2026-12-10",
@@ -2192,6 +2197,7 @@
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
+      "iobit-malware-fighter-14-pro-free-20261221",
       "ios-adhd-reader-3rd-books-iap-free-20261216",
       "ios-agentaudit-pro-lifetime-free-20261218",
       "ios-agistly-pro-lifetime-free-20261215",
@@ -2210,6 +2216,7 @@
       "ios-cerevault-free-20261220",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
+      "ios-cogitus-unlock-all-free-20261220",
       "ios-consoles-free-20261219",
       "ios-cube-path-out-remove-ads-free-20261219",
       "ios-cut-for-stories-free-20261218",
@@ -2230,6 +2237,7 @@
       "ios-file-explorer-player-pro-free-20261212",
       "ios-flexstreak-free-2026-12-16",
       "ios-flexstreak-free-20261214",
+      "ios-flicit-1month-free-20261221",
       "ios-flight-focus-free-2026-12-12",
       "ios-food-handler-101-free-20261218",
       "ios-footprint-timeline-free-20261215",
@@ -2251,6 +2259,7 @@
       "ios-free-dec9-2026-batch",
       "ios-free-percentage-calculator-20261205",
       "ios-fyi-mileage-2026-12-15",
+      "ios-gemsake-fullscreen-free-20261221",
       "ios-ghost-town-treasure-free-20261221",
       "ios-glosa-iap-free-20261216",
       "ios-gnezdo-free-20261215",
@@ -2351,6 +2360,7 @@
       "ios-yingyu-danci-xiuxian-iap-free-20261215",
       "ios-yoktopix-free-20261213",
       "ios-yoktotext-free-20261214",
+      "ios-yuanbao-alarm-pro-lifetime-free-20261220",
       "ios-zhougong-jiemeng-free-20261208",
       "ios-zhougongjiemeng-free-cn-20261206",
       "ippeak-christmas-385-coupon-trial-20261216",
@@ -2373,6 +2383,7 @@
       "jina-ai-mei-ge-xin-api-key-song-1000-wan-tokens",
       "jina-ai-reader-embeddings-reranker-jina-ai",
       "jing-dong-yun-joycode-tuan-dui-ban-xian-joycode-tuan-dui-ban",
+      "julius-ai-daily-25-welcome-75-20261221",
       "juxing-api-001-20261212",
       "kaggle-notebooks-mian-fei-gpu-tpu-shi-zhang-kaggle-notebooks-30",
       "kamatera-100-trial-30d",
@@ -2457,6 +2468,7 @@
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
+      "liveterminal-free-year-20261221",
       "llamaparse-llamacloud-llamaparse-12-5-mei-yuan-llama",
       "llm-kiwi-free-tier-20261205",
       "llm7-kai-yuan-mian-fei-api-wang-guan-llm7-24-xiao-shi",
@@ -2719,6 +2731,7 @@
       "pirouter-gpt62-astra-free-20261215",
       "pitch-mian-fei-dang-ai-yan-shi-wen-pitch-dang",
       "pitchnet-1-0-free-open-source-20261210",
+      "pixai-credits-codes-20261221",
       "pixlr-ji-chu-zai-xian-xiu-tu-shi-yong-20-zhang",
       "pixverse-60-credits-zhi-hou-30-credits-60credits",
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
@@ -2799,6 +2812,7 @@
       "qwennote-biao-zhun-hui-yuan-yong-jiu-mian-qwennote-biao-zhun",
       "qwenwork-30d-vip-20261210",
       "qwenwork-desktop-30d",
+      "qwenwork-desktop-basic-1month-20261221",
       "qwenwork-ecommerce-1m-free-20261208",
       "ragflow-apache-2-0-kai-yuan-zi-tuo-guan-1gb",
       "railway-5-usd-monthly-credits-20261205",
@@ -3501,6 +3515,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T07:24:30.145Z"
+    "freshestAt": "2026-12-21T07:54:48.602Z"
   }
 }
