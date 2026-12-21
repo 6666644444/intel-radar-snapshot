@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T23:24:52+08:00",
+  "generatedAt": "2026-12-21T23:54:41+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T15:24:26.452Z"
+      "exportedAt": "2026-12-21T15:54:31.853Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-21T15:24:26.943Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T23:24:28.902+08:00"
+      "exportedAt": "2026-12-21T23:54:34.371+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 2,
+    "free": 11,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T15:24:26.452Z",
+    "updatedAt": "2026-12-21T15:54:31.853Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -65,7 +65,7 @@
     ],
     "totals": {
       "platforms": 230,
-      "scored": 29,
+      "scored": 25,
       "purchasable": 4,
       "pending": 293
     },
@@ -332,10 +332,10 @@
       }
     ],
     "totals": {
-      "events": 191,
+      "events": 193,
       "confirmed": 81,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -436,6 +436,8 @@
       "195",
       "196",
       "197",
+      "198",
+      "199",
       "23",
       "28",
       "29",
@@ -533,7 +535,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T23:24:28.902+08:00",
+    "updatedAt": "2026-12-21T23:54:34.371+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -577,10 +579,10 @@
       }
     ],
     "totals": {
-      "offers": 2949,
-      "active": 817,
+      "offers": 2960,
+      "active": 813,
       "verified": 51,
-      "unverified": 1643,
+      "unverified": 1653,
       "expired": 337,
       "queue": 513,
       "expiredExcluded": 1
@@ -1056,6 +1058,7 @@
       "3060",
       "3061",
       "3062",
+      "3071",
       "334",
       "348",
       "352",
@@ -1375,6 +1378,7 @@
       "bing-image-creator-xian-geng-ming-image-creator-bing-image",
       "bing-tu-xiang-chuang-zuo-guan-fang-bang-zhu-ye-kou-jing-15-15-ci",
       "binzzz-10-usd-promo-20261207",
+      "bitdefender-premium-90day-holiday",
       "blaxel-200-free-credits-20261209",
       "blink-mercurial-tones-free-20261225",
       "blink-mian-fei-dang-ai-quan-zhan-ying-blink-dang-0-mei-yuan",
@@ -2182,6 +2186,7 @@
       "icoffeeman-free-20261213",
       "ideogram-dang-mei-zhou-10-ge-man-su-ji-10-ci",
       "ideogram-free-ban-mei-zhou-yue-10-dian-man-su-40-zhang",
+      "idyoma-lifetime-premium-ios-20261221",
       "ifind-data-recovery-free-20261212",
       "iflytek-10b-tokens-20261206",
       "iflytek-spark-10b-20261205",
@@ -2424,6 +2429,7 @@
       "kilo-code-mian-fei-mo-xing-auto-free-kilo-code-mo-xing",
       "kilo-solar-mini-20261221",
       "kilo-solar-mini-45-free-2026-12-21",
+      "kilo-solar-mini-45-free-202612",
       "kilo-solar-mini-45-free-20261221",
       "kilo-solar-mini45-free-20261221",
       "kimi-for-science",
@@ -2487,6 +2493,7 @@
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
       "liveterminal-free-year-20261221",
+      "liveterminal-free-year-20261231",
       "llamaparse-llamacloud-llamaparse-12-5-mei-yuan-llama",
       "llm-kiwi-free-tier-20261205",
       "llm7-kai-yuan-mian-fei-api-wang-guan-llm7-24-xiao-shi",
@@ -2575,6 +2582,7 @@
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "mobileclaw-25m-tokens-20261209",
+      "modal-starter-30-monthly",
       "modal-starter-ji-hua-30-suan-li-e",
       "modal-starter-yue-du-mian-fei-suan-li-modal-starter",
       "modelbest-100-20261217",
@@ -2683,6 +2691,7 @@
       "openai-chatgpt-team-wang-ye-duan-yi-ge-yue-gpt",
       "openai-codex-da-xue-sheng-ji-hua-mei-openai-codex-da-xue-sheng",
       "openai-codex-for-open-source-2026-12",
+      "openai-codex-for-oss-6month-pro",
       "openai-codex-xue-sheng-fu-li-ling-100-2500credits",
       "openai-oss-maintainer-pro-20261208",
       "openai-targeted-offers-20261212",
@@ -2832,6 +2841,7 @@
       "qwen-work-30d-newuser-20261208",
       "qwennote-biao-zhun-hui-yuan-yong-jiu-mian-qwennote-biao-zhun",
       "qwenwork-30d-vip-20261210",
+      "qwenwork-desktop-1month-202612",
       "qwenwork-desktop-30d",
       "qwenwork-desktop-basic-1month-20261221",
       "qwenwork-ecommerce-1m-free-20261208",
@@ -2965,6 +2975,7 @@
       "sensetime-raccoon-9000-credits-minimax-m4",
       "sensetime-xiaohuanxiong-9000-credits-2026-12",
       "sensetime-xiaohuanxiong-9000-points-20261210",
+      "sensetime-xiaohuanxiong-newuser-points",
       "seqora-pro-free-1yr-students-oss",
       "serpapi-mian-fei-dang-sou-suo-yin-qing-serpapi-dang-250-ci",
       "serper-google-search-api-serper-2500-ci",
@@ -3019,6 +3030,7 @@
       "spoilalert-pro-ios-free-2026-12-05",
       "spoilalert-pro-ios-free-cn-20261206",
       "st-hosting-giveaway-10-vps-20261221",
+      "st-hosting-vps-giveaway-202612",
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
       "stackai-mian-fei-dang-tuo-zhuai-shi-ai-stackai-dang-500-ci",
       "stampthis-pro-lifetime-202612",
@@ -3524,6 +3536,7 @@
       "zhipu-autoclaw-xiaohongshu-1000-points-20261210",
       "zhipu-glm-coding-7day-2026-12-10",
       "zhipu-glm-coding-plan-trial-2000-20261213",
+      "zhipu-glm-coding-plan-trial-card",
       "zhipu-glm-coding-plan-trial-card-7d",
       "zhipu-zcode-newuser-5day-8m-daily-20261210",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
@@ -3539,6 +3552,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T15:24:26.452Z"
+    "freshestAt": "2026-12-21T15:54:31.853Z"
   }
 }
