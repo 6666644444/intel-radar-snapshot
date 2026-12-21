@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T21:24:50+08:00",
+  "generatedAt": "2026-12-21T21:54:41+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T13:24:26.469Z"
+      "exportedAt": "2026-12-21T13:54:23.783Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-21T13:24:27.014Z"
+      "exportedAt": "2026-12-21T13:54:22.808Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T21:24:28.913+08:00"
+      "exportedAt": "2026-12-21T21:54:25.361+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 8,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T13:24:26.469Z",
+    "updatedAt": "2026-12-21T13:54:23.783Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -332,7 +332,7 @@
       }
     ],
     "totals": {
-      "events": 190,
+      "events": 191,
       "confirmed": 81,
       "pending": 14,
       "products": 20
@@ -435,6 +435,7 @@
       "194",
       "195",
       "196",
+      "197",
       "23",
       "28",
       "29",
@@ -532,7 +533,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T21:24:28.913+08:00",
+    "updatedAt": "2026-12-21T21:54:25.361+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -576,10 +577,10 @@
       }
     ],
     "totals": {
-      "offers": 2941,
+      "offers": 2949,
       "active": 818,
       "verified": 51,
-      "unverified": 1635,
+      "unverified": 1643,
       "expired": 337,
       "queue": 513,
       "expiredExcluded": 0
@@ -2148,6 +2149,7 @@
       "huawei-codearts-checkin-202612",
       "huawei-codearts-checkin-20261231",
       "huawei-codearts-checkin-50-20261231",
+      "huawei-codearts-checkin-50-register-300",
       "huawei-codearts-checkin-50-register-300-2026-12-31",
       "huawei-codearts-credits",
       "huawei-codearts-daily-50-register-300-20261231",
@@ -2471,6 +2473,7 @@
       "lian-xiang-openai-lian-xiang-yu-zhuang-ji-bai-ling-100-gpt",
       "liblibai-li-bu-li-bu-deng-lu-hou-mei-ri-ke-20-ji-20-ji-fen",
       "lightcanvas-free-image-api-20261215",
+      "lightning-ai-free-cpu-studio-25-credits",
       "lightning-ai-mian-fei-gpu-studio-shi-zhang-lightning-ai-80-xiao",
       "lightvela-free-2months-20261212",
       "linen-ai-free-20261215",
@@ -2521,6 +2524,7 @@
       "maxlayer-100-credits-202612",
       "maxlayer-100-credits-20261220",
       "maxlayer-new-user-100-20261220",
+      "maxlayer-new-user-100-credits",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "meituan-longcat-26-flash-daily-5m-20261219",
@@ -2722,11 +2726,13 @@
       "panshiapi-30-test-202612",
       "parallel-ai-agent-wang-ye-sou-suo-yu-parallel",
       "pause-premium-december-free-2026-12-10",
+      "pause-premium-free-dec2026-ios",
       "pause-premium-free-december-20261206",
       "pdf-office-student-free-1yr",
       "pdfco-10000-trial-credits-no-card",
       "peek-calendar-ios-free-20261209",
       "perch-ai-starter-20k-pt-2026-12-11",
+      "perch-deepseek-v41-flash-free-20261221",
       "perplexity-free-api",
       "perplexity-orchestrator-flash-free-2026-12-15",
       "perplexity-orchestrator-flash-free-20261215",
@@ -2928,6 +2934,7 @@
       "scaledown-december-unlimited-free-2026",
       "scaledown-five-models-free-20261210",
       "scaledown-five-models-free-dec-2026",
+      "scaledown-five-models-free-dec2026",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
       "scango-ios-free-20261209",
       "scanpdf-pro-ios-free-20261205",
@@ -3126,6 +3133,7 @@
       "tencent-openclaw-free",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
+      "tencent-openclaw-free-server-20261224",
       "tencent-openclaw-server-20261224",
       "tencent-openclaw-server-free-2026-12",
       "tencent-openclaw-server-free-20261224",
@@ -3516,6 +3524,7 @@
       "zhipu-autoclaw-xiaohongshu-1000-points-20261210",
       "zhipu-glm-coding-7day-2026-12-10",
       "zhipu-glm-coding-plan-trial-2000-20261213",
+      "zhipu-glm-coding-plan-trial-card-7d",
       "zhipu-zcode-newuser-5day-8m-daily-20261210",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
       "zone-cf-free-domain-20261218",
@@ -3530,6 +3539,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T13:24:26.469Z"
+    "freshestAt": "2026-12-21T13:54:23.783Z"
   }
 }
