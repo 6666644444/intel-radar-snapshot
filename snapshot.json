@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T01:25:15+08:00",
+  "generatedAt": "2026-12-22T01:54:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T17:24:41.075Z"
+      "exportedAt": "2026-12-21T17:54:35.642Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-22T01:24:43.972+08:00"
+      "exportedAt": "2026-12-22T01:54:38.522+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T17:24:41.075Z",
+    "updatedAt": "2026-12-21T17:54:35.642Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -535,7 +535,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-22T01:24:43.972+08:00",
+    "updatedAt": "2026-12-22T01:54:38.522+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -579,10 +579,10 @@
       }
     ],
     "totals": {
-      "offers": 2960,
-      "active": 803,
+      "offers": 2971,
+      "active": 806,
       "verified": 51,
-      "unverified": 1653,
+      "unverified": 1662,
       "expired": 337,
       "queue": 513,
       "expiredExcluded": 11
@@ -1479,6 +1479,7 @@
       "claude-guest-pass-7day-pro",
       "claude-guest-pass-7day-pro-2026-12",
       "claude-guest-pass-7day-pro-2026-12-15",
+      "claude-guest-pass-7day-pro-20261221",
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
@@ -1666,6 +1667,7 @@
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
       "epic-dark-meadow-mobile-20261224",
+      "epic-demonic-mahjong-20261221",
       "epic-discord-nitro-1month-20270107",
       "epic-discord-nitro-2027-01-07",
       "epic-discord-nitro-20270107",
@@ -2009,6 +2011,7 @@
       "gforce-ob-ez-free-202612",
       "gforce-oberheim-ob-ez-free-20261216",
       "gigsky-visa-free-esim-20261208",
+      "gimespace-1d-lifetime-giveaway-20261223",
       "gitee-ai-mo-li-fang-zhou-serverless-api-mei-ri-100-ci-api-diao",
       "github-copilot-free",
       "github-copilot-student-200-credits-20261213",
@@ -2291,6 +2294,7 @@
       "ios-horizon-calendar-free",
       "ios-icoffeeman-pro-unlock-free-2026-12-13",
       "ios-icoffeeman-pro-unlock-free-20261214",
+      "ios-idyoma-lifetime-free-20261222",
       "ios-isometry-free-20261218",
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
@@ -2345,6 +2349,7 @@
       "ios-slotted-workout-planner-2026-12-11",
       "ios-smart-closet-free-20261213",
       "ios-sortn-free-20261213",
+      "ios-sparky-full-game-free-20261221",
       "ios-split-screen-browser-pro-free-20261213",
       "ios-squared-circle-tycoon-free-20261213",
       "ios-ssl-tls-2slots-free-20261215",
@@ -2489,9 +2494,11 @@
       "linuxdo-gpt-api-free-3rd-3307935",
       "linuxdo-gpt-free-pool-4000-20261207",
       "linuxdo-gpt-image-100-keys-20261208",
+      "linuxdo-gpt-image-key-20261221",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
+      "liveterminal-free-1year-2c4g-202612",
       "liveterminal-free-year-20261221",
       "liveterminal-free-year-20261231",
       "llamaparse-llamacloud-llamaparse-12-5-mei-yuan-llama",
@@ -2532,6 +2539,7 @@
       "maxlayer-100-credits-20261220",
       "maxlayer-new-user-100-20261220",
       "maxlayer-new-user-100-credits",
+      "maxlayer-new-user-100-credits-202612",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "meituan-longcat-26-flash-daily-5m-20261219",
@@ -2583,6 +2591,7 @@
       "mobile-cloud-moma-25m-tokens-20261205",
       "mobileclaw-25m-tokens-20261209",
       "modal-starter-30-monthly",
+      "modal-starter-30-monthly-credits",
       "modal-starter-ji-hua-30-suan-li-e",
       "modal-starter-yue-du-mian-fei-suan-li-modal-starter",
       "modelbest-100-20261217",
@@ -2691,6 +2700,7 @@
       "openai-chatgpt-team-wang-ye-duan-yi-ge-yue-gpt",
       "openai-codex-da-xue-sheng-ji-hua-mei-openai-codex-da-xue-sheng",
       "openai-codex-for-open-source-2026-12",
+      "openai-codex-for-oss-6mo-pro",
       "openai-codex-for-oss-6month-pro",
       "openai-codex-xue-sheng-fu-li-ling-100-2500credits",
       "openai-oss-maintainer-pro-20261208",
@@ -3537,6 +3547,7 @@
       "zhipu-glm-coding-7day-2026-12-10",
       "zhipu-glm-coding-plan-trial-2000-20261213",
       "zhipu-glm-coding-plan-trial-card",
+      "zhipu-glm-coding-plan-trial-card-20261221",
       "zhipu-glm-coding-plan-trial-card-7d",
       "zhipu-zcode-newuser-5day-8m-daily-20261210",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
@@ -3552,6 +3563,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T17:24:41.075Z"
+    "freshestAt": "2026-12-21T17:54:35.642Z"
   }
 }
