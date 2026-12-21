@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T17:31:16+08:00",
+  "generatedAt": "2026-12-21T17:54:46+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T09:25:02.161Z"
+      "exportedAt": "2026-12-21T09:54:24.614Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-21T09:25:33.731Z"
+      "exportedAt": "2026-12-21T09:54:25.495Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-21T17:26:29.030+08:00"
+      "exportedAt": "2026-12-21T17:54:28.097+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T09:25:02.161Z",
+    "updatedAt": "2026-12-21T09:54:24.614Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -532,7 +532,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-21T17:26:29.030+08:00",
+    "updatedAt": "2026-12-21T17:54:28.097+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
@@ -576,10 +576,10 @@
       }
     ],
     "totals": {
-      "offers": 2926,
+      "offers": 2940,
       "active": 818,
       "verified": 51,
-      "unverified": 1621,
+      "unverified": 1634,
       "expired": 334,
       "queue": 513,
       "expiredExcluded": 2
@@ -1040,6 +1040,20 @@
       "3031",
       "3032",
       "3033",
+      "3048",
+      "3049",
+      "3050",
+      "3051",
+      "3052",
+      "3053",
+      "3054",
+      "3055",
+      "3056",
+      "3057",
+      "3058",
+      "3059",
+      "3060",
+      "3061",
       "334",
       "348",
       "352",
@@ -3515,6 +3529,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T09:25:02.161Z"
+    "freshestAt": "2026-12-21T09:54:24.614Z"
   }
 }
