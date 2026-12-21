@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T07:27:17+08:00",
+  "generatedAt": "2026-12-22T07:55:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-21T23:25:06.950Z"
+      "exportedAt": "2026-12-21T23:54:59.783Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-21T23:25:07.178Z"
+      "exportedAt": "2026-12-21T23:54:59.294Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-22T07:25:09.228+08:00"
+      "exportedAt": "2026-12-22T07:55:01.327+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 5,
+    "total": 6,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-21T23:25:06.950Z",
+    "updatedAt": "2026-12-21T23:54:59.783Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 230,
+      "platforms": 231,
       "scored": 25,
       "purchasable": 4,
-      "pending": 294
+      "pending": 297
     },
     "allIds": [
       "api-108-186-180-92",
@@ -89,6 +89,7 @@
       "api-aimyria",
       "api-aipipe",
       "api-aliapi",
+      "api-api-token-route",
       "api-api-vibecoding",
       "api-api-快连",
       "api-api456-me",
@@ -536,7 +537,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-22T07:25:09.228+08:00",
+    "updatedAt": "2026-12-22T07:55:01.327+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -580,10 +581,10 @@
       }
     ],
     "totals": {
-      "offers": 2997,
-      "active": 823,
+      "offers": 3002,
+      "active": 825,
       "verified": 51,
-      "unverified": 1670,
+      "unverified": 1673,
       "expired": 340,
       "queue": 513,
       "expiredExcluded": 12
@@ -1690,6 +1691,7 @@
       "epic-my-time-at-sandrock-20261218",
       "epic-mystery-game-1-holiday-2026-20261206",
       "epic-mystery-game-3-20261219",
+      "epic-mystery-game-7-20261223",
       "epic-mystery-game2-20261217",
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
@@ -2053,6 +2055,7 @@
       "google-ai-ultra-gemini4-coding-pilot-20270109",
       "google-ai-ultra-tw",
       "google-antigravity-free",
+      "google-antigravity-remote-agents-free-20261222",
       "google-antigravity-team-30d-20261216",
       "google-cloud-express-gemini-90d",
       "google-cloud-express-gemini-90days-nocard",
@@ -2357,6 +2360,7 @@
       "ios-scrollbreeze-free-20261213",
       "ios-sequincer-loops-free-20261220",
       "ios-sheep-emojis-free-20261218",
+      "ios-shier-shiyan-free-20261222",
       "ios-simplchores-free-20261212",
       "ios-simplify-square-root-free-20261219",
       "ios-situationmonitor-analyst-free-20261221",
@@ -2829,6 +2833,7 @@
       "qdrant-cloud-mian-fei-ji-qun-xiang-liang-qdrant-cloud-ji-qun-1gb",
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
+      "qianwen-guming-draw-20261223",
       "qianwen-office-ecommerce",
       "qingqing-ios-lifetime-pro-code-20261219",
       "qingqing-pro-lifetime-code-20261231",
@@ -3447,6 +3452,7 @@
       "wisecleaner-videoproc-20261221",
       "wisecleaner-videoproc-ai-20261219",
       "wisecleaner-videoproc-ai-20261221",
+      "wisecleaner-website-file-collector-20261222",
       "wisecleaner-xenarmor-2026-12-10",
       "wisecleaner-xmas-aomei-backupper-20261216",
       "wisecleaner-xmas-magic-recovery-20261208",
@@ -3590,6 +3596,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-21T23:25:06.950Z"
+    "freshestAt": "2026-12-21T23:54:59.783Z"
   }
 }
