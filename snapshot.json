@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T19:24:43+08:00",
+  "generatedAt": "2026-12-22T19:54:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-22T11:24:24.672Z"
+      "exportedAt": "2026-12-22T11:54:28.533Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-22T11:24:25.372Z"
+      "exportedAt": "2026-12-22T11:54:29.125Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-22T19:24:28.184+08:00"
+      "exportedAt": "2026-12-22T19:54:31.524+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 17,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-22T11:24:24.672Z",
+    "updatedAt": "2026-12-22T11:54:28.533Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -540,7 +540,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-22T19:24:28.184+08:00",
+    "updatedAt": "2026-12-22T19:54:31.524+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -584,10 +584,10 @@
       }
     ],
     "totals": {
-      "offers": 3060,
-      "active": 835,
+      "offers": 3077,
+      "active": 840,
       "verified": 51,
-      "unverified": 1718,
+      "unverified": 1730,
       "expired": 355,
       "queue": 517,
       "expiredExcluded": 1
@@ -1399,6 +1399,7 @@
       "bercea-plus-lifetime-20270103",
       "berget-ai-rui-dian-tuo-guan-tui-li-serverless-inference-de",
       "bero-host-advent-calendar-20261206",
+      "bf16-free-api-20261222",
       "bigmodel-glm-flash-free",
       "bilibili-index-translate",
       "bin-api-free-10-20261212",
@@ -1516,6 +1517,7 @@
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
+      "claude-sonnet-56-free-default-20261221",
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
       "claude-usage-reset-2026-12-10",
@@ -2270,6 +2272,7 @@
       "infinall-year-end-unlimited-0-credits-2026-12-12",
       "infisical-homelab-license-202612",
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
+      "inpherio-free-api-20261222",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
@@ -2296,6 +2299,7 @@
       "ios-consoles-free-20261219",
       "ios-cube-path-out-remove-ads-free-20261219",
       "ios-cut-for-stories-free-20261218",
+      "ios-dagongren-alarm-iap-free-20261222",
       "ios-daming-wannianli-vip-20261219",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
@@ -2352,11 +2356,13 @@
       "ios-idyoma-lifetime-free-20261222",
       "ios-idyoma-lifetime-premium-free-2026-12",
       "ios-isometry-free-20261218",
+      "ios-jijian-weather-iap-free-20261222",
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
       "ios-keepr-20261220",
       "ios-kidmint-free-20261213",
       "ios-laras123-unlock-free-20261220",
+      "ios-litchi-dji-free-20261222",
       "ios-little-compass-growth-2026-12-11",
       "ios-lost-fountain-free-20261221",
       "ios-mactrip-free-20261220",
@@ -2409,6 +2415,7 @@
       "ios-slideshow-frames-premium-free-20261215",
       "ios-slotted-workout-planner-2026-12-11",
       "ios-smart-closet-free-20261213",
+      "ios-snippy-pro-lifetime-free-20261222",
       "ios-sortn-free-20261213",
       "ios-sparky-full-game-free-20261221",
       "ios-split-screen-browser-pro-free-20261213",
@@ -2479,6 +2486,7 @@
       "kaggle-notebooks-mian-fei-gpu-tpu-shi-zhang-kaggle-notebooks-30",
       "kamatera-100-trial-30d",
       "kamatera-100-usd-vps-trial-20261208",
+      "kaminfeuer-6-free-license-20261222",
       "ke-ling-ai-fei-hui-yuan-mei-ri-ke-sheng-cheng",
       "ke-ling-ai-kuai-shou-ke-ling-ai",
       "keenable-free-api-100k-2026-12-10",
@@ -2544,6 +2552,7 @@
       "leawo-dvd-copy-1y-free-20261215",
       "leawo-dvd-ripper-free-1yr-20261210",
       "leidial-google-pro-simulator",
+      "lenovo-legion-steam-key-20261223",
       "leonardo-ai-dang-fa-fang-150-ge-kuai-su-tokens-24-xiao-shi",
       "leonardo-ai-free-yong-hu-mei-ri-150-token-24-xiao-150token",
       "lg-ai-research-lg-exaone-k-exaone-2-5-750b-mo-100-ci",
@@ -2661,6 +2670,7 @@
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
       "mobile-cloud-moma-25m-tokens-20261205",
       "mobileclaw-25m-tokens-20261209",
+      "modal-for-builders-credits-20261222",
       "modal-starter-30-monthly",
       "modal-starter-30-monthly-credits",
       "modal-starter-30mo",
@@ -2746,6 +2756,7 @@
       "netlify-free-300-credits-ai-gateway-20261220",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
       "nhn-cloud-startup-credits-20261211",
+      "niuproxy-free-1gb-20261222",
       "nodaroo-free-container-20261206",
       "nodaroo-free-vps-restock-20261206",
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
@@ -2858,6 +2869,7 @@
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
       "playground-mian-fei-dang-mei-3-xiao-shi-playground-dang-3-xiao",
       "plivo-10-free-credits-no-card-20261213",
+      "pntr-free-subdomain-20261222",
       "poca-pro-lifetime-ios-20261209",
       "poca-pro-lifetime-ios-free-20261209",
       "poe-guan-fang-wei-gong-bu-dang-de-ju-24-xiao-shi",
@@ -2879,12 +2891,14 @@
       "process-street-dash-100usd-2026-12",
       "processon-zhang-hao-ke-bian-ji-de-wen-jian",
       "proton-pass-basic-free-team",
+      "proton-translate-free-20261221",
       "public-ai-inference-utility-xin-zhang-hao-2-mei-ge-xin-zhang",
       "pulsedrive-ios-free-20261209",
       "pulsedrive-ios-free-20261210",
       "pureide-beta-60-credits-20261209",
       "puter-js-mian-fei-diao-yong-gpt-claude-puter-js-gpt",
       "pwr-450-credits-20261212",
+      "pxxl-free-paas-20261222",
       "qdrant-cloud-mian-fei-ji-qun-xiang-liang-qdrant-cloud-ji-qun-1gb",
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
@@ -3074,6 +3088,7 @@
       "seqora-pro-free-1yr-students-oss",
       "serpapi-mian-fei-dang-sou-suo-yin-qing-serpapi-dang-250-ci",
       "serper-google-search-api-serper-2500-ci",
+      "serveros-cloud-free-first-server-20261222",
       "sevalla-20-credits-static-free-20261209",
       "shang-tang-ri-xin-sensenova-token-plan-gong-ce-qi-token-plan-zi",
       "shang-tang-xiao-huan-xiong-mian-fei-ban-shang-tang-xiao-huan",
@@ -3088,6 +3103,7 @@
       "siliconflow-free",
       "siliconflow-free-until-1215-20261209",
       "siliconflow-guo-ji-zhan-zhu-ce-zeng-1-guo-ji-zhan-xin-zhang-hao",
+      "siliconflow-recommender-16yuan-20261231",
       "siliconflow-xing41-free",
       "siliconflow-xing41-free-2026-12-15",
       "siliconflow-xing41-free-20261207",
@@ -3327,6 +3343,7 @@
       "tothost-santa-20270101",
       "tothost-vps-trial",
       "tpsrouter-flopbay-6usd-20261212",
+      "tpsrouter-lottery-20261222-round2",
       "trae-agent-team-20261220",
       "trae-agent-team-free-2026-12",
       "trae-agent-team-free-2026-12-20",
@@ -3657,6 +3674,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-22T11:24:24.672Z"
+    "freshestAt": "2026-12-22T11:54:28.533Z"
   }
 }
