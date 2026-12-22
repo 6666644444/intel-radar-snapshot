@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T09:24:52+08:00",
+  "generatedAt": "2026-12-22T09:55:07+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-22T01:24:30.087Z"
+      "exportedAt": "2026-12-22T01:54:29.407Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-22T01:24:29.583Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-22T09:24:31.696+08:00"
+      "exportedAt": "2026-12-22T09:54:32.770+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 11,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-22T01:24:30.087Z",
+    "updatedAt": "2026-12-22T01:54:29.407Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -333,10 +333,10 @@
       }
     ],
     "totals": {
-      "events": 194,
+      "events": 195,
       "confirmed": 82,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -440,6 +440,7 @@
       "198",
       "199",
       "200",
+      "201",
       "23",
       "28",
       "29",
@@ -537,7 +538,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-22T09:24:31.696+08:00",
+    "updatedAt": "2026-12-22T09:54:32.770+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -581,10 +582,10 @@
       }
     ],
     "totals": {
-      "offers": 3002,
-      "active": 823,
+      "offers": 3013,
+      "active": 828,
       "verified": 51,
-      "unverified": 1673,
+      "unverified": 1679,
       "expired": 354,
       "queue": 513,
       "expiredExcluded": 1
@@ -1384,6 +1385,7 @@
       "binzzz-10-usd-promo-20261207",
       "bitdefender-premium-90d",
       "bitdefender-premium-90day-holiday",
+      "bitdefender-premium-90day-trial-202612",
       "blaxel-200-free-credits-20261209",
       "blink-mercurial-tones-free-20261225",
       "blink-mian-fei-dang-ai-quan-zhan-ying-blink-dang-0-mei-yuan",
@@ -1456,6 +1458,7 @@
       "chatgpt-skydive-plus-free-20261219",
       "chatgpt-targeted-offers-20261219",
       "chen-jin-shi-fan-yi-ji-chu-fan-yi-yin-qing-bu-xian-gpt",
+      "china-broadcast-50gb-20261231",
       "china-mobile-lingxi-coupon-20261217",
       "china-mobile-lingxi-huoguo-20261215",
       "china-telecom-yearend-credit-20261211",
@@ -1486,6 +1489,7 @@
       "claude-guest-pass-7day-pro-2026-12-15",
       "claude-guest-pass-7day-pro-20261221",
       "claude-holiday-double-usage-20261221",
+      "claude-holiday-double-usage-20270103",
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
@@ -2003,6 +2007,7 @@
       "gcp-300-trial",
       "gcp-express-mode-gemini-90d-20261209",
       "ge-zhe-ppt-guan-fang-gong-gao-kou-jing-yong-jiu",
+      "geeksforgeeks-build-with-codex-202612",
       "geeksforgeeks-build-with-codex-free-invite",
       "geeksforgeeks-openai-chatgpt-plus-20261221",
       "gemini-app-free-wang-ye-app-shi-yong-shen-du-si-gemini",
@@ -2010,6 +2015,7 @@
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
       "gemini-decisions-api-free-tier-20261208",
       "gemini-helium-ai-studio-free-20261221",
+      "gemini-helium-free-tier-202612",
       "gemini-nano-banana-3-free-20261209",
       "gemini-pro-coursera-3months-20261231",
       "gemini-team-30day-trial-2026-12-10",
@@ -2034,6 +2040,7 @@
       "glm-coding-plan-2000-7d-20261206",
       "glm-coding-plan-2000pts-20261205",
       "glm-coding-plan-trial-2000-7days",
+      "glm-coding-plan-trial-card-202612",
       "glm-coding-trial-2000",
       "glm-coding-trial-card",
       "godsagent-ace-free-20261207",
@@ -2055,6 +2062,7 @@
       "google-ai-ultra-gemini4-coding-pilot-20270109",
       "google-ai-ultra-tw",
       "google-antigravity-free",
+      "google-antigravity-remote-agents-free-202612",
       "google-antigravity-remote-agents-free-20261222",
       "google-antigravity-team-30d-20261216",
       "google-cloud-express-gemini-90d",
@@ -2383,6 +2391,7 @@
       "ios-termini-ssh-iap-free-20261216",
       "ios-text-bubble-lifetime-2026-12-11",
       "ios-thinksync-20261220",
+      "ios-thinksync-pro-lifetime-20261222",
       "ios-thinksync-pro-lifetime-free-20261220",
       "ios-tidium-lifetime-free-20261215",
       "ios-timer4-lifetime-20261217",
@@ -2518,6 +2527,7 @@
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
+      "liveterminal-1year-free-unverified-20261231",
       "liveterminal-free-1year-2c4g-202612",
       "liveterminal-free-1yr",
       "liveterminal-free-year-20261221",
@@ -2614,6 +2624,7 @@
       "modal-starter-30-monthly",
       "modal-starter-30-monthly-credits",
       "modal-starter-30mo",
+      "modal-starter-30usd-monthly-202612",
       "modal-starter-ji-hua-30-suan-li-e",
       "modal-starter-yue-du-mian-fei-suan-li-modal-starter",
       "modelbest-100-20261217",
@@ -2740,6 +2751,7 @@
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
       "opencsg-newuser-30",
       "openference-api-glm-jin-ri-zui-hou-yi-glm",
+      "openhands-cloud-100usd-apply-20261222",
       "openrouter-flint-11-free-20261214",
       "openrouter-free-mian-fei-mo-xing-openrouter",
       "openrouter-glm53-free-2026-12",
@@ -3596,6 +3608,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-22T01:24:30.087Z"
+    "freshestAt": "2026-12-22T01:54:29.407Z"
   }
 }
