@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T15:55:05+08:00",
+  "generatedAt": "2026-12-22T16:25:14+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-22T07:54:25.689Z"
+      "exportedAt": "2026-12-22T08:24:30.662Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-22T07:54:26.272Z"
+      "exportedAt": "2026-12-22T08:24:31.235Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-22T15:54:27.646+08:00"
+      "exportedAt": "2026-12-22T16:24:33.789+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 1,
-    "total": 1,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-22T07:54:25.689Z",
+    "updatedAt": "2026-12-22T08:24:30.662Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -539,7 +539,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-22T15:54:27.646+08:00",
+    "updatedAt": "2026-12-22T16:24:33.789+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -583,13 +583,13 @@
       }
     ],
     "totals": {
-      "offers": 3033,
-      "active": 830,
+      "offers": 3044,
+      "active": 829,
       "verified": 51,
-      "unverified": 1697,
+      "unverified": 1707,
       "expired": 355,
       "queue": 517,
-      "expiredExcluded": 0
+      "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1622,6 +1622,7 @@
       "devin-indie-game-devs-20261206",
       "devin-red-team-free-scan-20261209",
       "devin-startups-15k-20261205",
+      "devin-startups-holiday-bots-20270103",
       "devin-swe-2-1-free-2026-12-09",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
@@ -2035,6 +2036,7 @@
       "gemini-cli-free",
       "gemini-cli-ge-ren-google-zhang-hao-oauth-deng-lu-60-ci-gemini",
       "gemini-decisions-api-free-tier-20261208",
+      "gemini-google-play-cancel-50off-20261222",
       "gemini-helium-ai-studio-free-20261221",
       "gemini-helium-free-tier-202612",
       "gemini-nano-banana-3-free-20261209",
@@ -2301,6 +2303,7 @@
       "ios-expire-free-20261216",
       "ios-facetone-lifetime-free-20261220",
       "ios-fap-trainer-free-20261220",
+      "ios-feeldiary-pro-free-20261222",
       "ios-file-explorer-player-pro-free-2026-12-12",
       "ios-file-explorer-player-pro-free-20261210",
       "ios-file-explorer-player-pro-free-20261212",
@@ -2330,6 +2333,7 @@
       "ios-fyi-mileage-2026-12-15",
       "ios-gemsake-fullscreen-free-20261221",
       "ios-ghost-town-treasure-free-20261221",
+      "ios-glass-island-notch-free-20261222",
       "ios-glosa-iap-free-20261216",
       "ios-gnezdo-free-20261215",
       "ios-gratitu-lifetime-free-20261210",
@@ -2429,10 +2433,12 @@
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-wb-ec135-20261217",
       "ios-weight-diary-bmi-free-20261213",
+      "ios-wifox-free-20261222",
       "ios-wonder-circuits-free-20261220",
       "ios-workplan-calendar-free-20261215",
       "ios-world-studio-free-20261219",
       "ios-worthglade-ex-libris-free-2026-12-13",
+      "ios-xiaoshike-timeline-diary-free-20261222",
       "ios-yingyu-danci-xiuxian-iap-free-20261215",
       "ios-yoktopix-free-20261213",
       "ios-yoktotext-free-20261214",
@@ -2495,6 +2501,7 @@
       "kiro-10000-bonus-credits-20270131",
       "kiro-aws-kiro-xue-sheng-ban-1000-credits-1-nian-1000credits",
       "kiro-free-50",
+      "kiro-holiday-10000-credits-20261231",
       "kiro-mian-fei-dang-50-credits-han-claude-kiro-dang-50credits",
       "kiro-pro-0yuan-10000-credits-dec2026",
       "kiro-pro-first-upgrade-100pct-20261209",
@@ -2544,6 +2551,7 @@
       "linuxdo-gpt-api-free-3rd-3307935",
       "linuxdo-gpt-free-pool-4000-20261207",
       "linuxdo-gpt-image-100-keys-20261208",
+      "linuxdo-gpt-image-20261222-batch",
       "linuxdo-gpt-image-key-20261221",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
@@ -2592,6 +2600,7 @@
       "maxlayer-new-user-100-20261220",
       "maxlayer-new-user-100-credits",
       "maxlayer-new-user-100-credits-202612",
+      "mcdonalds-free-fries-15-20261222",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
       "meituan-longcat-26-flash-daily-5m-20261219",
@@ -3347,6 +3356,7 @@
       "tutkit-chip-advent-20261211",
       "ua-topline-vocal-tune-free-20261231",
       "ucloud-astraflow-newuser-25-20261212",
+      "ucloud-global-christmas-1usd-1b-tokens-20261222",
       "udio-dang-10-ji-fen-yong-wan-hou-ke-10-ji-fen",
       "ultralytics-free-25usd-20261219",
       "ultralytics-free-5-25-credit",
@@ -3429,6 +3439,7 @@
       "volcengine-ark-reward-20261217",
       "volcengine-viking-kb-30d",
       "vomni-linuxdo-434-20261215",
+      "vovsoft-ocr-reader-lifetime-20270115",
       "vovsoft-spreadsheet-combiner-lifetime-20261213",
       "voyage-ai-embedding-rerank-voyage-ai",
       "vpsfree-io-free-vps-20261205",
@@ -3629,6 +3640,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-22T07:54:25.689Z"
+    "freshestAt": "2026-12-22T08:24:30.662Z"
   }
 }
