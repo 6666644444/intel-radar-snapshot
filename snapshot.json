@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T17:24:54+08:00",
+  "generatedAt": "2026-12-22T17:54:51+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-22T09:24:32.671Z"
+      "exportedAt": "2026-12-22T09:54:28.192Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-22T17:24:35.040+08:00"
+      "exportedAt": "2026-12-22T17:54:30.204+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 16,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-22T09:24:32.671Z",
+    "updatedAt": "2026-12-22T09:54:28.192Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -333,7 +333,7 @@
       }
     ],
     "totals": {
-      "events": 196,
+      "events": 197,
       "confirmed": 83,
       "pending": null,
       "products": null
@@ -442,6 +442,7 @@
       "200",
       "201",
       "202",
+      "203",
       "23",
       "28",
       "29",
@@ -539,7 +540,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-22T17:24:35.040+08:00",
+    "updatedAt": "2026-12-22T17:54:30.204+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -583,10 +584,10 @@
       }
     ],
     "totals": {
-      "offers": 3044,
-      "active": 829,
+      "offers": 3060,
+      "active": 835,
       "verified": 51,
-      "unverified": 1707,
+      "unverified": 1718,
       "expired": 355,
       "queue": 517,
       "expiredExcluded": 1
@@ -1511,6 +1512,7 @@
       "claude-guest-pass-7day-pro-20261221",
       "claude-holiday-double-usage-20261221",
       "claude-holiday-double-usage-20270103",
+      "claude-holiday-double-usage-guest-pass-2026-12",
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
@@ -1622,6 +1624,7 @@
       "devin-indie-game-devs-20261206",
       "devin-red-team-free-scan-20261209",
       "devin-startups-15k-20261205",
+      "devin-startups-holiday-bots-2026-12",
       "devin-startups-holiday-bots-20270103",
       "devin-swe-2-1-free-2026-12-09",
       "devin-swe2-flash-medium",
@@ -1701,6 +1704,7 @@
       "epic-dark-meadow-mobile-20261224",
       "epic-demonic-mahjong-20261221",
       "epic-demonic-mahjong-20261222",
+      "epic-demonic-mahjong-free-2026-12-22",
       "epic-discord-nitro-1month-20270107",
       "epic-discord-nitro-2027-01-07",
       "epic-discord-nitro-20270107",
@@ -2049,6 +2053,7 @@
       "gforce-oberheim-ob-ez-free-20261216",
       "gigsky-visa-free-esim-20261208",
       "gimespace-1d-lifetime-giveaway-20261223",
+      "gimespace-desktop-extender-1d-giveaway-2026-12",
       "gitee-ai-mo-li-fang-zhou-serverless-api-mei-ri-100-ci-api-diao",
       "github-copilot-free",
       "github-copilot-student-200-credits-20261213",
@@ -2248,6 +2253,7 @@
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
       "inception-mercury-100m-20261207",
       "inception-mercury-100m-tokens-20261228",
+      "inception-mercury-100m-tokens-shutdown-2026-12-28",
       "inception-mercury-100m-tokens-shutdown-20261228",
       "inception-mercury-2-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
@@ -2344,6 +2350,7 @@
       "ios-icoffeeman-pro-unlock-free-20261214",
       "ios-idyoma-lifetime-20261222",
       "ios-idyoma-lifetime-free-20261222",
+      "ios-idyoma-lifetime-premium-free-2026-12",
       "ios-isometry-free-20261218",
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
@@ -2353,6 +2360,7 @@
       "ios-little-compass-growth-2026-12-11",
       "ios-lost-fountain-free-20261221",
       "ios-mactrip-free-20261220",
+      "ios-markdown-master-free-2026-12-26",
       "ios-markdown-master-free-20261220",
       "ios-math-solver-pro-free-20261215",
       "ios-medicinetimes-pro-20261219",
@@ -2367,6 +2375,7 @@
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nasv-pro-code-2026-12",
       "ios-nomo-widgets-free-20261207",
+      "ios-paid-apps-gone-free-2026-12-22-360reader",
       "ios-paid-apps-gone-free-20261209",
       "ios-palzo-lifetime-free-20261218",
       "ios-peekaboo-free-20261216",
@@ -2474,6 +2483,7 @@
       "ke-ling-ai-kuai-shou-ke-ling-ai",
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
+      "keenable-search-api-free-100k-monthly",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
       "keyruo-100-credit-202612",
       "keyruo-100-credits-20261218",
@@ -2663,6 +2673,7 @@
       "modelscope-amd-100h-gpu-20261231",
       "modelscope-amd-mi300x-100h",
       "modelscope-daily-moli",
+      "modelscope-mi300x-100h-free-2026-12",
       "modelscope-notebook-free",
       "modelscope-notebook-free-20261205",
       "modelscope-notebook-free-compute-20261206",
@@ -2781,6 +2792,7 @@
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
       "opencsg-newuser-30",
       "openference-api-glm-jin-ri-zui-hou-yi-glm",
+      "openhands-cloud-100-credits-apply-2026-12",
       "openhands-cloud-100usd-apply-20261222",
       "openrouter-flint-11-free-20261214",
       "openrouter-free-mian-fei-mo-xing-openrouter",
@@ -2840,6 +2852,7 @@
       "pitch-mian-fei-dang-ai-yan-shi-wen-pitch-dang",
       "pitchnet-1-0-free-open-source-20261210",
       "pixai-credits-codes-20261221",
+      "pixai-free-credit-codes-linuxdo-2026-12-21",
       "pixlr-ji-chu-zai-xian-xiu-tu-shi-yong-20-zhang",
       "pixverse-60-credits-zhi-hou-30-credits-60credits",
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
@@ -3240,6 +3253,7 @@
       "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
       "tencent-tokenhub-new-user-20261231",
       "tencent-tokenhub-newcomer-20261231",
+      "tencent-tokenhub-newcomer-free-tokens-2026",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "tencent-tokenhub-newuser-2026-12-31",
@@ -3285,6 +3299,7 @@
       "timer4-lifetime-iap-free-20261217",
       "tinsel-alpha-free-20261209",
       "tinyfish-student-35-20261205",
+      "tinyfish-student-35-all-8-credits-2026-12",
       "tl-dv-mian-fei-dang-hui-yi-lu-tl-dv-dang-0-mei-yuan",
       "today-ai-pro-3m-invite-20261205",
       "today-ai-song-300m-tokens",
@@ -3371,6 +3386,7 @@
       "unisound-u-plan-free-weekly-2500",
       "unisound-u2-decision-free",
       "unisound-uplan-weekly",
+      "unite-100-free-credits-producthunt-2026-12-22",
       "unklip-api-25-signup-credits-20261221",
       "unreal-speech-mian-fei-dang-wen-ben-zhuan-unreal-speech-dang-25",
       "unstructured-10000-pages-free",
@@ -3580,6 +3596,7 @@
       "you-dao-fan-yi-kai-fa-zhe-ce-ming-ma-xin-zhu-50-yuan",
       "youcom-100-api-credits-20261206",
       "youcom-100-free-api-20261206",
+      "youcom-100-free-api-credits-60day-2026-12",
       "youcom-100-usd-20261205",
       "yun-zhi-sheng-u2-flash-api-xian-shi-qi-2026-09-30-zhi-2026-10",
       "yunamo-freedec2026-20261216",
@@ -3640,6 +3657,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-22T09:24:32.671Z"
+    "freshestAt": "2026-12-22T09:54:28.192Z"
   }
 }
