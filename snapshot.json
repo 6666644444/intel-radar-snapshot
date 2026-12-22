@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T03:24:58+08:00",
+  "generatedAt": "2026-12-23T03:55:01+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-22T19:24:37.053Z"
+      "exportedAt": "2026-12-22T19:54:32.547Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-23T03:24:54.086+08:00"
+      "exportedAt": "2026-12-23T03:54:34.369+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-22T19:24:37.053Z",
+    "updatedAt": "2026-12-22T19:54:32.547Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -541,7 +541,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-23T03:24:54.086+08:00",
+    "updatedAt": "2026-12-23T03:54:34.369+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -585,10 +585,10 @@
       }
     ],
     "totals": {
-      "offers": 3118,
-      "active": 855,
+      "offers": 3132,
+      "active": 859,
       "verified": 51,
-      "unverified": 1737,
+      "unverified": 1747,
       "expired": 361,
       "queue": 517,
       "expiredExcluded": 2
@@ -1125,6 +1125,20 @@
       "3237",
       "3238",
       "3239",
+      "3240",
+      "3241",
+      "3242",
+      "3243",
+      "3244",
+      "3245",
+      "3246",
+      "3247",
+      "3248",
+      "3249",
+      "3250",
+      "3251",
+      "3252",
+      "3253",
       "334",
       "348",
       "352",
@@ -3716,6 +3730,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-22T19:24:37.053Z"
+    "freshestAt": "2026-12-22T19:54:32.547Z"
   }
 }
