@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T13:25:03+08:00",
+  "generatedAt": "2026-12-23T13:55:04+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-23T05:24:29.091Z"
+      "exportedAt": "2026-12-23T05:54:33.563Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-23T05:24:29.385Z"
+      "exportedAt": "2026-12-23T05:54:34.254Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-23T13:24:30.931+08:00"
+      "exportedAt": "2026-12-23T13:54:35.076+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 14,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-23T05:24:29.091Z",
+    "updatedAt": "2026-12-23T05:54:33.563Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -334,7 +334,7 @@
       }
     ],
     "totals": {
-      "events": 207,
+      "events": 208,
       "confirmed": 86,
       "pending": 14,
       "products": 20
@@ -454,6 +454,7 @@
       "211",
       "212",
       "213",
+      "214",
       "23",
       "28",
       "29",
@@ -551,7 +552,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-23T13:24:30.931+08:00",
+    "updatedAt": "2026-12-23T13:54:35.076+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月，迁移成功再续3个月（12/24截止）",
@@ -570,14 +571,6 @@
         "stableId": "modelscope-amd-mi300x-100h"
       },
       {
-        "title": "Keenable搜索API免费版每月10万次请求免绑卡",
-        "score": 90,
-        "endsAt": null,
-        "claimUrl": null,
-        "provider": "Keenable",
-        "stableId": "3222"
-      },
-      {
         "title": "腾讯云 OpenClaw 云服务器免费1个月+1000积分，迁移成功再续3个月",
         "score": 88,
         "endsAt": "2026-12-24",
@@ -592,13 +585,21 @@
         "claimUrl": "https://cloud.tencent.com/act/pro/datamigration",
         "provider": "腾讯云",
         "stableId": "3219"
+      },
+      {
+        "title": "腾讯云 OpenClaw 云服务器免费1个月，迁移成功再续3个月（12月24日截止）",
+        "score": 88,
+        "endsAt": "2026-12-24",
+        "claimUrl": "https://cloud.tencent.com/act/pro/datamigration",
+        "provider": "腾讯云",
+        "stableId": "tencent-openclaw-free-server-2026-12"
       }
     ],
     "totals": {
-      "offers": 3165,
-      "active": 873,
+      "offers": 3178,
+      "active": 884,
       "verified": 51,
-      "unverified": 1765,
+      "unverified": 1767,
       "expired": 364,
       "queue": 522,
       "expiredExcluded": 0
@@ -1117,7 +1118,6 @@
       "3219",
       "3220",
       "3221",
-      "3222",
       "3223",
       "3224",
       "3225",
@@ -1219,6 +1219,7 @@
       "across-obelisk-free-weekend-20261205",
       "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
+      "agentastic-particle1-free-mac",
       "agentastic-particle1-free-mac-20261223",
       "agentbarn-10-usd-free-credits-20261206",
       "agentphone-5-20261220",
@@ -1249,6 +1250,7 @@
       "alibaba-cloud-ai-catalyst-2b-20261210",
       "alipay-ai-fulishe-zhipu-7day-20261220",
       "alipay-ai-welfare-club-20261222",
+      "alipay-aifuli-zhipu-glm-trial-2026-12",
       "alipay-free-1kwh-2026-12",
       "alipay-maas-1000-points-20261218",
       "alipay-pengyoujie-2026-12",
@@ -1788,6 +1790,7 @@
       "epic-discord-nitro-1month-20270107",
       "epic-discord-nitro-2027-01-07",
       "epic-discord-nitro-20270107",
+      "epic-dungeon-clawler-2026-12-23",
       "epic-dungeon-clawler-20261223",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
@@ -2578,6 +2581,7 @@
       "keenable-100k-free-20261222",
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
+      "keenable-search-api-free-100k",
       "keenable-search-api-free-100k-monthly",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
       "keyruo-100-credit-202612",
@@ -2639,6 +2643,7 @@
       "leawo-dvd-copy-1y-free-20261215",
       "leawo-dvd-ripper-free-1yr-20261210",
       "leidial-google-pro-simulator",
+      "lenovo-legion-prey-keydrop-2026-12-23",
       "lenovo-legion-steam-key-20261223",
       "leonardo-ai-dang-fa-fang-150-ge-kuai-su-tokens-24-xiao-shi",
       "leonardo-ai-free-yong-hu-mei-ri-150-token-24-xiao-150token",
@@ -2659,6 +2664,7 @@
       "linuxdo-gpt-image-100-keys-20261208",
       "linuxdo-gpt-image-20261222-batch",
       "linuxdo-gpt-image-key-20261221",
+      "linuxdo-hk-server-lottery-3413879",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
@@ -3044,6 +3050,7 @@
       "qwenwork-desktop-30d",
       "qwenwork-desktop-basic-1month-20261221",
       "qwenwork-ecommerce-1m-free-20261208",
+      "qwenwork-newuser-30day-2026-12",
       "ragflow-apache-2-0-kai-yuan-zi-tuo-guan-1gb",
       "railway-5-usd-monthly-credits-20261205",
       "rash-id-ios-free-20261209",
@@ -3173,6 +3180,7 @@
       "sensetime-raccoon-9000-credits-2026-12",
       "sensetime-raccoon-9000-credits-20261210",
       "sensetime-raccoon-9000-credits-minimax-m4",
+      "sensetime-raccoon-newuser-9000",
       "sensetime-xiaohuanxiong-9000",
       "sensetime-xiaohuanxiong-9000-credits-2026-12",
       "sensetime-xiaohuanxiong-9000-points-20261210",
@@ -3240,6 +3248,7 @@
       "stampthis-pro-lifetime-202612",
       "starship-troopers-free-weekend-20261205",
       "steam-call-of-juarez-gunslinger-free-20261211",
+      "steam-cyberarena-free-before-paid-2026",
       "steam-cyberarena-free-keep-20261229",
       "steam-dying-light-hellraid-free-2026-12-14",
       "steam-europa-universalis-v-free-weekend-20261217",
@@ -3335,6 +3344,7 @@
       "tencent-cloudbase-10b-tokens-20261207",
       "tencent-cloudbase-1b-tokens-100k-images-20261206",
       "tencent-cloudbase-1b-tokens-20261231",
+      "tencent-edgeone-makers-500k-token",
       "tencent-hy3d-100",
       "tencent-light-1m",
       "tencent-lighthouse-1-month-workbuddy-20261206",
@@ -3350,6 +3360,7 @@
       "tencent-openclaw-free",
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
+      "tencent-openclaw-free-server-2026-12",
       "tencent-openclaw-free-server-20261224",
       "tencent-openclaw-server-20261224",
       "tencent-openclaw-server-free-2026-12",
@@ -3368,6 +3379,7 @@
       "tencent-tokenhub-newuser-1m-20261206",
       "tencent-tokenhub-newuser-2026-12-31",
       "tencent-tokenhub-newuser-20261231",
+      "tencent-tokenhub-newuser-2m-2026",
       "tencentcloud-openclaw-server-free-20261224",
       "teng-xun-hun-yuan-hunyuan-hunyuan-lite-yong-jiu-bu-xian-liang",
       "teng-xun-ima-ji-chu-zhi-shi-ku-ai-sou-suo-31-tian",
@@ -3445,6 +3457,7 @@
       "trae-agent-team-free-20261220",
       "trae-agent-team-member-free-2026-12-20",
       "trae-agentteam-free-20261220",
+      "trae-cn-kimi-k32-flash-newuser-2026-12",
       "trae-cn-kimi-k32-flash-newuser-20261226",
       "trae-cn-kuka-t-free-2026-12",
       "trae-cn-kuka-t-free-20261217",
@@ -3586,6 +3599,7 @@
       "wechat-mini-program-growth",
       "wechat-miniprogram-growth-10b-token-2026-12",
       "wechat-miniprogram-growth-10b-tokens",
+      "wechat-miniprogram-growth-1b-token-2026",
       "wechat-miniprogram-growth-1b-token-20261231",
       "wechat-miniprogram-growth-ai-pack-20261213",
       "wechat-miniprogram-growth-plan-2",
@@ -3773,6 +3787,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-23T05:24:29.091Z"
+    "freshestAt": "2026-12-23T05:54:33.563Z"
   }
 }
