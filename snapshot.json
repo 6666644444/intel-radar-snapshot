@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T05:25:17+08:00",
+  "generatedAt": "2026-12-24T05:54:40+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-23T21:24:31.039Z"
+      "exportedAt": "2026-12-23T21:54:23.103Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T05:24:32.850+08:00"
+      "exportedAt": "2026-12-24T05:54:24.766+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 9,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-23T21:24:31.039Z",
+    "updatedAt": "2026-12-23T21:54:23.103Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -555,7 +555,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T05:24:32.850+08:00",
+    "updatedAt": "2026-12-24T05:54:24.766+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -574,38 +574,38 @@
         "stableId": "modelscope-amd-mi300x-100h"
       },
       {
+        "title": "Keenable 搜索 API 每月10万次免费请求（免绑卡）",
+        "score": 90,
+        "endsAt": null,
+        "claimUrl": null,
+        "provider": "Keenable",
+        "stableId": "keenable-search-api-100k-monthly"
+      },
+      {
+        "title": "腾讯云 OpenClaw 云服务器免费 30 天（迁移再续 3 个月）今日截止",
+        "score": 88,
+        "endsAt": "2026-12-24T23:59:00+08:00",
+        "claimUrl": "https://cloud.tencent.com/act/pro/datamigration",
+        "provider": "腾讯云",
+        "stableId": "tencent-openclaw-free-server-20261224"
+      },
+      {
         "title": "支付宝 AI 福利社：智谱 7 天免费体验卡（12/22上线，至12/28）",
         "score": 88,
         "endsAt": "2026-12-28",
         "claimUrl": null,
         "provider": "支付宝 / 智谱等厂商",
         "stableId": "alipay-ai-welfare-club-20261222"
-      },
-      {
-        "title": "支付宝 AI 福利社：8家品牌免费体验权益（至12月28日）",
-        "score": 88,
-        "endsAt": "2026-12-28",
-        "claimUrl": null,
-        "provider": "支付宝",
-        "stableId": "alipay-ai-welfare-2026-12-28"
-      },
-      {
-        "title": "阿里云双十二：新用户超 7000 万免费 Token + 160+ 云产品 0 元试用",
-        "score": 88,
-        "endsAt": "2026-12-30",
-        "claimUrl": null,
-        "provider": "阿里云",
-        "stableId": "1197"
       }
     ],
     "totals": {
-      "offers": 3230,
-      "active": 883,
+      "offers": 3238,
+      "active": 892,
       "verified": 51,
       "unverified": 1789,
       "expired": 367,
       "queue": 522,
-      "expiredExcluded": 25
+      "expiredExcluded": 24
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1057,7 +1057,6 @@
       "3025",
       "3026",
       "3027",
-      "3028",
       "3029",
       "3030",
       "3031",
@@ -1255,6 +1254,7 @@
       "alipay-ai-fulishe-zhipu-7day-20261220",
       "alipay-ai-welfare-2026-12-28",
       "alipay-ai-welfare-club-20261222",
+      "alipay-ai-welfare-club-20261228",
       "alipay-aifuli-zhipu-glm-trial-2026-12",
       "alipay-free-1kwh-2026-12",
       "alipay-maas-1000-points-20261218",
@@ -1809,6 +1809,7 @@
       "epic-dungeon-clawler-free-20261223",
       "epic-dungeon-clawler-free-20261224",
       "epic-fortune-seller-2026-12-25",
+      "epic-fortune-seller-free-20261224",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-graveyard-keeper-20261221",
@@ -2153,6 +2154,7 @@
       "getip-tw-ipv6-free-20261214",
       "gforce-ob-ez-free-202612",
       "gforce-oberheim-ob-ez-free-20261216",
+      "ghostdock-cloud-trial-3days-correction",
       "ghostdock-free-2c4g-50g-200h",
       "gigsky-visa-free-esim-20261208",
       "gimespace-1d-lifetime-giveaway-20261223",
@@ -2311,6 +2313,7 @@
       "huawei-codearts-checkin-202612",
       "huawei-codearts-checkin-20261231",
       "huawei-codearts-checkin-300-2026-12-31",
+      "huawei-codearts-checkin-300-20261231",
       "huawei-codearts-checkin-50-20261231",
       "huawei-codearts-checkin-50-register-300",
       "huawei-codearts-checkin-50-register-300-2026-12-31",
@@ -2473,6 +2476,7 @@
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
       "ios-keepr-20261220",
+      "ios-key-cards-free-unverified-20261224",
       "ios-kidmint-free-20261213",
       "ios-laras123-unlock-free-20261220",
       "ios-litchi-dji-free-20261222",
@@ -2524,6 +2528,7 @@
       "ios-sequincer-loops-free-20261220",
       "ios-sheep-emojis-free-20261218",
       "ios-shier-shiyan-free-20261222",
+      "ios-shinphony-pro-inapp-free-20261224",
       "ios-simplchores-free-20261212",
       "ios-simplify-square-root-free-20261219",
       "ios-situationmonitor-analyst-free-20261221",
@@ -2610,6 +2615,7 @@
       "keenable-100k-free-monthly",
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
+      "keenable-search-api-100k-monthly",
       "keenable-search-api-free-100k",
       "keenable-search-api-free-100k-monthly",
       "kernel-free-dang-ai-agent-yun-liu-lan-kernel-free-dang",
@@ -2901,6 +2907,7 @@
       "novita-ai-xin-yong-hu-sandbox-zeng-jin-novita-ai-sandbox-zeng",
       "nscc-100m-newuser-20261205",
       "nubobot-siteglade-7day-free-20261213",
+      "nutrient-data-extraction-500-credits",
       "nuwax-login-4000-credits-free-cloud-pc-2026-12-11",
       "nvidia-build-nvidia-com-nim-api-nvidia-build-nvidia-com-000-ci",
       "nvidia-nim-jia-ru-de-nvidia-developer-program-hou-ke-deepseek",
@@ -3634,6 +3641,7 @@
       "volcengine-viking-kb-30d",
       "vomni-linuxdo-434-20261215",
       "vovsoft-ocr-reader-lifetime-20270115",
+      "vovsoft-pdf-to-image-lifetime-20261227",
       "vovsoft-spreadsheet-combiner-lifetime-20261213",
       "voyage-ai-embedding-rerank-voyage-ai",
       "vpsfree-io-free-vps-20261205",
@@ -3842,6 +3850,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-23T21:24:31.039Z"
+    "freshestAt": "2026-12-23T21:54:23.103Z"
   }
 }
