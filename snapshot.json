@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T17:25:03+08:00",
+  "generatedAt": "2026-12-23T17:54:40+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-23T09:24:32.808Z"
+      "exportedAt": "2026-12-23T09:54:25.374Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-23T17:24:34.741+08:00"
+      "exportedAt": "2026-12-23T17:54:27.841+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 15,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-23T09:24:32.808Z",
+    "updatedAt": "2026-12-23T09:54:25.374Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -334,7 +334,7 @@
       }
     ],
     "totals": {
-      "events": 209,
+      "events": 210,
       "confirmed": 86,
       "pending": null,
       "products": null
@@ -456,6 +456,7 @@
       "213",
       "214",
       "215",
+      "216",
       "23",
       "28",
       "29",
@@ -553,7 +554,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-23T17:24:34.741+08:00",
+    "updatedAt": "2026-12-23T17:54:27.841+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月，迁移成功再续3个月（12/24截止）",
@@ -597,10 +598,10 @@
       }
     ],
     "totals": {
-      "offers": 3190,
-      "active": 893,
+      "offers": 3205,
+      "active": 901,
       "verified": 51,
-      "unverified": 1771,
+      "unverified": 1778,
       "expired": 364,
       "queue": 522,
       "expiredExcluded": 0
@@ -1156,6 +1157,7 @@
       "3272",
       "3273",
       "3274",
+      "3312",
       "334",
       "348",
       "352",
@@ -1377,6 +1379,7 @@
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "apple-cn-topup-10pct-20261222",
+      "apple-cn-topup-20261222",
       "apple-music-holiday-3months-us-20261223",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
       "archil-hackathon-100-credit-20261210",
@@ -1593,6 +1596,7 @@
       "claude-guest-pass-7day-pro-2026-12",
       "claude-guest-pass-7day-pro-2026-12-15",
       "claude-guest-pass-7day-pro-20261221",
+      "claude-holiday-2026-2x",
       "claude-holiday-2x-reset-guestpass-jan3",
       "claude-holiday-double-usage-20261221",
       "claude-holiday-double-usage-20270103",
@@ -1704,6 +1708,7 @@
       "devin-for-startups-15000",
       "devin-for-startups-15000-credit-2026-12",
       "devin-for-startups-15k-20261210",
+      "devin-holiday-bots-20270103",
       "devin-indie-devs-9001-20261210",
       "devin-indie-game-dev-1337",
       "devin-indie-game-devs-20261206",
@@ -2450,6 +2455,7 @@
       "ios-idyoma-lifetime-20261222",
       "ios-idyoma-lifetime-free-20261222",
       "ios-idyoma-lifetime-premium-free-2026-12",
+      "ios-indebox-20261223",
       "ios-isometry-free-20261218",
       "ios-jijian-weather-iap-free-20261222",
       "ios-jisho-iap-free-20261216",
@@ -2458,6 +2464,7 @@
       "ios-kidmint-free-20261213",
       "ios-laras123-unlock-free-20261220",
       "ios-litchi-dji-free-20261222",
+      "ios-litossh-20261223",
       "ios-little-compass-growth-2026-12-11",
       "ios-lost-fountain-free-20261221",
       "ios-mactrip-free-20261220",
@@ -2587,6 +2594,7 @@
       "ke-ling-ai-fei-hui-yuan-mei-ri-ke-sheng-cheng",
       "ke-ling-ai-kuai-shou-ke-ling-ai",
       "keenable-100k-free-20261222",
+      "keenable-100k-free-monthly",
       "keenable-free-api-100k-2026-12-10",
       "keenable-search-api-100k",
       "keenable-search-api-free-100k",
@@ -2672,6 +2680,7 @@
       "linuxdo-gpt-image-100-keys-20261208",
       "linuxdo-gpt-image-20261222-batch",
       "linuxdo-gpt-image-key-20261221",
+      "linuxdo-hk-lottery-20261224",
       "linuxdo-hk-server-lottery-3413879",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
@@ -2704,6 +2713,7 @@
       "magicshot-free-ai-tools-20261209",
       "manus-1000-300",
       "manus-free-plan-300-daily-20261206",
+      "manus-guest-pass-20261230",
       "manus-hk-100k-20261210",
       "manus-hk-100k-credits-2026-12-10",
       "manus-hk-100k-credits-20261210",
@@ -2908,6 +2918,7 @@
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
       "opencsg-newuser-30",
       "openference-api-glm-jin-ri-zui-hou-yi-glm",
+      "openhands-100-credits-202612",
       "openhands-cloud-100-credits-apply-2026-12",
       "openhands-cloud-100usd-apply-20261222",
       "openrouter-flint-11-free-20261214",
@@ -3054,6 +3065,7 @@
       "qwen-work-30d-free-20261209",
       "qwen-work-30d-newuser-20261208",
       "qwennote-biao-zhun-hui-yuan-yong-jiu-mian-qwennote-biao-zhun",
+      "qwenwork-30d-guming-20261223",
       "qwenwork-30d-vip-20261210",
       "qwenwork-desktop-1month-202612",
       "qwenwork-desktop-30d",
@@ -3258,6 +3270,7 @@
       "stampthis-pro-lifetime-202612",
       "starship-troopers-free-weekend-20261205",
       "steam-call-of-juarez-gunslinger-free-20261211",
+      "steam-cyberarena-20261229",
       "steam-cyberarena-free-before-paid-2026",
       "steam-cyberarena-free-keep-20261229",
       "steam-dying-light-hellraid-free-2026-12-14",
@@ -3367,6 +3380,7 @@
       "tencent-lightvela-free-2months-202612",
       "tencent-miniprogram-growth-1b-token-20261231",
       "tencent-openclaw-1month-dec2026",
+      "tencent-openclaw-20261224",
       "tencent-openclaw-free",
       "tencent-openclaw-free-1m-migrate-3m-20261224",
       "tencent-openclaw-free-1mo-20261224",
@@ -3601,6 +3615,7 @@
       "vpswala-free-vps-starter-20261210",
       "vyce-cloud-free-vps-mini",
       "warp-zhong-duan-ai-mian-fei-e-du-warp-75credits",
+      "waves-curves-equator-20261223",
       "wealthnow-free-10000-credits-month-20261213",
       "weaviate-cloud-yong-jiu-mian-fei-ji-qun-weaviate-cloud-yong-jiu",
       "website-x5-go-2026-lifetime-20261210",
@@ -3694,6 +3709,7 @@
       "wuwen-ai-45m-tokens-dec-20261209",
       "wuwen-ai-dec-token-ticket-45m-20261205",
       "wuxiankeneng-api-05-20261219",
+      "x-premium-trial-14d-20261223",
       "x6ai-linuxdo-2000-credits-202612",
       "xai-grok-api-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-ji-song-yue",
       "xbox-diablo-iv-free-play-days-2026-12",
@@ -3800,6 +3816,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-23T09:24:32.808Z"
+    "freshestAt": "2026-12-23T09:54:25.374Z"
   }
 }
