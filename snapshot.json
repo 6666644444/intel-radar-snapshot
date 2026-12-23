@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T11:25:13+08:00",
+  "generatedAt": "2026-12-23T11:55:05+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-23T03:24:28.357Z"
+      "exportedAt": "2026-12-23T03:54:27.732Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-23T03:24:28.551Z"
+      "exportedAt": "2026-12-23T03:54:28.047Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-23T11:24:29.771+08:00"
+      "exportedAt": "2026-12-23T11:54:29.622+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 1,
-    "free": 5,
-    "total": 6,
+    "reset": 3,
+    "free": 12,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-23T03:24:28.357Z",
+    "updatedAt": "2026-12-23T03:54:27.732Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -325,17 +325,17 @@
         "sourceUrl": "https://discuss.ai.google.dev/t/claude-quota-timer-stuck-on-refresh-in-less-than-a-minute/214808"
       },
       {
-        "id": "128",
-        "title": "Google AI Pro用户称Antigravity中Gemini 4 Hydrogen额度已达上限至12月20日",
-        "grade": "B",
+        "id": "212",
+        "title": "多源称ChatGPT与Codex自12月14日起在Plus、Pro与Business套餐共享统一用量额度",
+        "grade": "A",
         "occurredAt": "2026-12-13T16:00:00.000Z",
-        "product": "Antigravity",
-        "sourceUrl": "https://discuss.ai.google.dev/t/account-shows-pro-badge-but-antigravity-ide-blocks-gemini-4-hydrogen-with-model-quota-reached-until-20-12-2026/213441"
+        "product": "ChatGPT / Codex",
+        "sourceUrl": "https://promptwises.com/guides/chatgpt-usage-limits"
       }
     ],
     "totals": {
-      "events": 204,
-      "confirmed": 84,
+      "events": 207,
+      "confirmed": 86,
       "pending": 14,
       "products": 20
     },
@@ -451,6 +451,9 @@
       "208",
       "209",
       "210",
+      "211",
+      "212",
+      "213",
       "23",
       "28",
       "29",
@@ -548,7 +551,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-23T11:24:29.771+08:00",
+    "updatedAt": "2026-12-23T11:54:29.622+08:00",
     "top": [
       {
         "title": "腾讯云 OpenClaw 云服务器免费1个月，迁移成功再续3个月（12/24截止）",
@@ -592,10 +595,10 @@
       }
     ],
     "totals": {
-      "offers": 3153,
-      "active": 865,
+      "offers": 3165,
+      "active": 873,
       "verified": 51,
-      "unverified": 1761,
+      "unverified": 1765,
       "expired": 364,
       "queue": 522,
       "expiredExcluded": 0
@@ -1216,6 +1219,7 @@
       "across-obelisk-free-weekend-20261205",
       "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
+      "agentastic-particle1-free-mac-20261223",
       "agentbarn-10-usd-free-credits-20261206",
       "agentphone-5-20261220",
       "agentphone-5-credit-2026-12",
@@ -1365,6 +1369,7 @@
       "apimoor-reply-30usd-trial-20261218",
       "apimoor-reply-30usd-vps-draw-20261215",
       "apisfreellm-free-api-202612",
+      "app-pain-api-keyless-free-20261223",
       "app-store-ios-12-yue-4-ri-xin-fotospot-dart-12-yue",
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "apple-music-holiday-3months-us-20261223",
@@ -1709,6 +1714,7 @@
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
       "dl-new-free-10m-deepseek-weekly-20261216",
+      "dnshe-free-subdomain-unverified-20261223",
       "docker-sandbox-250-credit-20270131",
       "docker-sandbox-250usd-credit-20270131",
       "docker-sandboxes-250-sha-xiang-suan-li",
@@ -1820,6 +1826,7 @@
       "etk-image-compressor-pro-20261210",
       "etk-image-compressor-pro-free-2026-12-12",
       "etk-image-compressor-pro-lifetime-20261210",
+      "eu-org-free-subdomain-audit-stalled-20261223",
       "eva-ai-free-5000-credits-monthly",
       "everybodys-golf-free-weekend-20261205",
       "exa-exa-dang-fa-de-shi-e-du-quan-800-ci",
@@ -2208,6 +2215,7 @@
       "grammarly-mian-fei-dang-ying-wen-xie-zuo-grammarly-dang-100-ci",
       "gratisvps-2-he-2g-vps-yong-yi-nian-1-nian",
       "greptile-starter-mian-fei-dang-mei-yue-50-greptile-starter-dang",
+      "grexlabs-keyless-free-models-unverified-20261223",
       "grok-bot-referral-14day-premium-20261221",
       "grok-build-hobby",
       "grok-campus-leads-1yr-ultra-20261210",
@@ -2217,6 +2225,7 @@
       "grok-for-builders-ultra",
       "grok-for-builders-ultra-2026-12",
       "grok-invite-free-2weeks-20261218",
+      "grok-x-14day-trial-linuxdo-20261223",
       "grok-x-nei-mian-fei-ceng-grok-2-xiao-shi",
       "grok-xai-grok",
       "groq-api-ceng-mei-ji-gou-30-rpm-ri-qing-14400-ci-llama",
@@ -2346,6 +2355,7 @@
       "infinall-year-end-unlimited-0-credits-2026-12-12",
       "infisical-homelab-license-202612",
       "infomaniak-ai-tools-rui-shi-kai-tong-ji-infomaniak-ai-tools-kimi",
+      "infomaniak-free-email-kdrive-20261223",
       "inpherio-free-api-20261222",
       "intel-tiber-ai-cloud-mian-fei-notebook-ceng-intel-tiber-ai-cloud",
       "intern-inkstone-token-plan-4-free-models",
@@ -2524,6 +2534,7 @@
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-wb-ec135-20261217",
       "ios-weight-diary-bmi-free-20261213",
+      "ios-weight-loss-tracker-lifetime-free-20261223",
       "ios-wifox-free-20261222",
       "ios-wonder-circuits-free-20261220",
       "ios-workplan-calendar-free-20261215",
@@ -2862,6 +2873,7 @@
       "oo-diskimage22-free-serial",
       "openai-academic-researchers-50k",
       "openai-chatgpt-business-zhuang-cha-jian-song-gong-zuo-gpt",
+      "openai-chatgpt-pro-business-api-credits-20261223",
       "openai-chatgpt-team-wang-ye-duan-yi-ge-yue-gpt",
       "openai-codex-da-xue-sheng-ji-hua-mei-openai-codex-da-xue-sheng",
       "openai-codex-for-open-source-2026-12",
@@ -3172,6 +3184,7 @@
       "sevalla-20-credits-static-free-20261209",
       "shang-tang-ri-xin-sensenova-token-plan-gong-ce-qi-token-plan-zi",
       "shang-tang-xiao-huan-xiong-mian-fei-ban-shang-tang-xiao-huan",
+      "shapefs-free-15gb-agent-drive-20261223",
       "sharewareonsale-100off-bundle-20261207",
       "sheep-emojis-ios-free-202612",
       "shimo-private-free-5-seats",
@@ -3227,6 +3240,7 @@
       "stampthis-pro-lifetime-202612",
       "starship-troopers-free-weekend-20261205",
       "steam-call-of-juarez-gunslinger-free-20261211",
+      "steam-cyberarena-free-keep-20261229",
       "steam-dying-light-hellraid-free-2026-12-14",
       "steam-europa-universalis-v-free-weekend-20261217",
       "steam-free-dlc-edge-warships-202612",
@@ -3431,6 +3445,7 @@
       "trae-agent-team-free-20261220",
       "trae-agent-team-member-free-2026-12-20",
       "trae-agentteam-free-20261220",
+      "trae-cn-kimi-k32-flash-newuser-20261226",
       "trae-cn-kuka-t-free-2026-12",
       "trae-cn-kuka-t-free-20261217",
       "trae-cn-minimax-m4-2026-12-10",
@@ -3758,6 +3773,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-23T03:24:28.357Z"
+    "freshestAt": "2026-12-23T03:54:27.732Z"
   }
 }
