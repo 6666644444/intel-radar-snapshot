@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T01:24:45+08:00",
+  "generatedAt": "2026-12-24T01:54:50+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-23T17:24:27.388Z"
+      "exportedAt": "2026-12-23T17:54:26.249Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T01:24:28.210+08:00"
+      "exportedAt": "2026-12-24T01:54:28.151+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-23T17:24:27.388Z",
+    "updatedAt": "2026-12-23T17:54:26.249Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -555,7 +555,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T01:24:28.210+08:00",
+    "updatedAt": "2026-12-24T01:54:28.151+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -582,30 +582,30 @@
         "stableId": "alipay-ai-welfare-club-20261222"
       },
       {
+        "title": "支付宝 AI 福利社：8家品牌免费体验权益（至12月28日）",
+        "score": 88,
+        "endsAt": "2026-12-28",
+        "claimUrl": null,
+        "provider": "支付宝",
+        "stableId": "alipay-ai-welfare-2026-12-28"
+      },
+      {
         "title": "阿里云双十二：新用户超 7000 万免费 Token + 160+ 云产品 0 元试用",
         "score": 88,
         "endsAt": "2026-12-30",
         "claimUrl": null,
         "provider": "阿里云",
         "stableId": "1197"
-      },
-      {
-        "title": "阿里云双十二：新用户超7000万免费Token + 176款产品免费试用",
-        "score": 88,
-        "endsAt": "2026-12-30 24:00",
-        "claimUrl": "https://free.aliyun.com/product/ai",
-        "provider": "阿里云",
-        "stableId": "aliyun-double12-free-tokens-20261230"
       }
     ],
     "totals": {
-      "offers": 3215,
-      "active": 876,
+      "offers": 3230,
+      "active": 884,
       "verified": 51,
-      "unverified": 1782,
+      "unverified": 1788,
       "expired": 364,
       "queue": 522,
-      "expiredExcluded": 26
+      "expiredExcluded": 28
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1253,6 +1253,7 @@
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alibaba-cloud-ai-catalyst-2b-20261210",
       "alipay-ai-fulishe-zhipu-7day-20261220",
+      "alipay-ai-welfare-2026-12-28",
       "alipay-ai-welfare-club-20261222",
       "alipay-aifuli-zhipu-glm-trial-2026-12",
       "alipay-free-1kwh-2026-12",
@@ -1716,6 +1717,7 @@
       "devin-indie-game-devs-20261206",
       "devin-red-team-free-scan-20261209",
       "devin-startups-15k-20261205",
+      "devin-startups-holiday-2027-01-03",
       "devin-startups-holiday-bots-2000-jan3",
       "devin-startups-holiday-bots-2026-12",
       "devin-startups-holiday-bots-20270103",
@@ -1806,6 +1808,7 @@
       "epic-dungeon-clawler-20261223",
       "epic-dungeon-clawler-free-20261223",
       "epic-dungeon-clawler-free-20261224",
+      "epic-fortune-seller-2026-12-25",
       "epic-free-strange-antiquities-hidden-world-20261211",
       "epic-games-epic-strange-antiquities-qi-wu-zhai",
       "epic-graveyard-keeper-20261221",
@@ -2307,6 +2310,7 @@
       "huawei-codearts-checkin-2026-12",
       "huawei-codearts-checkin-202612",
       "huawei-codearts-checkin-20261231",
+      "huawei-codearts-checkin-300-2026-12-31",
       "huawei-codearts-checkin-50-20261231",
       "huawei-codearts-checkin-50-register-300",
       "huawei-codearts-checkin-50-register-300-2026-12-31",
@@ -2358,6 +2362,7 @@
       "inception-100m-tokens-shutdown-2026-12-28",
       "inception-100m-tokens-shutdown-20261228",
       "inception-labs-inception-mei-ge-xin-api-key-song-1-1-yi-tokens",
+      "inception-mercury-100m-2026-12-28",
       "inception-mercury-100m-20261207",
       "inception-mercury-100m-tokens-20261228",
       "inception-mercury-100m-tokens-shutdown-2026-12-28",
@@ -2409,6 +2414,7 @@
       "ios-daming-wannianli-vip-20261219",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
+      "ios-decimal-free-2026-12-23",
       "ios-decimal-free-20261212",
       "ios-devgantry-free-20261213",
       "ios-dictionbot-free-20261212",
@@ -2478,6 +2484,7 @@
       "ios-markdown-master-free-20261220",
       "ios-math-solver-pro-free-20261215",
       "ios-medicinetimes-pro-20261219",
+      "ios-mind-sutra-free-2026-12-22",
       "ios-minpick-free-20261214",
       "ios-moment-pro-camera-ii-free-20261212",
       "ios-moni-yangwa-pro-lifetime-20261212",
@@ -2688,6 +2695,7 @@
       "linuxdo-gpt-image-key-20261221",
       "linuxdo-hk-4c4g-server-lottery-20261224",
       "linuxdo-hk-lottery-20261224",
+      "linuxdo-hk-server-lottery-2026-12-24",
       "linuxdo-hk-server-lottery-3413879",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
@@ -2928,6 +2936,7 @@
       "openference-api-glm-jin-ri-zui-hou-yi-glm",
       "openhands-100-credits-202612",
       "openhands-cloud-100-credits-apply-2026-12",
+      "openhands-cloud-100usd-apply",
       "openhands-cloud-100usd-apply-20261222",
       "openrouter-flint-11-free-20261214",
       "openrouter-free-mian-fei-mo-xing-openrouter",
@@ -2988,6 +2997,7 @@
       "pitchnet-1-0-free-open-source-20261210",
       "pixai-credits-codes-20261221",
       "pixai-free-credit-codes-linuxdo-2026-12-21",
+      "pixai-free-credits-codes-2026-12-21",
       "pixlr-ji-chu-zai-xian-xiu-tu-shi-yong-20-zhang",
       "pixverse-60-credits-zhi-hou-30-credits-60credits",
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
@@ -3031,6 +3041,7 @@
       "qingqing-ios-lifetime-pro-code-20261219",
       "qingqing-pro-lifetime-code-20261231",
       "qiniu-conatus-daily",
+      "qiniu-conatus-daily-100m-2026-12-31",
       "qiniu-conatus-daily-100m-20261208",
       "qiniu-conatus-daily-100m-20261231",
       "qiniu-conatus-daily100m-20261205",
@@ -3107,6 +3118,7 @@
       "replit-pro-2months-enterprise-20261231",
       "replit-pro-2months-holiday-20261231",
       "replit-pro-2months-work-email-20261231",
+      "replit-pro-free-2months-2026-12-31",
       "replit-pro-free-2months-20261231",
       "replit-starter-dang-agent-yong-liang-wei-mei-ri",
       "requesty-200-requests-daily-20261208",
@@ -3212,6 +3224,7 @@
       "sensetime-raccoon-9000-credits-minimax-m4",
       "sensetime-raccoon-newuser-9000",
       "sensetime-xiaohuanxiong-9000",
+      "sensetime-xiaohuanxiong-9000-2027-01-10",
       "sensetime-xiaohuanxiong-9000-credits-2026-12",
       "sensetime-xiaohuanxiong-9000-points-20261210",
       "sensetime-xiaohuanxiong-newuser-points",
@@ -3394,6 +3407,7 @@
       "tencent-openclaw-free-1mo-20261224",
       "tencent-openclaw-free-1month-20261224",
       "tencent-openclaw-free-server-2026-12",
+      "tencent-openclaw-free-server-2026-12-24",
       "tencent-openclaw-free-server-20261224",
       "tencent-openclaw-qclaw-free-server-20261224",
       "tencent-openclaw-server-20261224",
@@ -3635,6 +3649,7 @@
       "wechat-growth-plan-ai-pack-20261231",
       "wechat-licaitong-1rmb-10rmb-20261207",
       "wechat-mini-program-growth",
+      "wechat-miniprogram-growth-10b-2026-12-31",
       "wechat-miniprogram-growth-10b-token-2026-12",
       "wechat-miniprogram-growth-10b-tokens",
       "wechat-miniprogram-growth-1b-token-2026",
@@ -3827,6 +3842,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-23T17:24:27.388Z"
+    "freshestAt": "2026-12-23T17:54:26.249Z"
   }
 }
