@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T07:25:00+08:00",
+  "generatedAt": "2026-12-24T07:54:54+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-23T23:24:29.756Z"
+      "exportedAt": "2026-12-23T23:54:28.959Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T07:24:31.536+08:00"
+      "exportedAt": "2026-12-24T07:54:30.252+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-23T23:24:29.756Z",
+    "updatedAt": "2026-12-23T23:54:28.959Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -555,7 +555,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T07:24:31.536+08:00",
+    "updatedAt": "2026-12-24T07:54:30.252+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -564,6 +564,14 @@
         "claimUrl": null,
         "provider": "腾讯云",
         "stableId": "tencent-openclaw-free-1m-migrate-3m-20261224"
+      },
+      {
+        "title": "支付宝AI福利社智谱7天卡蚂蚁MaaS等12月28日关窗",
+        "score": 90,
+        "endsAt": "2026-12-28",
+        "claimUrl": null,
+        "provider": "支付宝等8家",
+        "stableId": "alipay-ai-welfare-club-20261228"
       },
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -582,14 +590,6 @@
         "stableId": "keenable-search-api-100k-monthly"
       },
       {
-        "title": "腾讯云 OpenClaw 云服务器免费 30 天（迁移再续 3 个月）今日截止",
-        "score": 88,
-        "endsAt": "2026-12-24T23:59:00+08:00",
-        "claimUrl": "https://cloud.tencent.com/act/pro/datamigration",
-        "provider": "腾讯云",
-        "stableId": "tencent-openclaw-free-server-20261224"
-      },
-      {
         "title": "支付宝 AI 福利社：智谱 7 天免费体验卡（12/22上线，至12/28）",
         "score": 88,
         "endsAt": "2026-12-28",
@@ -599,13 +599,13 @@
       }
     ],
     "totals": {
-      "offers": 3238,
-      "active": 892,
+      "offers": 3249,
+      "active": 894,
       "verified": 51,
-      "unverified": 1789,
+      "unverified": 1795,
       "expired": 367,
       "queue": 522,
-      "expiredExcluded": 24
+      "expiredExcluded": 27
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1677,6 +1677,7 @@
       "ctyun-cloud-pc-free-1month-20261230",
       "ctyun-research-gpu-7d",
       "ctyun-s7-zero",
+      "cuephoto-pro-3months-code-20270101",
       "cursor-hobby-tab-bu-quan-shao-liang-agent-qing-qiu",
       "cursor-xian-kan-ni-shi-na-lei-zhang-hu",
       "cutout-9-free-2026-12",
@@ -1707,6 +1708,7 @@
       "deepseek-harness-deng-lu-ji-ling-6-zeng-deepseek",
       "denoise-projects-2-pro-free-20261217",
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
+      "devin-chatgpt-200-credit-20270103",
       "devin-cli-swe21-free-20261209",
       "devin-for-startups-15000",
       "devin-for-startups-15000-credit-2026-12",
@@ -1730,6 +1732,7 @@
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
       "dl-new-free-10m-deepseek-weekly-20261216",
+      "dlnew-weekly-10m-tokens",
       "dnshe-free-subdomain-unverified-20261223",
       "docker-sandbox-250-credit-20270131",
       "docker-sandbox-250usd-credit-20270131",
@@ -2595,6 +2598,7 @@
       "jetbrains-ai-assistant-mian-fei-ban-jetbrains-ai-assistant-3-ci",
       "jetbrains-junie-lite-free",
       "jetbrains-junie-lite-free-202612",
+      "jetbrains-junie-lite-free-20261231",
       "ji-meng-ai-yong-hu-mei-ri-yue-zeng-song-60-90-ji-fen",
       "ji-shi-she-ji-guan-fang-kou-jing-ji-chu-ban-yong",
       "jie-yue-xing-chen-stepaudio-3-yu-yin-stepfun-kai-fang-ping-tai",
@@ -2640,6 +2644,7 @@
       "kimi-for-science-20000-api-20261208",
       "kimi-for-science-20261208",
       "kimi-ppt-zhu-shou-ban-jin-3-ci-sheng-cheng-3-ci-kimi",
+      "kimi-subscriber-quota-reset-20261223",
       "kimi-wang-ye-app-shi-yong-kimi-k2-shou-kimi",
       "kimi-yue-zhi-an-mian-kimi-49-yuan-kimi",
       "kiro-10000-bonus-credits-20270131",
@@ -2702,6 +2707,7 @@
       "linuxdo-hk-4c4g-server-lottery-20261224",
       "linuxdo-hk-lottery-20261224",
       "linuxdo-hk-server-lottery-2026-12-24",
+      "linuxdo-hk-server-lottery-20261224",
       "linuxdo-hk-server-lottery-3413879",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
@@ -2842,6 +2848,7 @@
       "moss-live-11-free-20261220",
       "moss-live-11-free-api-20261220",
       "moss-live-11-limited-free-202612",
+      "moss-mova-11-zero-credits",
       "moss-vl-free",
       "motiff-miao-duo-gai-chan-pin-yi-ting-zhi-fu-wu",
       "moviejack-free-year-20261215",
@@ -2907,6 +2914,7 @@
       "novita-ai-xin-yong-hu-sandbox-zeng-jin-novita-ai-sandbox-zeng",
       "nscc-100m-newuser-20261205",
       "nubobot-siteglade-7day-free-20261213",
+      "nutrient-500-api-credits",
       "nutrient-data-extraction-500-credits",
       "nuwax-login-4000-credits-free-cloud-pc-2026-12-11",
       "nvidia-build-nvidia-com-nim-api-nvidia-build-nvidia-com-000-ci",
@@ -2953,6 +2961,7 @@
       "openrouter-intellect-4-free-20261219",
       "openrouter-intellect4-free-20261219",
       "openrouter-intellect4-free-20261220",
+      "openrouter-inworld-realtime-free-20261231",
       "opper-kolibri-free",
       "oppo-xiao-bu-zhu-shou-wang-ye-ban-deng-lu-oppo-yi-jia-realme",
       "opusclip-dang-60-fen-zhong-shi-pin-chu-li-60-fen-zhong",
@@ -3660,6 +3669,7 @@
       "wechat-miniprogram-growth-10b-2026-12-31",
       "wechat-miniprogram-growth-10b-token-2026-12",
       "wechat-miniprogram-growth-10b-tokens",
+      "wechat-miniprogram-growth-1b-20261231",
       "wechat-miniprogram-growth-1b-token-2026",
       "wechat-miniprogram-growth-1b-token-20261231",
       "wechat-miniprogram-growth-ai-pack-20261213",
@@ -3737,6 +3747,7 @@
       "workbuddy-intl-deepseek-free-20261214",
       "workbuddy-intl-deepseek-free-20261231",
       "workbuddy-intl-deepseek-v41-flash-free-2026-12-31",
+      "workbuddy-intl-kimi-k32-flash-free-20261226",
       "workbuddy-intl-newuser-250-credits-20261215",
       "wps-ai-zhu-ce-yong-hu-mei-ri-xiang-ai",
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
@@ -3850,6 +3861,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-23T23:24:29.756Z"
+    "freshestAt": "2026-12-23T23:54:28.959Z"
   }
 }
