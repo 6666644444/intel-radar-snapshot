@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T15:24:52+08:00",
+  "generatedAt": "2026-12-24T15:55:07+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-24T07:24:27.271Z"
+      "exportedAt": "2026-12-24T07:54:29.123Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T15:24:29.620+08:00"
+      "exportedAt": "2026-12-24T15:54:30.929+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 12,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-24T07:24:27.271Z",
+    "updatedAt": "2026-12-24T07:54:29.123Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -307,8 +307,16 @@
   },
   "reset": {
     "title": "Reset Radar",
-    "updatedAt": "2026-12-14T16:00:00.000Z",
+    "updatedAt": "2026-12-24T00:24:00.000Z",
     "latest": [
+      {
+        "id": "219",
+        "title": "单一来源称Tibo于12月24日暗示Codex可能进行假日额度重置",
+        "grade": "B",
+        "occurredAt": "2026-12-24T00:24:00.000Z",
+        "product": "Codex",
+        "sourceUrl": "https://resetnow.ai/en/events/2026-12-24-codex-holiday-reset-teaser/"
+      },
       {
         "id": "135",
         "title": "Google Antigravity官方更新日志12月15日新增手动计划刷新功能",
@@ -324,19 +332,11 @@
         "occurredAt": "2026-12-14T00:00:00.000Z",
         "product": "Antigravity",
         "sourceUrl": "https://discuss.ai.google.dev/t/claude-quota-timer-stuck-on-refresh-in-less-than-a-minute/214808"
-      },
-      {
-        "id": "212",
-        "title": "多源称ChatGPT与Codex自12月14日起在Plus、Pro与Business套餐共享统一用量额度",
-        "grade": "A",
-        "occurredAt": "2026-12-13T16:00:00.000Z",
-        "product": "ChatGPT / Codex",
-        "sourceUrl": "https://promptwises.com/guides/chatgpt-usage-limits"
       }
     ],
     "totals": {
-      "events": 212,
-      "confirmed": 86,
+      "events": 213,
+      "confirmed": 87,
       "pending": null,
       "products": null
     },
@@ -460,6 +460,7 @@
       "216",
       "217",
       "218",
+      "219",
       "23",
       "28",
       "29",
@@ -557,7 +558,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T15:24:29.620+08:00",
+    "updatedAt": "2026-12-24T15:54:30.929+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -601,13 +602,13 @@
       }
     ],
     "totals": {
-      "offers": 3278,
-      "active": 902,
+      "offers": 3290,
+      "active": 911,
       "verified": 51,
-      "unverified": 1814,
+      "unverified": 1816,
       "expired": 398,
       "queue": 526,
-      "expiredExcluded": 2
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1168,6 +1169,7 @@
       "3397",
       "3398",
       "3399",
+      "3400",
       "348",
       "352",
       "356",
@@ -1229,6 +1231,7 @@
       "aceframe-feedback-30d-pro-free",
       "acestes-cloud-free-trial-giveaway-20261216",
       "across-obelisk-free-weekend-20261205",
+      "adc-capcut-30000-2026",
       "adc-capcut-ai-30000-credits-20270305",
       "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
@@ -1261,6 +1264,7 @@
       "aiva-mian-fei-ban-ai-zuo-qu-mei-aiva-ban-3-ci",
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alibaba-cloud-ai-catalyst-2b-20261210",
+      "alipay-ai-dec28",
       "alipay-ai-fulishe-zhipu-7day-20261220",
       "alipay-ai-welfare-2026-12-28",
       "alipay-ai-welfare-club-20261222",
@@ -1615,6 +1619,7 @@
       "claude-holiday-double-usage-20261221",
       "claude-holiday-double-usage-20270103",
       "claude-holiday-double-usage-guest-pass-2026-12",
+      "claude-holiday-jan3",
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
@@ -1735,6 +1740,7 @@
       "devin-startups-holiday-bots-2000-jan3",
       "devin-startups-holiday-bots-2026-12",
       "devin-startups-holiday-bots-20270103",
+      "devin-startups-jan3",
       "devin-swe-2-1-free-2026-12-09",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
@@ -1824,6 +1830,7 @@
       "epic-dungeon-clawler-free-20261223",
       "epic-dungeon-clawler-free-20261224",
       "epic-fortune-seller-2026-12-25",
+      "epic-fortune-seller-dec25",
       "epic-fortune-seller-free-20261224",
       "epic-fortune-seller-free-20261225",
       "epic-free-strange-antiquities-hidden-world-20261211",
@@ -2872,6 +2879,7 @@
       "moss-live-11-limited-free-202612",
       "moss-mova-11-free-api-202612",
       "moss-mova-11-zero-credits",
+      "moss-mova-free",
       "moss-vl-free",
       "motiff-miao-duo-gai-chan-pin-yi-ting-zhi-fu-wu",
       "moviejack-free-year-20261215",
@@ -2992,6 +3000,7 @@
       "opusclip-mian-fei-ban-mei-yue-60-ji-opusclip-ban-60-ji-fen",
       "oracle-always-free",
       "orcarouter-glm-5-4-economy-20261209",
+      "oss-club-instabox-500-2026",
       "otter-ai-ji-chu-ban-mian-fei-mei-otter-ai-ji-chu-ban-300-fen",
       "outsystems-aws-cert-exam-draw-20261213",
       "overhead-ios-free-20261221",
@@ -3072,6 +3081,7 @@
       "pureide-beta-60-credits-20261209",
       "puter-js-mian-fei-diao-yong-gpt-claude-puter-js-gpt",
       "pwr-450-credits-20261212",
+      "pwsafe2-dec24",
       "pxxl-free-paas-20261222",
       "qdrant-cloud-mian-fei-ji-qun-xiang-liang-qdrant-cloud-ji-qun-1gb",
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
@@ -3611,6 +3621,7 @@
       "unstructured-10000-pages-free",
       "unstructured-personal-150-credit",
       "unstructured-wen-dang-jie-xi-api-mian-fei-unstructured-wen-dang",
+      "upchin-lifetime-jan15",
       "uppcoder-spark-free-20261212",
       "uppcoder-spark-free-20261219",
       "upscayl-hou-duan-agplv3-kai-yuan-wan-quan-wu",
@@ -3734,6 +3745,7 @@
       "wiro-students-200-usd-credits",
       "wise-care-365-pro-lifetime-winningpc-20261207",
       "wise-folder-hider-pro-free-20261206",
+      "wisecleaner-dec24",
       "wisecleaner-hasleo-wintousb-20261205",
       "wisecleaner-magic-recovery-key-20261207",
       "wisecleaner-magic-recovery-key-20261209",
@@ -3785,6 +3797,7 @@
       "wuwen-ai-45m-tokens-dec-20261209",
       "wuwen-ai-dec-token-ticket-45m-20261205",
       "wuxiankeneng-api-05-20261219",
+      "x-premium-14day",
       "x-premium-trial-14d-20261223",
       "x6ai-linuxdo-2000-credits-202612",
       "xai-grok-api-zhu-ce-zeng-jin-xin-zhang-hao-zhu-ce-ji-song-yue",
@@ -3892,6 +3905,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-24T07:24:27.271Z"
+    "freshestAt": "2026-12-24T07:54:29.123Z"
   }
 }
