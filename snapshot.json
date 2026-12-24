@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T05:25:23+08:00",
+  "generatedAt": "2026-12-25T05:54:41+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-24T21:24:33.003Z"
+      "exportedAt": "2026-12-24T21:54:25.190Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-24T21:54:25.746Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T05:24:35.148+08:00"
+      "exportedAt": "2026-12-25T05:54:27.114+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 14,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-24T21:24:33.003Z",
+    "updatedAt": "2026-12-24T21:54:25.190Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -339,8 +339,8 @@
     "totals": {
       "events": 216,
       "confirmed": 89,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -563,7 +563,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T05:24:35.148+08:00",
+    "updatedAt": "2026-12-25T05:54:27.114+08:00",
     "top": [
       {
         "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
@@ -607,10 +607,10 @@
       }
     ],
     "totals": {
-      "offers": 3361,
-      "active": 935,
+      "offers": 3373,
+      "active": 940,
       "verified": 51,
-      "unverified": 1851,
+      "unverified": 1858,
       "expired": 405,
       "queue": 526,
       "expiredExcluded": 9
@@ -1182,7 +1182,6 @@
       "3430",
       "3431",
       "3432",
-      "3433",
       "3434",
       "3435",
       "3436",
@@ -1193,7 +1192,6 @@
       "3461",
       "3462",
       "3463",
-      "3464",
       "3465",
       "3466",
       "3467",
@@ -1304,6 +1302,7 @@
       "alipay-ai-welfare-20261228",
       "alipay-ai-welfare-club-20261222",
       "alipay-ai-welfare-club-20261228",
+      "alipay-ai-welfare-zhipu-antmaas-20261228",
       "alipay-aifuli-zhipu-glm-trial-2026-12",
       "alipay-free-1kwh-2026-12",
       "alipay-maas-1000-points-20261218",
@@ -1389,6 +1388,7 @@
       "anyscale-xin-zhang-hao-song-100-suan-li",
       "anythingllm-zhuo-mian-ban-mit-kai-yuan-wan-quan",
       "aomei-21apps-20270108",
+      "aomei-backupper-pro-xmas-20270108",
       "aomei-christmas-2026-20261210",
       "aomei-christmas-2026-21-apps-free",
       "aomei-christmas-2026-21apps",
@@ -1655,6 +1655,7 @@
       "claude-guest-pass-7day-pro-20261221",
       "claude-holiday-2026-2x",
       "claude-holiday-2026-double-usage-reset",
+      "claude-holiday-2x-reset-20261225",
       "claude-holiday-2x-reset-guestpass-jan3",
       "claude-holiday-double-usage-20261221",
       "claude-holiday-double-usage-20270103",
@@ -1771,6 +1772,7 @@
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
       "devin-chatgpt-200-cloud-credit-20270103",
       "devin-chatgpt-200-credit-20270103",
+      "devin-chatgpt-200credit-20270103",
       "devin-chatgpt-200usd-cloud-20270103",
       "devin-cli-swe21-free-20261209",
       "devin-for-startups-15000",
@@ -1796,6 +1798,7 @@
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
       "dl-new-free-10m-deepseek-weekly-20261216",
+      "dlnew-free-10m-weekly",
       "dlnew-weekly-10m-tokens",
       "dnshe-free-subdomain-unverified-20261223",
       "docker-sandbox-250-credit-20270131",
@@ -1900,6 +1903,7 @@
       "epic-plateup-free-20261220",
       "epic-sandrock-20261218",
       "epic-sandrock-free-20261218",
+      "epic-sea-of-stars-sunset-20261226",
       "epic-sea-of-stars-sunset-free-20261226",
       "epic-skull-and-bones-deluxe-2026-12",
       "epic-skull-and-bones-deluxe-202612",
@@ -1953,6 +1957,7 @@
       "firefox-builtin-vpn-unlimited-20270131",
       "fireworks-ai-zhu-ce-zi-dong-huo-de-1-wu-100-wan-token",
       "fireworks-buildathon-nexus-pro-40credits-20261213",
+      "fireworks-free-training-20270107",
       "fireworks-free-training-inkling-glm-20270107",
       "fireworks-glimmer-free-finetune-20261207",
       "fireworks-nexus-pro-free-trial-1w-2026-12",
@@ -2397,6 +2402,7 @@
       "huawei-codearts-checkin-credits-20261231",
       "huawei-codearts-credits",
       "huawei-codearts-daily-50-register-300-20261231",
+      "huawei-codearts-daily-checkin-20261231",
       "huawei-codearts-new-user-300-points-20261231",
       "huawei-codearts-signin-50",
       "huawei-codearts-skill-contest",
@@ -2450,6 +2456,7 @@
       "inception-mercury-100m-tokens-shutdown-20261228",
       "inception-mercury-2-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
+      "inferaft-5m-daily-20270330",
       "inferaft-5m-tokens-day-20261219",
       "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
@@ -2487,6 +2494,7 @@
       "ios-calorie-one-facetone-lifetime-20261220",
       "ios-cerevault-free-20261220",
       "ios-chat-wrapped-2026-lifetime-free",
+      "ios-chat-wrapped-lore-lifetime-20261225",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
       "ios-cogitus-unlock-all-free-20261220",
@@ -2941,6 +2949,7 @@
       "moss-live-11-free-api-20261220",
       "moss-live-11-limited-free-202612",
       "moss-mova-11-free-0-credits",
+      "moss-mova-11-free-0credits",
       "moss-mova-11-free-api-202612",
       "moss-mova-11-zero-credits",
       "moss-mova-free",
@@ -3161,6 +3170,7 @@
       "qiniu-conatus-daily-100m-20261208",
       "qiniu-conatus-daily-100m-20261231",
       "qiniu-conatus-daily100m-20261205",
+      "qiniu-conatus-free-100m-20261231",
       "qiniu-conatus-free-100m-daily-20261231",
       "qiniu-conatus-free-20261231",
       "qiniu-conatus-free-daily-100m",
@@ -3546,6 +3556,7 @@
       "tencent-tokenhub-newcomer-free-tokens-2026",
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
+      "tencent-tokenhub-newuser-1m-20261231",
       "tencent-tokenhub-newuser-2026-12-31",
       "tencent-tokenhub-newuser-20261231",
       "tencent-tokenhub-newuser-2m-2026",
@@ -3863,6 +3874,7 @@
       "workbuddy-intl-deepseek-free-20261214",
       "workbuddy-intl-deepseek-free-20261231",
       "workbuddy-intl-deepseek-v41-flash-free-2026-12-31",
+      "workbuddy-intl-kimi-k32-flash-20261226",
       "workbuddy-intl-kimi-k32-flash-free-20261226",
       "workbuddy-intl-newuser-250-credits-20261215",
       "workbuddy-kimi-k32-flash-20261226",
@@ -3981,6 +3993,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-24T21:24:33.003Z"
+    "freshestAt": "2026-12-24T21:54:25.190Z"
   }
 }
