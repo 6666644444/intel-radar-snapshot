@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T21:24:37+08:00",
+  "generatedAt": "2026-12-24T21:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-24T13:24:22.892Z"
+      "exportedAt": "2026-12-24T13:54:26.548Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-24T13:24:23.290Z"
+      "exportedAt": "2026-12-24T13:54:26.943Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T21:24:25.081+08:00"
+      "exportedAt": "2026-12-24T21:54:28.460+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 9,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-24T13:24:22.892Z",
+    "updatedAt": "2026-12-24T13:54:26.548Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -562,7 +562,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T21:24:25.081+08:00",
+    "updatedAt": "2026-12-24T21:54:28.460+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -581,14 +581,6 @@
         "stableId": "modelscope-amd-mi300x-100h"
       },
       {
-        "title": "腾讯云OpenClaw云服务器免费1个月，迁移再续3个月（12月24日截止）",
-        "score": 88,
-        "endsAt": "2026-12-24 23:59",
-        "claimUrl": "https://cloud.tencent.com/act/pro/datamigration",
-        "provider": "腾讯云",
-        "stableId": "tencent-openclaw-free-server-20261224"
-      },
-      {
         "title": "支付宝 AI 福利社：智谱 7 天免费体验卡（12/22上线，至12/28）",
         "score": 88,
         "endsAt": "2026-12-28",
@@ -603,16 +595,24 @@
         "claimUrl": null,
         "provider": "支付宝",
         "stableId": "alipay-ai-welfare-2026-12-28"
+      },
+      {
+        "title": "阿里云双十二：新用户超 7000 万免费 Token + 160+ 云产品 0 元试用",
+        "score": 88,
+        "endsAt": "2026-12-30",
+        "claimUrl": null,
+        "provider": "阿里云",
+        "stableId": "1197"
       }
     ],
     "totals": {
-      "offers": 3316,
+      "offers": 3325,
       "active": 917,
       "verified": 51,
-      "unverified": 1833,
+      "unverified": 1842,
       "expired": 401,
       "queue": 526,
-      "expiredExcluded": 2
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1284,6 +1284,7 @@
       "alipay-ai-dec28",
       "alipay-ai-fulishe-zhipu-7day-20261220",
       "alipay-ai-welfare-2026-12-28",
+      "alipay-ai-welfare-20261228",
       "alipay-ai-welfare-club-20261222",
       "alipay-ai-welfare-club-20261228",
       "alipay-aifuli-zhipu-glm-trial-2026-12",
@@ -1633,6 +1634,7 @@
       "claude-guest-pass-7day-pro-2026-12-15",
       "claude-guest-pass-7day-pro-20261221",
       "claude-holiday-2026-2x",
+      "claude-holiday-2026-double-usage-reset",
       "claude-holiday-2x-reset-guestpass-jan3",
       "claude-holiday-double-usage-20261221",
       "claude-holiday-double-usage-20270103",
@@ -1650,6 +1652,7 @@
       "clawifi-free-tier-20261221",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
+      "clixad-daily-300k-credits-gemini-20270115",
       "cloady-free-tier-20261216",
       "clod-free-daily-20261219",
       "cloudbase-wechat-growth-plan-20261206",
@@ -1744,6 +1747,7 @@
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
       "devin-chatgpt-200-cloud-credit-20270103",
       "devin-chatgpt-200-credit-20270103",
+      "devin-chatgpt-200usd-cloud-20270103",
       "devin-cli-swe21-free-20261209",
       "devin-for-startups-15000",
       "devin-for-startups-15000-credit-2026-12",
@@ -1906,6 +1910,7 @@
       "fallout76-free-weekend-20261205",
       "fanatical-breathedge-free-20261219",
       "fanatical-letter-quest-free-20261215",
+      "fastai-newyear-floor-lottery-20261231",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
       "fathom-mian-fei-ban-ai-hui-yi-ji-fathom-ban",
       "feedmcp-trial-010usd-20261213",
@@ -2453,6 +2458,7 @@
       "ios-calm-down-now-free-20261212",
       "ios-calorie-one-facetone-lifetime-20261220",
       "ios-cerevault-free-20261220",
+      "ios-chat-wrapped-2026-lifetime-free",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
       "ios-cogitus-unlock-all-free-20261220",
@@ -2836,6 +2842,7 @@
       "meta-muse-ember-free-trial-20261209",
       "meta-muse-ember11-free-dec15-2026",
       "meta-muse-taiwan-open-free-20261210",
+      "meteoblue-christmas-point-plus-premium",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-azure-grant-nonprofits-2000-20261210",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
@@ -3193,6 +3200,7 @@
       "replit-pro-2mo-20261231",
       "replit-pro-2months-20261231",
       "replit-pro-2months-enterprise-20261231",
+      "replit-pro-2months-free-20261231",
       "replit-pro-2months-holiday-20261231",
       "replit-pro-2months-work-email-20261231",
       "replit-pro-free-2months-2026-12-31",
@@ -3690,6 +3698,7 @@
       "videoproc-christmas-advent-2026",
       "videoproc-christmas-advent-2026-20261206",
       "videoproc-christmas-advent-27-software-20261205",
+      "videoproc-christmas-advent-giveaway-2026",
       "videoproc-christmas-calendar-2026",
       "videoproc-christmas-giveaway-2026",
       "videoproc-christmas-giveaway-20261213",
@@ -3935,6 +3944,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-24T13:24:22.892Z"
+    "freshestAt": "2026-12-24T13:54:26.548Z"
   }
 }
