@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T10:24:48+08:00",
+  "generatedAt": "2026-12-24T10:54:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-24T02:24:23.296Z"
+      "exportedAt": "2026-12-24T02:54:31.673Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T10:24:24.661+08:00"
+      "exportedAt": "2026-12-24T10:54:45.930+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-24T02:24:23.296Z",
+    "updatedAt": "2026-12-24T02:54:31.673Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -555,7 +555,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T10:24:24.661+08:00",
+    "updatedAt": "2026-12-24T10:54:45.930+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -3872,6 +3872,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-24T02:24:23.296Z"
+    "freshestAt": "2026-12-24T02:54:31.673Z"
   }
 }
