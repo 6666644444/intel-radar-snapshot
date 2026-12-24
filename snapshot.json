@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T03:25:25+08:00",
+  "generatedAt": "2026-12-25T03:55:04+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-24T19:24:29.537Z"
+      "exportedAt": "2026-12-24T19:54:32.293Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T03:25:16.344+08:00"
+      "exportedAt": "2026-12-25T03:54:33.910+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 10,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-24T19:24:29.537Z",
+    "updatedAt": "2026-12-24T19:54:32.293Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 234,
+      "platforms": 235,
       "scored": 24,
       "purchasable": 4,
-      "pending": 315
+      "pending": 319
     },
     "allIds": [
       "api-108-186-180-92",
@@ -268,6 +268,7 @@
       "api-元启ai",
       "api-克劳德",
       "api-北辰-api",
+      "api-千流-api",
       "api-卡皮巴拉api",
       "api-可乐ai",
       "api-合聚api",
@@ -562,7 +563,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T03:25:16.344+08:00",
+    "updatedAt": "2026-12-25T03:54:33.910+08:00",
     "top": [
       {
         "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
@@ -606,13 +607,13 @@
       }
     ],
     "totals": {
-      "offers": 3352,
-      "active": 929,
+      "offers": 3361,
+      "active": 935,
       "verified": 51,
-      "unverified": 1848,
+      "unverified": 1851,
       "expired": 405,
       "queue": 526,
-      "expiredExcluded": 8
+      "expiredExcluded": 9
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -936,7 +937,6 @@
       "2724",
       "2725",
       "2726",
-      "2727",
       "2728",
       "2729",
       "2730",
@@ -1265,6 +1265,7 @@
       "acestes-cloud-free-trial-giveaway-20261216",
       "across-obelisk-free-weekend-20261205",
       "adc-capcut-30000-2026",
+      "adc-capcut-30000-credits-2027",
       "adc-capcut-ai-30000-credits-20270305",
       "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
@@ -1394,6 +1395,7 @@
       "aomei-christmas-2026-21tools",
       "aomei-christmas-21-20270108",
       "aomei-christmas-21-apps-free-jan8",
+      "aomei-christmas-21-free-20270108",
       "aomei-christmas-21-giveaway-20261205",
       "aomei-christmas-21-tools-2026-12",
       "aomei-christmas-21-tools-20261214-20270108",
@@ -1662,6 +1664,7 @@
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
       "claude-smb-workshop-max-1month-20261224",
+      "claude-smb-workshop-max-month",
       "claude-sonnet-56-free-default-20261221",
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
@@ -1672,6 +1675,7 @@
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
       "clixad-daily-300k-credits-gemini-20270115",
+      "clixad-daily-300k-free",
       "cloady-free-tier-20261216",
       "clod-free-daily-20261219",
       "cloudbase-wechat-growth-plan-20261206",
@@ -1896,6 +1900,7 @@
       "epic-plateup-free-20261220",
       "epic-sandrock-20261218",
       "epic-sandrock-free-20261218",
+      "epic-sea-of-stars-sunset-free-20261226",
       "epic-skull-and-bones-deluxe-2026-12",
       "epic-skull-and-bones-deluxe-202612",
       "epic-skull-and-bones-deluxe-20261217",
@@ -2221,6 +2226,7 @@
       "getip-tw-ipv6-free-20261214",
       "gforce-ob-ez-free-202612",
       "gforce-oberheim-ob-ez-free-20261216",
+      "ghostdock-cloud-trial-3days",
       "ghostdock-cloud-trial-3days-correction",
       "ghostdock-free-2c4g-50g-200h",
       "gigsky-visa-free-esim-20261208",
@@ -2463,6 +2469,7 @@
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
       "iobit-malware-fighter-14-pro-free-20261221",
+      "ios-4-lifetime-unlocks-free-20261223",
       "ios-adhd-reader-3rd-books-iap-free-20261216",
       "ios-agentaudit-pro-lifetime-free-20261218",
       "ios-agistly-pro-lifetime-free-20261215",
@@ -2933,6 +2940,7 @@
       "moss-live-11-free-20261220",
       "moss-live-11-free-api-20261220",
       "moss-live-11-limited-free-202612",
+      "moss-mova-11-free-0-credits",
       "moss-mova-11-free-api-202612",
       "moss-mova-11-zero-credits",
       "moss-mova-free",
@@ -3057,6 +3065,7 @@
       "oracle-always-free",
       "orcarouter-glm-5-4-economy-20261209",
       "oss-club-instabox-500-2026",
+      "oss-club-instabox-500-monthly",
       "otter-ai-ji-chu-ban-mian-fei-mei-otter-ai-ji-chu-ban-300-fen",
       "outsystems-aws-cert-exam-draw-20261213",
       "overhead-ios-free-20261221",
@@ -3655,6 +3664,7 @@
       "tt-voice-60-days-game-boost-20261206",
       "ttsmaker-dang-mei-zhou-20-000-zi-fu-bu-000-zi-fu",
       "tu-si-ai-she-qu-duan-ke-zai-xian-chu-tu-0-01-yuan",
+      "tunora-ios-cn-permanent-free-20261225",
       "turboscribe-mian-fei-dang-mei-tian-zhuan-xie-turboscribe-dang",
       "tutkit-chip-advent-20261211",
       "ua-topline-vocal-tune-free-20261231",
@@ -3971,6 +3981,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-24T19:24:29.537Z"
+    "freshestAt": "2026-12-24T19:54:32.293Z"
   }
 }
