@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T17:24:54+08:00",
+  "generatedAt": "2026-12-24T17:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-24T09:24:25.577Z"
+      "exportedAt": "2026-12-24T09:54:25.059Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-24T09:24:25.866Z"
+      "exportedAt": "2026-12-24T09:54:25.359Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T17:24:27.369+08:00"
+      "exportedAt": "2026-12-24T17:54:26.835+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-24T09:24:25.577Z",
+    "updatedAt": "2026-12-24T09:54:25.059Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -560,7 +560,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T17:24:27.369+08:00",
+    "updatedAt": "2026-12-24T17:54:26.835+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -604,10 +604,10 @@
       }
     ],
     "totals": {
-      "offers": 3290,
+      "offers": 3303,
       "active": 911,
       "verified": 51,
-      "unverified": 1816,
+      "unverified": 1828,
       "expired": 398,
       "queue": 526,
       "expiredExcluded": 3
@@ -1497,6 +1497,7 @@
       "bandwagonhost-vps-lottery-2026-12-18",
       "base44-mian-fei-dang-mei-yue-25-tiao-base44-dang",
       "baseten-zhu-ce-zeng-jin-xin-jian-workspace-yi-ci-xing-huo-zeng",
+      "bazaarlink-free-api-60-units-20261224",
       "beautiful-ai-student-pro-12mo-2026-12",
       "beautiful-ai-student-pro-12mo-20261215",
       "bee-cell-free-2m-tokens-202612",
@@ -2201,9 +2202,11 @@
       "glm-coding-plan-trial-card-202612",
       "glm-coding-trial-2000",
       "glm-coding-trial-card",
+      "gname-free-eucc-domains-20261224",
       "godsagent-ace-free-20261207",
       "gog-circle-empires-free-20261221",
       "gog-overclocked-a-history-of-violence",
+      "goodnotes-cn-permanent-member-20261224",
       "google-ai-hidden-trial-offerid-20261209",
       "google-ai-pro-cloudshell-bypass",
       "google-ai-pro-coursera-3months-20261231",
@@ -2297,6 +2300,7 @@
       "hanzo-5usd",
       "happy-scribe-mian-fei-dang-hui-yi-lu-happy-scribe-dang-10-fen",
       "happycapy-mian-fei-dang-yun-duan-sha-he-happycapy-dang",
+      "hasdata-free-plan-1000-20261224",
       "hasleo-disk-clone-pro-1yr-giveaway-20261210",
       "hasleo-disk-clone-pro-free-20261211",
       "hasleo-wintousb-1yr-wisecleaner-20261206",
@@ -2618,6 +2622,7 @@
       "iproyal-scraping-500-credits-20261231",
       "ipv64-ddns",
       "ipv64-free-ddns-20261205",
+      "iqiyi-gold-vip-cloud-20261224",
       "isaacus-song-100-api",
       "itch-inflation-free-2026-12",
       "itch-islandbar-free-2026-12",
@@ -2706,6 +2711,7 @@
       "langsmith-plus-free-new-subscribers-2026-12-31",
       "langsmith-plus-free-seat-2026-12-31",
       "languagetool-liang-tiao-chan-pin-xian-liang-tao-e-000-zi-fu",
+      "lark-free-beta-license-20261231",
       "leaflow-fleet-free",
       "leaflow-fleet-free-20261205",
       "leawo-dvd-copy-1y-free-20261215",
@@ -2741,6 +2747,7 @@
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
+      "livenow-basss-free-20261231",
       "liveterminal-1year-free-unverified-20261231",
       "liveterminal-2c4g-free-12months-kyc",
       "liveterminal-free-1year-2c4g-202612",
@@ -2764,6 +2771,7 @@
       "luma-dream-machine-dang-wei-xian-liang-ji-fen-guan-fang-5-ci",
       "lumen5-mian-fei-dang-ai-wen-zhang-zhuan-lumen5-dang-0-mei-yuan",
       "mac-deskcover-paid-free-20261216",
+      "mac-waerfa-christmas-pool-20261225",
       "macaly-mian-fei-dang-ai-jian-zhan-agent-macaly-dang-100-wan",
       "macrorit-data-wiper-pro-892-free-key-20261209",
       "magic-ntfs-mac-basic-lifetime-20261216",
@@ -3075,6 +3083,7 @@
       "prized-30usd",
       "process-street-dash-100usd-2026-12",
       "processon-zhang-hao-ke-bian-ji-de-wen-jian",
+      "promigence-invite-10usd-20261224",
       "proton-pass-basic-free-team",
       "proton-translate-free-20261221",
       "public-ai-inference-utility-xin-zhang-hao-2-mei-ge-xin-zhang",
@@ -3292,6 +3301,7 @@
       "sharewareonsale-100off-bundle-20261207",
       "sheep-emojis-ios-free-202612",
       "shimo-private-free-5-seats",
+      "shunde-compute-voucher-50m-20261224",
       "shuyanai-signup-500k-tokens",
       "sichuan-telecom-free-phone-credit-20261209",
       "sightengine-mian-fei-dang-tu-xiang-wen-ben-sightengine-dang",
@@ -3783,6 +3793,7 @@
       "workbuddy-free-20261214",
       "workbuddy-hy4-flash-free",
       "workbuddy-hy4-flash-free-20261231",
+      "workbuddy-hy41-flash-free-20270131",
       "workbuddy-intl-checkin-credits",
       "workbuddy-intl-daily-checkin-20261216",
       "workbuddy-intl-deepseek-1214-free-2026-12",
@@ -3837,6 +3848,7 @@
       "xun-fei-xing-huo-kai-fa-zhe-ce-mo-ren-ban-han",
       "xun-fei-xing-huo-spark-spark-lite-qu-ping-tai-xian-zhi-jie",
       "xyzmaker-linglong-ios-free-20261206",
+      "yazhanggui-lifetime-free-20261224",
       "yin-xing-ai-quan-yi-xin-yong-ka-zhao-shang-yin-xing-yun-tong",
       "yoktotext-free-2026-12-14",
       "yotta-rudra-100k-20261210",
@@ -3877,6 +3889,7 @@
       "zed-student-pro-1yr",
       "zed-trial-5usd",
       "zep-cloud-mian-fei-dang-mei-yue-10-zep-cloud-dang-000credits",
+      "zerolimitai-free-api-7day-20261224",
       "zhi-hu-zhi-da-guan-fang-wei-gong-bu-dang-de-ren-1gb",
       "zhi-pu-autoglm-chen-si-ban-autoglm-chen-si-ban-wan-quan-bu-xian",
       "zhi-pu-kai-fang-ping-tai-bigmodel-glm-4-7-flash-deng-flash-xi",
@@ -3907,6 +3920,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-24T09:24:25.577Z"
+    "freshestAt": "2026-12-24T09:54:25.059Z"
   }
 }
