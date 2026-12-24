@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T23:24:43+08:00",
+  "generatedAt": "2026-12-24T23:54:36+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-24T15:24:25.121Z"
+      "exportedAt": "2026-12-24T15:54:28.940Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-24T15:24:25.544Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-24T23:24:27.686+08:00"
+      "exportedAt": "2026-12-24T23:54:30.517+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-24T15:24:25.121Z",
+    "updatedAt": "2026-12-24T15:54:28.940Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -338,8 +338,8 @@
     "totals": {
       "events": 216,
       "confirmed": 89,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -562,7 +562,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-24T23:24:27.686+08:00",
+    "updatedAt": "2026-12-24T23:54:30.517+08:00",
     "top": [
       {
         "title": "腾讯云OpenClaw服务器免费1个月迁移再续3个月（12月24日截止）",
@@ -606,10 +606,10 @@
       }
     ],
     "totals": {
-      "offers": 3325,
-      "active": 917,
+      "offers": 3336,
+      "active": 923,
       "verified": 51,
-      "unverified": 1842,
+      "unverified": 1847,
       "expired": 401,
       "queue": 526,
       "expiredExcluded": 3
@@ -1320,6 +1320,7 @@
       "aliyun-student-300",
       "aliyun-student-300-20261217",
       "aliyun-student300-20261217",
+      "aliyun-wonderclip-newuser-200pts-20261224",
       "aliyun-yungongkaiwu-student-300-20261217",
       "aliyun-yungongkaiwu-student-300cny",
       "altare-always-free",
@@ -1605,6 +1606,7 @@
       "china-broadcast-50gb-20261231",
       "china-mobile-lingxi-coupon-20261217",
       "china-mobile-lingxi-huoguo-20261215",
+      "china-telecom-aistore-1212-round3-20261225",
       "china-telecom-yearend-credit-20261211",
       "china-telecom-yearend-phone-credit-20261206",
       "chinamobile-huoguo-jufulli-20261215",
@@ -1643,6 +1645,7 @@
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
+      "claude-smb-workshop-max-1month-20261224",
       "claude-sonnet-56-free-default-20261221",
       "claude-usage-reset",
       "claude-usage-reset-2026-12",
@@ -1714,6 +1717,7 @@
       "ctyun-cloud-pc-free-1month-20261230",
       "ctyun-research-gpu-7d",
       "ctyun-s7-zero",
+      "ctyun-xingchen-500k-tokens-20261224",
       "cuephoto-pro-3months-code-20270101",
       "cursor-hobby-tab-bu-quan-shao-liang-agent-qing-qiu",
       "cursor-xian-kan-ni-shi-na-lei-zhang-hu",
@@ -2174,6 +2178,7 @@
       "freepi-deepseek-free-20261217",
       "fukediguo-gongyi-relay-20-20261209",
       "furrydns-nl-run-free-20261209",
+      "gainflow-free-1000-credits-monthly-20261224",
       "gamma-400-credits-new-user-20261206",
       "gamma-free-yong-hu-yi-ci-xing-400-credits-ke-400credits",
       "gamma-xin-400-credits-400credits",
@@ -2464,6 +2469,7 @@
       "ios-cogitus-unlock-all-free-20261220",
       "ios-consoles-free-20261219",
       "ios-cube-path-out-remove-ads-free-20261219",
+      "ios-culet-lifetime-free-20261224",
       "ios-cut-for-stories-free-20261218",
       "ios-dagongren-alarm-iap-free-20261222",
       "ios-daming-wannianli-vip-20261219",
@@ -2667,6 +2673,7 @@
       "kamatera-100-trial-30d",
       "kamatera-100-usd-vps-trial-20261208",
       "kaminfeuer-6-free-license-20261222",
+      "karanyi-polyscape-analogue-mk2-free-20261224",
       "ke-ling-ai-fei-hui-yuan-mei-ri-ke-sheng-cheng",
       "ke-ling-ai-kuai-shou-ke-ling-ai",
       "keenable-100k-free-20261222",
@@ -2822,6 +2829,7 @@
       "mcdonalds-free-fries-15-20261222",
       "mead-homebrew-gui-20261205",
       "meetgeek-ji-chu-ban-mian-fei-ai-hui-meetgeek-ji-chu-ban-3-xiao",
+      "megaseek-daily-100m-deepseek-20261224",
       "meituan-longcat-26-flash-daily-5m-20261219",
       "mem0-hobby-dang-ai-ji-yi-ceng-api-mem0-hobby-dang-1-wan-ci",
       "mengma-50000-images-20261211",
@@ -3213,6 +3221,7 @@
       "retell-ai-yu-yin-agent-ping-tai-zhu-retell-ai-yu-yin-agent-ping",
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
+      "revolut-chatgpt-go-3months-invite-20261224",
       "rhymelo-iap-free-20261206",
       "rhymelo-iap-free-20261218",
       "rhymelo-ios-iap-free-20261218",
@@ -3712,6 +3721,7 @@
       "vidu-sheng-shu-ke-ji-vidu",
       "viktor-code-free-100",
       "visa-travelgoogoo-esim",
+      "visible-free-trial-15days-20261224",
       "vizard-mian-fei-dang-zhang-shi-pin-yi-vizard-dang-60-ji-fen",
       "vmake-free-20-credits-daily-20261207",
       "vmodel-10usd",
@@ -3759,6 +3769,7 @@
       "windows-speed-tuner-lifetime-20261223",
       "windsurf-dang-25-ge-prompt-credits-tab-bu-quan-25credits",
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
+      "winter-games-challenge-free-pc-20261224",
       "winx-dvd-copy-pro-free-20261228",
       "winx-dvd-copy-pro-lifetime-20261215-28",
       "winx-mediatrans-free-20261214",
@@ -3944,6 +3955,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-24T15:24:25.121Z"
+    "freshestAt": "2026-12-24T15:54:28.940Z"
   }
 }
