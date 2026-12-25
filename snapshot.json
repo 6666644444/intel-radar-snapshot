@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T11:24:47+08:00",
+  "generatedAt": "2026-12-25T11:54:55+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T03:24:26.533Z"
+      "exportedAt": "2026-12-25T03:54:28.161Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T11:24:28.607+08:00"
+      "exportedAt": "2026-12-25T11:54:29.723+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 5,
-    "total": 5,
+    "reset": 2,
+    "free": 10,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T03:24:26.533Z",
+    "updatedAt": "2026-12-25T03:54:28.161Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -337,7 +337,7 @@
       }
     ],
     "totals": {
-      "events": 220,
+      "events": 222,
       "confirmed": 90,
       "pending": null,
       "products": null
@@ -470,6 +470,8 @@
       "224",
       "225",
       "226",
+      "227",
+      "228",
       "23",
       "28",
       "29",
@@ -567,7 +569,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T11:24:28.607+08:00",
+    "updatedAt": "2026-12-25T11:54:29.723+08:00",
     "top": [
       {
         "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
@@ -611,10 +613,10 @@
       }
     ],
     "totals": {
-      "offers": 3389,
-      "active": 952,
+      "offers": 3397,
+      "active": 955,
       "verified": 51,
-      "unverified": 1863,
+      "unverified": 1861,
       "expired": 414,
       "queue": 531,
       "expiredExcluded": 0
@@ -1166,7 +1168,6 @@
       "3272",
       "3273",
       "3274",
-      "3312",
       "3336",
       "334",
       "3382",
@@ -1179,7 +1180,6 @@
       "3399",
       "3400",
       "3425",
-      "3426",
       "3427",
       "3428",
       "3429",
@@ -1392,6 +1392,7 @@
       "anthropic-claude-oss-6mo-ultra-2026-12",
       "antigravity-gemini-quota-reset-20261206",
       "antigravity-holiday-gemini-reset-20261224",
+      "antigravity-reset-20261224",
       "antigravity-science-10k-waitlist",
       "anyrouter-daily-free-credits-20261219",
       "anyscale-xin-yong-hu-100-e-du-ray-anyscale-100-e-du",
@@ -1783,6 +1784,7 @@
       "deepseek-harness-deng-lu-ji-ling-6-zeng-deepseek",
       "denoise-projects-2-pro-free-20261217",
       "descript-mian-fei-dang-mei-yue-60-fen-descript-dang-60-fen-zhong",
+      "devin-200-jan3",
       "devin-chatgpt-200-cloud-credit-20270103",
       "devin-chatgpt-200-credit-20270103",
       "devin-chatgpt-200credit-20270103",
@@ -1916,6 +1918,7 @@
       "epic-plateup-free-20261220",
       "epic-sandrock-20261218",
       "epic-sandrock-free-20261218",
+      "epic-sea-of-stars-20261225",
       "epic-sea-of-stars-sunset-20261226",
       "epic-sea-of-stars-sunset-free-20261226",
       "epic-skull-and-bones-deluxe-2026-12",
@@ -2611,6 +2614,7 @@
       "ios-paid-apps-gone-free-20261209",
       "ios-palzo-lifetime-free-20261218",
       "ios-peekaboo-free-20261216",
+      "ios-percentage-calc-20261225",
       "ios-phone-drive-pro-free-20261213",
       "ios-phone-storage-cleaner-shiny-2026-12-11",
       "ios-photoriver-classic-iap-free-20261210",
@@ -2725,6 +2729,7 @@
       "karanyi-polyscape-analogue-mk2-free-20261224",
       "ke-ling-ai-fei-hui-yuan-mei-ri-ke-sheng-cheng",
       "ke-ling-ai-kuai-shou-ke-ling-ai",
+      "keenable-100k-free",
       "keenable-100k-free-20261222",
       "keenable-100k-free-monthly",
       "keenable-free-api-100k-2026-12-10",
@@ -3256,6 +3261,7 @@
       "remote-iap-free-ios-cn",
       "remote-mouse-keyboard-iap-free-2026-12-14",
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
+      "render-15-gitpush2027",
       "render-holiday-15usd-gitpush2027",
       "replit-pro-2-months-free-2026-12-31",
       "replit-pro-20261231",
@@ -3657,6 +3663,7 @@
       "trae-agent-team-free-20261220",
       "trae-agent-team-member-free-2026-12-20",
       "trae-agentteam-free-20261220",
+      "trae-cn-kimi-20261226",
       "trae-cn-kimi-k32-flash-new-user-20261226",
       "trae-cn-kimi-k32-flash-newuser-2026-12",
       "trae-cn-kimi-k32-flash-newuser-20261226",
@@ -3875,6 +3882,7 @@
       "wonderfox-christmas-free-2027-0104",
       "wonderfox-christmas-giveaway-2026",
       "wonderfox-recoveryfox-christmas-2026",
+      "wonderfox-xmas-2026",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
       "workbuddy-deepseek-1214-free-dec2026",
       "workbuddy-deepseek-flash-free-202612",
@@ -3886,6 +3894,7 @@
       "workbuddy-hy4-flash-free",
       "workbuddy-hy4-flash-free-20261231",
       "workbuddy-hy41-flash-free-20270131",
+      "workbuddy-hy41-jan31",
       "workbuddy-intl-checkin-credits",
       "workbuddy-intl-daily-checkin-20261216",
       "workbuddy-intl-deepseek-1214-free-2026-12",
@@ -3897,6 +3906,7 @@
       "workbuddy-intl-kimi-k32-flash-20261226",
       "workbuddy-intl-kimi-k32-flash-free-20261226",
       "workbuddy-intl-newuser-250-credits-20261215",
+      "workbuddy-kimi-20261226",
       "workbuddy-kimi-k32-flash-20261226",
       "wps-ai-zhu-ce-yong-hu-mei-ri-xiang-ai",
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
@@ -4013,6 +4023,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T03:24:26.533Z"
+    "freshestAt": "2026-12-25T03:54:28.161Z"
   }
 }
