@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T21:24:37+08:00",
+  "generatedAt": "2026-12-25T21:54:35+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T13:24:30.001Z"
+      "exportedAt": "2026-12-25T13:54:22.664Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T21:24:31.999+08:00"
+      "exportedAt": "2026-12-25T21:54:24.251+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 1,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T13:24:30.001Z",
+    "updatedAt": "2026-12-25T13:54:22.664Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -570,8 +570,16 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T21:24:31.999+08:00",
+    "updatedAt": "2026-12-25T21:54:24.251+08:00",
     "top": [
+      {
+        "title": "ZCode圣诞礼包每账号领1亿GLM-5.4 Token（12月27日第二轮）",
+        "score": 92,
+        "endsAt": "2026-12-28",
+        "claimUrl": null,
+        "provider": "智谱 ZCode",
+        "stableId": "zcode-glm54-christmas-100m-20261225"
+      },
       {
         "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
         "score": 92,
@@ -603,19 +611,11 @@
         "claimUrl": null,
         "provider": "支付宝",
         "stableId": "alipay-ai-welfare-2026-12-28"
-      },
-      {
-        "title": "支付宝AI福利社12月28日关窗：智谱7天免费体验卡2000积分",
-        "score": 88,
-        "endsAt": "2026-12-28",
-        "claimUrl": "https://aipay.alipay.com/zh-tw/ai-benefits",
-        "provider": "支付宝 / 智谱GLM",
-        "stableId": "3462"
       }
     ],
     "totals": {
-      "offers": 3440,
-      "active": 963,
+      "offers": 3441,
+      "active": 964,
       "verified": 51,
       "unverified": 1885,
       "expired": 414,
@@ -4022,6 +4022,7 @@
       "zcode-glm54-100m-tokens-2026-12-13",
       "zcode-glm54-100m-tokens-weekend-20261206",
       "zcode-glm54-100m-weekend-20261213-soldout",
+      "zcode-glm54-christmas-100m-20261225",
       "zcode-newuser-5d-20261209",
       "zcode-newuser-5day",
       "zcode-nightly-300m-glm53flash-20261216",
@@ -4067,6 +4068,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T13:24:30.001Z"
+    "freshestAt": "2026-12-25T13:54:22.664Z"
   }
 }
