@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T17:24:45+08:00",
+  "generatedAt": "2026-12-25T17:54:45+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T09:24:25.510Z"
+      "exportedAt": "2026-12-25T09:54:23.433Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T17:24:27.704+08:00"
+      "exportedAt": "2026-12-25T17:54:25.357+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T09:24:25.510Z",
+    "updatedAt": "2026-12-25T09:54:23.433Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -570,7 +570,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T17:24:27.704+08:00",
+    "updatedAt": "2026-12-25T17:54:25.357+08:00",
     "top": [
       {
         "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
@@ -614,10 +614,10 @@
       }
     ],
     "totals": {
-      "offers": 3418,
-      "active": 961,
+      "offers": 3426,
+      "active": 965,
       "verified": 51,
-      "unverified": 1871,
+      "unverified": 1875,
       "expired": 414,
       "queue": 531,
       "expiredExcluded": 0
@@ -1286,6 +1286,7 @@
       "across-obelisk-free-weekend-20261205",
       "adc-capcut-30000-2026",
       "adc-capcut-30000-credits-2027",
+      "adc-capcut-ai-30000-20270220",
       "adc-capcut-ai-30000-credits-20270305",
       "adhd-reader-iap-free-20261217",
       "agenta-hobby-free-500-credits",
@@ -2548,6 +2549,7 @@
       "ios-dinner-together-20261220",
       "ios-docport-free-2026-12-14",
       "ios-docport-free-20261214",
+      "ios-dongxi-zainar-lifetime-20261225",
       "ios-drover-herdr-rex-free-20261220",
       "ios-expire-free-20261216",
       "ios-facetone-lifetime-free-20261220",
@@ -2661,6 +2663,7 @@
       "ios-simplchores-free-20261212",
       "ios-simplify-square-root-free-20261219",
       "ios-situationmonitor-analyst-free-20261221",
+      "ios-slide-to-freedom-20261225",
       "ios-slide-to-freedom-free-20261225",
       "ios-slideshow-frames-premium-free-20261215",
       "ios-slotted-workout-planner-2026-12-11",
@@ -2921,6 +2924,7 @@
       "meta-muse-ember-free-trial-20261209",
       "meta-muse-ember11-free-dec15-2026",
       "meta-muse-taiwan-open-free-20261210",
+      "meteoblue-christmas-2026",
       "meteoblue-christmas-point-plus-premium",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-azure-grant-nonprofits-2000-20261210",
@@ -3099,6 +3103,7 @@
       "openhands-cloud-100-credits-apply-2026-12",
       "openhands-cloud-100usd-apply",
       "openhands-cloud-100usd-apply-20261222",
+      "openlux-gpt4o-free-35-20261225",
       "openrouter-flint-11-free-20261214",
       "openrouter-free-mian-fei-mo-xing-openrouter",
       "openrouter-glm53-free-2026-12",
@@ -3141,6 +3146,7 @@
       "perch-ai-starter-20k-pt-2026-12-11",
       "perch-deepseek-v41-flash-free-20261221",
       "perplexity-free-api",
+      "perplexity-holiday-100k-credits-20270102",
       "perplexity-orchestrator-flash-free-2026-12-15",
       "perplexity-orchestrator-flash-free-20261215",
       "perplexity-paid-100k-credits-20270103",
@@ -3281,6 +3287,7 @@
       "remote-mouse-keyboard-iap-free-2026-12-14",
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
       "render-15-gitpush2027",
+      "render-holiday-15-credits-20270102",
       "render-holiday-15usd-gitpush2027",
       "replit-pro-2-months-free-2026-12-31",
       "replit-pro-20261231",
@@ -3816,6 +3823,7 @@
       "vmpal-permanently-free-20261208",
       "vodafone-blinkist-premium-1m-20261210",
       "voidai-free-api-125k-daily-20261208",
+      "voka-premium-1month-20270215",
       "volcengine-ark-newuser-500k-per-model-20261210",
       "volcengine-ark-reward-20261217",
       "volcengine-viking-kb-30d",
@@ -4045,6 +4053,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T09:24:25.510Z"
+    "freshestAt": "2026-12-25T09:54:23.433Z"
   }
 }
