@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T09:25:17+08:00",
+  "generatedAt": "2026-12-25T09:54:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T01:24:36.273Z"
+      "exportedAt": "2026-12-25T01:54:26.156Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T09:24:38.511+08:00"
+      "exportedAt": "2026-12-25T09:54:28.422+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 3,
+    "free": 10,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T01:24:36.273Z",
+    "updatedAt": "2026-12-25T01:54:26.156Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -337,7 +337,7 @@
       }
     ],
     "totals": {
-      "events": 216,
+      "events": 219,
       "confirmed": 89,
       "pending": null,
       "products": null
@@ -466,6 +466,9 @@
       "220",
       "221",
       "222",
+      "223",
+      "224",
+      "225",
       "23",
       "28",
       "29",
@@ -563,7 +566,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T09:24:38.511+08:00",
+    "updatedAt": "2026-12-25T09:54:28.422+08:00",
     "top": [
       {
         "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
@@ -607,8 +610,8 @@
       }
     ],
     "totals": {
-      "offers": 3374,
-      "active": 941,
+      "offers": 3384,
+      "active": 952,
       "verified": 51,
       "unverified": 1858,
       "expired": 414,
@@ -1382,6 +1385,7 @@
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
       "anthropic-claude-oss-6mo-ultra-2026-12",
       "antigravity-gemini-quota-reset-20261206",
+      "antigravity-holiday-gemini-reset-20261224",
       "antigravity-science-10k-waitlist",
       "anyrouter-daily-free-credits-20261219",
       "anyscale-xin-yong-hu-100-e-du-ray-anyscale-100-e-du",
@@ -1523,6 +1527,7 @@
       "bai-du-zhi-neng-yun-xiang-liang-shu-bai-du-zhi-neng-yun-guan",
       "bai-du-zhi-neng-yun-yu-yin-ji-wan-cheng-ge-ren-shi-ming-ren",
       "bai-du-zhi-neng-yun-zi-ran-yu-cheng-gong-chuang-jian-ying-yong",
+      "baichuan-newuser-80yuan-20261225",
       "baidu-aistudio-gpu-daily",
       "baidu-aistudio-llm-api-1m",
       "baidu-miaoda-points",
@@ -1576,6 +1581,7 @@
       "calculator-permille-ios-free-20261206",
       "canva-ke-hua-mian-fei-ban-han-yue-canva-ke-hua-ban-20-ci",
       "canva-ke-hua-she-ji-chu-gong-neng-bu-xian-ai-50-ci",
+      "capcut-adc-ai-credits-20270220",
       "captions-200-credits-20261217",
       "captions-free-200-credits-20261217",
       "carrier-points-to-credit-2026-12-12",
@@ -1656,6 +1662,7 @@
       "claude-holiday-2026-2x",
       "claude-holiday-2026-double-usage-reset",
       "claude-holiday-2x-reset-20261225",
+      "claude-holiday-2x-reset-20270103",
       "claude-holiday-2x-reset-guestpass-jan3",
       "claude-holiday-double-usage-20261221",
       "claude-holiday-double-usage-20270103",
@@ -1939,6 +1946,7 @@
       "fallout76-free-weekend-20261205",
       "fanatical-breathedge-free-20261219",
       "fanatical-letter-quest-free-20261215",
+      "fastai-linuxdo-floor-lottery-20261231",
       "fastai-newyear-floor-lottery-20261231",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
       "fathom-mian-fei-ban-ai-hui-yi-ji-fathom-ban",
@@ -1969,6 +1977,7 @@
       "fish-audio-s3-pro-free-month-20261206",
       "fish-audio-xin-10000-credits-10000credits",
       "fishaudio-s3pro-free-month-20261207",
+      "fjkg-noxc-free-20261226",
       "flightready-e6b-ios-free-2026-12-16",
       "flopbay-kvm-20261217",
       "flopbay-kvm-draw-20261217",
@@ -2390,6 +2399,7 @@
       "huawei-codearts-20261231",
       "huawei-codearts-300-credits-20261231",
       "huawei-codearts-300-daily50-20261231",
+      "huawei-codearts-300pts-daily50-20261231",
       "huawei-codearts-checkin-2026-12",
       "huawei-codearts-checkin-202612",
       "huawei-codearts-checkin-20261231",
@@ -2620,10 +2630,12 @@
       "ios-sequincer-loops-free-20261220",
       "ios-sheep-emojis-free-20261218",
       "ios-shier-shiyan-free-20261222",
+      "ios-shinphony-pro-iap-free-20261225",
       "ios-shinphony-pro-inapp-free-20261224",
       "ios-simplchores-free-20261212",
       "ios-simplify-square-root-free-20261219",
       "ios-situationmonitor-analyst-free-20261221",
+      "ios-slide-to-freedom-free-20261225",
       "ios-slideshow-frames-premium-free-20261215",
       "ios-slotted-workout-planner-2026-12-11",
       "ios-smart-closet-free-20261213",
@@ -3238,6 +3250,7 @@
       "remote-iap-free-ios-cn",
       "remote-mouse-keyboard-iap-free-2026-12-14",
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
+      "render-holiday-15usd-gitpush2027",
       "replit-pro-2-months-free-2026-12-31",
       "replit-pro-20261231",
       "replit-pro-2mo-20261231",
@@ -3994,6 +4007,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T01:24:36.273Z"
+    "freshestAt": "2026-12-25T01:54:26.156Z"
   }
 }
