@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T23:24:43+08:00",
+  "generatedAt": "2026-12-25T23:54:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T15:24:25.164Z"
+      "exportedAt": "2026-12-25T15:54:23.533Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-25T15:54:23.947Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T23:24:27.285+08:00"
+      "exportedAt": "2026-12-25T23:54:25.708+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T15:24:25.164Z",
+    "updatedAt": "2026-12-25T15:54:23.533Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -337,10 +337,10 @@
       }
     ],
     "totals": {
-      "events": 223,
-      "confirmed": 91,
-      "pending": null,
-      "products": null
+      "events": 224,
+      "confirmed": 92,
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -474,6 +474,7 @@
       "228",
       "229",
       "23",
+      "230",
       "28",
       "29",
       "36",
@@ -570,7 +571,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T23:24:27.285+08:00",
+    "updatedAt": "2026-12-25T23:54:25.708+08:00",
     "top": [
       {
         "title": "ZCode圣诞礼包每账号领1亿GLM-5.4 Token（12月27日第二轮）",
@@ -614,10 +615,10 @@
       }
     ],
     "totals": {
-      "offers": 3441,
-      "active": 964,
+      "offers": 3454,
+      "active": 976,
       "verified": 51,
-      "unverified": 1885,
+      "unverified": 1886,
       "expired": 414,
       "queue": 531,
       "expiredExcluded": 0
@@ -1339,6 +1340,7 @@
       "alipay-ai-welfare-20261228",
       "alipay-ai-welfare-club-20261222",
       "alipay-ai-welfare-club-20261228",
+      "alipay-ai-welfare-zhipu-7day-20261228",
       "alipay-ai-welfare-zhipu-antmaas-20261228",
       "alipay-aifuli-zhipu-glm-trial-2026-12",
       "alipay-free-1kwh-2026-12",
@@ -1709,6 +1711,7 @@
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
       "claude-smb-workshop-max-1month-20261224",
+      "claude-smb-workshop-max-20270108",
       "claude-smb-workshop-max-month",
       "claude-sonnet-56-free-default-20261221",
       "claude-usage-reset",
@@ -2553,6 +2556,7 @@
       "ios-culet-lifetime-free-20261224",
       "ios-cut-for-stories-free-20261218",
       "ios-dagongren-alarm-iap-free-20261222",
+      "ios-dagongren-unlock-skins-20261225",
       "ios-daming-wannianli-vip-20261219",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
@@ -2881,6 +2885,7 @@
       "lovable-mobile-20-credits-202612",
       "lovable-mobile-20-credits-20261231",
       "lovable-mobile-app-20-credits-20261231",
+      "lovable-mobile-first-20credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
       "luckyg-deepseek-free-202612",
       "luckyg-final-free-20261224",
@@ -2939,6 +2944,7 @@
       "meta-muse-ember11-free-dec15-2026",
       "meta-muse-taiwan-open-free-20261210",
       "meteoblue-christmas-2026",
+      "meteoblue-christmas-2026-premium",
       "meteoblue-christmas-point-plus-premium",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-azure-grant-nonprofits-2000-20261210",
@@ -3019,6 +3025,7 @@
       "mubert-render-mian-fei-ban-ai-yin-le-mubert-render-ban-25-ci",
       "mulerun-mian-fei-dang-tong-yong-agent-ping-mulerun-dang",
       "munito-free-2m-daily-20261219",
+      "munito-free-tier-daily-tokens",
       "murf-ai-api-mian-fei-shi-yong-zeng-murf-ai-api-10-mei-yuan",
       "muse-ember-11-free-dec15-2026",
       "muse-hk-register-code-trze60-1b-20261210",
@@ -3165,6 +3172,7 @@
       "perplexity-orchestrator-flash-free-20261215",
       "perplexity-paid-100k-credits-20270103",
       "pgs-ai-bian-cheng-ji-hua-phoenix-grove-pgs-ai-bian-cheng-ji-hua",
+      "phanthywork-free-plan-3000",
       "phanthywork-newuser-3000",
       "phind-guan-fang-wei-gong-bu-zhui-bu-dao-5-ci",
       "photomizer-2-pro-free-2026-12",
@@ -3302,6 +3310,7 @@
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
       "render-15-gitpush2027",
       "render-holiday-15-credits-20270102",
+      "render-holiday-15usd-20270102",
       "render-holiday-15usd-gitpush2027",
       "replit-pro-2-months-free-2026-12-31",
       "replit-pro-20261231",
@@ -3537,6 +3546,7 @@
       "swifdoo-pdf-christmas-2026-pro-6mo",
       "swifdoo-xmas-2026",
       "switched-cloud-free-vps-20261205",
+      "sybil-free-until-20270101",
       "synth-vault-free-membership-20261209",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
       "synthesia-syren-promo-credits-20261209",
@@ -3574,6 +3584,7 @@
       "teleai-xing41-1b-tokens-20261206",
       "teleai-xing41-1b-tokens-20261209",
       "teleai-xing41-1b-tokens-20261215",
+      "telecom-aistore-phase3-100m-20261225",
       "telnyx-25usd",
       "telnyx-pretrial-25-20261217",
       "telnyx-pretrial-25usd-ai-credits",
@@ -3837,6 +3848,7 @@
       "vmpal-permanently-free-20261208",
       "vodafone-blinkist-premium-1m-20261210",
       "voidai-free-api-125k-daily-20261208",
+      "voka-premium-1month-20261225",
       "voka-premium-1month-20270215",
       "volcengine-ark-newuser-500k-per-model-20261210",
       "volcengine-ark-reward-20261217",
@@ -4013,8 +4025,10 @@
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zai-glm-coding-plan-trial-round3-20261215",
       "zai-glm-trial-card-round3",
+      "zapier-dec2026-free-pro-trial",
       "zapier-mcp-free",
       "zcode-100m-glm54-weekend-20261218",
+      "zcode-christmas-100m-glm54-20261225",
       "zcode-glm54-100m",
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-20261213-batch2",
@@ -4068,6 +4082,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T15:24:25.164Z"
+    "freshestAt": "2026-12-25T15:54:23.533Z"
   }
 }
