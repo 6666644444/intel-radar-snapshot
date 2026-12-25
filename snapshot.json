@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T05:25:03+08:00",
+  "generatedAt": "2026-12-26T05:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T21:24:30.323Z"
+      "exportedAt": "2026-12-25T21:54:24.079Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T05:24:32.591+08:00"
+      "exportedAt": "2026-12-26T05:54:26.299+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T21:24:30.323Z",
+    "updatedAt": "2026-12-25T21:54:24.079Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -575,7 +575,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T05:24:32.591+08:00",
+    "updatedAt": "2026-12-26T05:54:26.299+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -619,13 +619,13 @@
       }
     ],
     "totals": {
-      "offers": 3483,
-      "active": 973,
+      "offers": 3496,
+      "active": 982,
       "verified": 51,
-      "unverified": 1902,
+      "unverified": 1907,
       "expired": 417,
       "queue": 531,
-      "expiredExcluded": 16
+      "expiredExcluded": 15
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1245,7 +1245,6 @@
       "356",
       "3560",
       "3561",
-      "3576",
       "3577",
       "3578",
       "3579",
@@ -1254,7 +1253,6 @@
       "3582",
       "3583",
       "3584",
-      "3585",
       "3586",
       "3587",
       "3588",
@@ -1354,6 +1352,7 @@
       "alavps-120-tian-vps-bu-bang-ka-120-tian",
       "alibaba-cloud-ai-catalyst-2b-20261210",
       "alipay-ai-dec28",
+      "alipay-ai-fulishe-20261228",
       "alipay-ai-fulishe-zhipu-7day-20261220",
       "alipay-ai-welfare-2026-12-28",
       "alipay-ai-welfare-20261228",
@@ -1458,6 +1457,7 @@
       "aomei-christmas-21-apps-free-jan8",
       "aomei-christmas-21-free-20270108",
       "aomei-christmas-21-giveaway-20261205",
+      "aomei-christmas-21-software-20270108",
       "aomei-christmas-21-tools-2026-12",
       "aomei-christmas-21-tools-20261214-20270108",
       "aomei-christmas-21-tools-20270108",
@@ -1739,6 +1739,7 @@
       "claude-usage-reset-2026-12-10",
       "claude-usage-reset-20261211",
       "claude-usage-reset-dec2026",
+      "claude-workshop-max-1mo-20270108",
       "clawifi-free-tier-20261221",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
@@ -1938,6 +1939,7 @@
       "epic-bunnyhop-free-20270101",
       "epic-dark-meadow-mobile-20261224",
       "epic-deathloop-20261226",
+      "epic-deathloop-free-20261226",
       "epic-demonic-mahjong-20261221",
       "epic-demonic-mahjong-20261222",
       "epic-demonic-mahjong-free-2026-12-22",
@@ -2579,6 +2581,7 @@
       "ios-culet-lifetime-free-20261224",
       "ios-cut-for-stories-free-20261218",
       "ios-dagongren-alarm-iap-free-20261222",
+      "ios-dagongren-biaopan-iap-free-20261226",
       "ios-dagongren-unlock-skins-20261225",
       "ios-daming-wannianli-vip-20261219",
       "ios-db-meter-free-2026-12-10",
@@ -2744,6 +2747,7 @@
       "ios-vinylcrate-free-20261216",
       "ios-voice-changer-eqo-lifetime-20261212",
       "ios-wb-ec135-20261217",
+      "ios-weather-now-free-20261224",
       "ios-weight-diary-bmi-free-20261213",
       "ios-weight-loss-tracker-lifetime-free-20261223",
       "ios-wifox-free-20261222",
@@ -2873,6 +2877,7 @@
       "lightning-ai-free-studio-4c16g",
       "lightning-ai-mian-fei-gpu-studio-shi-zhang-lightning-ai-80-xiao",
       "lightvela-2c8g-20261225",
+      "lightvela-2c8g-free-month",
       "lightvela-free-2months-20261212",
       "linen-ai-free-20261215",
       "linkup-sou-suo-api-zhu-ce-song-20-linkup-sou-suo-api-20-mei",
@@ -3127,6 +3132,7 @@
       "openai-chatgpt-business-zhuang-cha-jian-song-gong-zuo-gpt",
       "openai-chatgpt-pro-business-api-credits-20261223",
       "openai-chatgpt-team-wang-ye-duan-yi-ge-yue-gpt",
+      "openai-codex-christmas-reset-20261226",
       "openai-codex-da-xue-sheng-ji-hua-mei-openai-codex-da-xue-sheng",
       "openai-codex-for-open-source-2026-12",
       "openai-codex-for-oss-6mo-pro",
@@ -3342,6 +3348,7 @@
       "replit-pro-20261231",
       "replit-pro-20270101",
       "replit-pro-2mo-20261231",
+      "replit-pro-2mo-holiday-20270101",
       "replit-pro-2months-20261231",
       "replit-pro-2months-enterprise-20261231",
       "replit-pro-2months-free-20261231",
@@ -3357,6 +3364,7 @@
       "retell-ai-yu-yin-agent-ping-tai-zhu-retell-ai-yu-yin-agent-ping",
       "rev-ai-5h",
       "rev-ai-yu-yin-zhuan-xie-api-zhu-ding-jia-ye-pay-as-you-go-dang",
+      "revolut-chatgpt-go-3-12mo",
       "revolut-chatgpt-go-3months-invite-20261224",
       "rhymelo-iap-free-20261206",
       "rhymelo-iap-free-20261218",
@@ -3626,6 +3634,7 @@
       "tencent-cloudbase-1b-tokens-20261231",
       "tencent-demo-10b-20261225",
       "tencent-edgeone-makers-500k-token",
+      "tencent-hunyuan-demo-10b-20270105",
       "tencent-hy3d-100",
       "tencent-light-1m",
       "tencent-lighthouse-1-month-workbuddy-20261206",
@@ -3994,6 +4003,7 @@
       "workbuddy-intl-newuser-250-credits-20261215",
       "workbuddy-kimi-20261226",
       "workbuddy-kimi-k32-flash-20261226",
+      "workbuddy-kimi-k32-flash-free-20261226",
       "wps-ai-zhu-ce-yong-hu-mei-ri-xiang-ai",
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
       "wuwen-ai-45m-tokens-dec-20261209",
@@ -4049,6 +4059,7 @@
       "youcom-100-free-api-20261206",
       "youcom-100-free-api-credits-60day-2026-12",
       "youcom-100-usd-20261205",
+      "youcom-100usd-api-credits",
       "yun-zhi-sheng-u2-flash-api-xian-shi-qi-2026-09-30-zhi-2026-10",
       "yunamo-freedec2026-20261216",
       "yunamo-nic-domain-claim-20270315",
@@ -4056,6 +4067,7 @@
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zai-glm-coding-plan-trial-round3-20261215",
       "zai-glm-trial-card-round3",
+      "zapier-dec-pro-trial-14d-20261231",
       "zapier-dec2026-free-pro-trial",
       "zapier-mcp-free",
       "zapier-pro-20261231",
@@ -4066,6 +4078,7 @@
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-20261213-batch2",
       "zcode-glm54-100m-20261218",
+      "zcode-glm54-100m-second-batch-20261227",
       "zcode-glm54-100m-tokens-2026-12-13",
       "zcode-glm54-100m-tokens-weekend-20261206",
       "zcode-glm54-100m-weekend-20261213-soldout",
@@ -4115,6 +4128,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T21:24:30.323Z"
+    "freshestAt": "2026-12-25T21:54:24.079Z"
   }
 }
