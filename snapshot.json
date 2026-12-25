@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T01:24:43+08:00",
+  "generatedAt": "2026-12-26T01:54:44+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T17:24:26.037Z"
+      "exportedAt": "2026-12-25T17:54:23.252Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T01:24:28.012+08:00"
+      "exportedAt": "2026-12-26T01:54:24.926+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 12,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T17:24:26.037Z",
+    "updatedAt": "2026-12-25T17:54:23.252Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -337,7 +337,7 @@
       }
     ],
     "totals": {
-      "events": 224,
+      "events": 225,
       "confirmed": 92,
       "pending": null,
       "products": null
@@ -475,6 +475,7 @@
       "229",
       "23",
       "230",
+      "231",
       "28",
       "29",
       "36",
@@ -571,8 +572,16 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T01:24:28.012+08:00",
+    "updatedAt": "2026-12-26T01:54:24.926+08:00",
     "top": [
+      {
+        "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
+        "score": 94,
+        "endsAt": "2026-12-31",
+        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "provider": "七牛云",
+        "stableId": "3577"
+      },
       {
         "title": "ZCode圣诞礼包每账号领1亿GLM-5.4 Token（12月27日第二轮）",
         "score": 92,
@@ -580,6 +589,14 @@
         "claimUrl": null,
         "provider": "智谱 ZCode",
         "stableId": "zcode-glm54-christmas-100m-20261225"
+      },
+      {
+        "title": "ZCode 圣诞送 1 亿 GLM-5.4 Token（12月27日0点第二批）",
+        "score": 92,
+        "endsAt": "2026-12-28",
+        "claimUrl": null,
+        "provider": "智谱 ZCode",
+        "stableId": "zcode-christmas-100m-glm54-20261225"
       },
       {
         "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
@@ -596,32 +613,16 @@
         "claimUrl": null,
         "provider": "阿里魔搭 ModelScope / AMD",
         "stableId": "modelscope-amd-mi300x-100h"
-      },
-      {
-        "title": "支付宝 AI 福利社：智谱 7 天免费体验卡（12/22上线，至12/28）",
-        "score": 88,
-        "endsAt": "2026-12-28",
-        "claimUrl": null,
-        "provider": "支付宝 / 智谱等厂商",
-        "stableId": "alipay-ai-welfare-club-20261222"
-      },
-      {
-        "title": "支付宝 AI 福利社：8家品牌免费体验权益（至12月28日）",
-        "score": 88,
-        "endsAt": "2026-12-28",
-        "claimUrl": null,
-        "provider": "支付宝",
-        "stableId": "alipay-ai-welfare-2026-12-28"
       }
     ],
     "totals": {
-      "offers": 3454,
-      "active": 959,
+      "offers": 3466,
+      "active": 967,
       "verified": 51,
-      "unverified": 1886,
+      "unverified": 1892,
       "expired": 414,
       "queue": 531,
-      "expiredExcluded": 17
+      "expiredExcluded": 18
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1241,6 +1242,18 @@
       "356",
       "3560",
       "3561",
+      "3576",
+      "3577",
+      "3578",
+      "3579",
+      "3580",
+      "3581",
+      "3582",
+      "3583",
+      "3584",
+      "3585",
+      "3586",
+      "3587",
       "360-ai-sou-suo-guan-fang-wei-gong-bu-ren-he-ju",
       "360-na-mi-ai-sou-suo-ji-chu-wen-da-sou-suo-guan-fang",
       "382",
@@ -4082,6 +4095,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T17:24:26.037Z"
+    "freshestAt": "2026-12-25T17:54:23.252Z"
   }
 }
