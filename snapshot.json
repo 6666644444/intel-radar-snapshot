@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T07:25:25+08:00",
+  "generatedAt": "2026-12-26T07:54:57+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T23:24:30.178Z"
+      "exportedAt": "2026-12-25T23:54:28.794Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-25T23:24:30.468Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T07:24:32.108+08:00"
+      "exportedAt": "2026-12-26T07:54:30.405+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 17,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T23:24:30.178Z",
+    "updatedAt": "2026-12-25T23:54:28.794Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -338,10 +338,10 @@
       }
     ],
     "totals": {
-      "events": 228,
+      "events": 229,
       "confirmed": 92,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -480,6 +480,7 @@
       "232",
       "233",
       "234",
+      "235",
       "28",
       "29",
       "36",
@@ -576,7 +577,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T07:24:32.108+08:00",
+    "updatedAt": "2026-12-26T07:54:30.405+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -620,13 +621,13 @@
       }
     ],
     "totals": {
-      "offers": 3496,
-      "active": 982,
+      "offers": 3511,
+      "active": 995,
       "verified": 51,
       "unverified": 1907,
       "expired": 417,
       "queue": 531,
-      "expiredExcluded": 15
+      "expiredExcluded": 16
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1240,7 +1241,6 @@
       "3554",
       "3555",
       "3556",
-      "3557",
       "3558",
       "3559",
       "356",
@@ -1249,7 +1249,6 @@
       "3577",
       "3578",
       "3579",
-      "3580",
       "3581",
       "3582",
       "3583",
@@ -1359,6 +1358,7 @@
       "alipay-ai-welfare-20261228",
       "alipay-ai-welfare-club-20261222",
       "alipay-ai-welfare-club-20261228",
+      "alipay-ai-welfare-club-dec28",
       "alipay-ai-welfare-zhipu-7day-20261228",
       "alipay-ai-welfare-zhipu-antmaas-20261228",
       "alipay-aifuli-zhipu-glm-trial-2026-12",
@@ -1441,6 +1441,7 @@
       "anthropic-claude-oss-6mo-ultra-2026-12",
       "antigravity-gemini-quota-reset-20261206",
       "antigravity-holiday-gemini-reset-20261224",
+      "antigravity-holiday-gemini-reset-dec2026",
       "antigravity-reset-20261224",
       "antigravity-science-10k-waitlist",
       "anyrouter-daily-free-credits-20261219",
@@ -1624,6 +1625,7 @@
       "bolt-new-dang-shuang-zhong-shang-xian-zui-duo-300-000tokens",
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "bosagent-pair-2000-credits-20261218",
+      "botkeep-christmas-3mo-hosting",
       "botscanner-1-free-credit-20261213",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
       "bria-mian-fei-dang-100-ci-tu-xiang-bria-dang-100-ci",
@@ -1661,6 +1663,7 @@
       "chatgpt-2026-08-06-guan-fang-gong-gao-dang-gpt",
       "chatgpt-business-5500",
       "chatgpt-business-fast-free-20261231",
+      "chatgpt-business-first-month-0-dec2026",
       "chatgpt-business-first-month-free-5-seats-20261210",
       "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
@@ -1741,6 +1744,7 @@
       "claude-usage-reset-20261211",
       "claude-usage-reset-dec2026",
       "claude-workshop-max-1mo-20270108",
+      "claude-workshop-max-1mo-jan8",
       "clawifi-free-tier-20261221",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
@@ -1844,6 +1848,7 @@
       "devin-chatgpt-200-cloud-credit-20270103",
       "devin-chatgpt-200-credit-20270103",
       "devin-chatgpt-200credit-20270103",
+      "devin-chatgpt-200usd-30d-jan3",
       "devin-chatgpt-200usd-cloud-20270103",
       "devin-cli-swe21-free-20261209",
       "devin-for-startups-15000",
@@ -2290,6 +2295,7 @@
       "gcp-300-trial",
       "gcp-express-mode-gemini-90d-20261209",
       "ge-zhe-ppt-guan-fang-gong-gao-kou-jing-yong-jiu",
+      "gear-browser-pro-1yr-v2ex26",
       "geeksforgeeks-build-with-codex-202612",
       "geeksforgeeks-build-with-codex-free-invite",
       "geeksforgeeks-openai-chatgpt-plus-20261221",
@@ -2556,6 +2562,7 @@
       "invisible-friend-ios-free-20261206",
       "iobit-malware-fighter-14-pro-free-20261221",
       "ios-4-lifetime-unlocks-free-20261223",
+      "ios-5-apps-free-20261226",
       "ios-adhd-reader-3rd-books-iap-free-20261216",
       "ios-agentaudit-pro-lifetime-free-20261218",
       "ios-agistly-pro-lifetime-free-20261215",
@@ -2916,6 +2923,7 @@
       "lovable-mobile-20-credits-202612",
       "lovable-mobile-20-credits-20261231",
       "lovable-mobile-app-20-credits-20261231",
+      "lovable-mobile-app-20-credits-dec2026",
       "lovable-mobile-first-20credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
       "luckyg-deepseek-free-202612",
@@ -2977,6 +2985,7 @@
       "meteoblue-christmas-2026",
       "meteoblue-christmas-2026-premium",
       "meteoblue-christmas-point-plus-premium",
+      "meteoblue-christmas-pointplus-premium",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-azure-grant-nonprofits-2000-20261210",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
@@ -3158,6 +3167,7 @@
       "openhands-cloud-100usd-apply",
       "openhands-cloud-100usd-apply-20261222",
       "openlux-gpt4o-free-35-20261225",
+      "openlux-gpt4o-free-3p5-dec25",
       "openrouter-flint-11-free-20261214",
       "openrouter-free-mian-fei-mo-xing-openrouter",
       "openrouter-glm53-free-2026-12",
@@ -3175,6 +3185,7 @@
       "orcarouter-glm-5-4-economy-20261209",
       "oss-club-instabox-500-2026",
       "oss-club-instabox-500-monthly",
+      "oss-club-instabox-500usd-monthly",
       "otter-ai-ji-chu-ban-mian-fei-mei-otter-ai-ji-chu-ban-300-fen",
       "outsystems-aws-cert-exam-draw-20261213",
       "overhead-ios-free-20261221",
@@ -3266,6 +3277,7 @@
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
       "qianwen-guming-draw-20261223",
       "qianwen-office-ecommerce",
+      "qianwen-work-28-98-nodeloc-dec25",
       "qingqing-ios-lifetime-pro-code-20261219",
       "qingqing-pro-lifetime-code-20261231",
       "qiniu-conatus-daily",
@@ -3888,6 +3900,7 @@
       "vmpal-permanently-free-20261208",
       "vodafone-blinkist-premium-1m-20261210",
       "voidai-free-api-125k-daily-20261208",
+      "voka-premium-1mo-promo-feb15",
       "voka-premium-1month-20261225",
       "voka-premium-1month-20270215",
       "volcengine-ark-newuser-500k-per-model-20261210",
@@ -4001,6 +4014,7 @@
       "workbuddy-intl-deepseek-v41-flash-free-2026-12-31",
       "workbuddy-intl-kimi-k32-flash-20261226",
       "workbuddy-intl-kimi-k32-flash-free-20261226",
+      "workbuddy-intl-kimi-k32-flash-free-dec26",
       "workbuddy-intl-newuser-250-credits-20261215",
       "workbuddy-kimi-20261226",
       "workbuddy-kimi-k32-flash-20261226",
@@ -4070,11 +4084,13 @@
       "zai-glm-trial-card-round3",
       "zapier-dec-pro-trial-14d-20261231",
       "zapier-dec2026-free-pro-trial",
+      "zapier-dec2026-professional-trial-14d",
       "zapier-mcp-free",
       "zapier-pro-20261231",
       "zcode-100m-20261227",
       "zcode-100m-glm54-weekend-20261218",
       "zcode-christmas-100m-glm54-20261225",
+      "zcode-christmas-100m-glm54-20261227",
       "zcode-glm54-100m",
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-20261213-batch2",
@@ -4129,6 +4145,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T23:24:30.178Z"
+    "freshestAt": "2026-12-25T23:54:28.794Z"
   }
 }
