@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T23:54:47+08:00",
+  "generatedAt": "2026-12-26T00:24:43+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-25T15:54:23.533Z"
+      "exportedAt": "2026-12-25T16:24:26.203Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-25T15:54:23.947Z"
+      "exportedAt": "2026-12-25T16:24:26.772Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-25T23:54:25.708+08:00"
+      "exportedAt": "2026-12-26T00:24:28.233+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 1,
-    "free": 13,
-    "total": 14,
+    "reset": 0,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-25T15:54:23.533Z",
+    "updatedAt": "2026-12-25T16:24:26.203Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -571,7 +571,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-25T23:54:25.708+08:00",
+    "updatedAt": "2026-12-26T00:24:28.233+08:00",
     "top": [
       {
         "title": "ZCode圣诞礼包每账号领1亿GLM-5.4 Token（12月27日第二轮）",
@@ -616,12 +616,12 @@
     ],
     "totals": {
       "offers": 3454,
-      "active": 976,
+      "active": 959,
       "verified": 51,
       "unverified": 1886,
       "expired": 414,
       "queue": 531,
-      "expiredExcluded": 0
+      "expiredExcluded": 17
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -4082,6 +4082,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-25T15:54:23.533Z"
+    "freshestAt": "2026-12-25T16:24:26.203Z"
   }
 }
