@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T19:24:52+08:00",
+  "generatedAt": "2026-12-26T19:54:40+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T11:24:31.082Z"
+      "exportedAt": "2026-12-26T11:54:23.617Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T19:24:33.265+08:00"
+      "exportedAt": "2026-12-26T19:54:25.592+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 3,
+    "total": 3,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T11:24:31.082Z",
+    "updatedAt": "2026-12-26T11:54:23.617Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -579,7 +579,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T19:24:33.265+08:00",
+    "updatedAt": "2026-12-26T19:54:25.592+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -623,10 +623,10 @@
       }
     ],
     "totals": {
-      "offers": 3561,
-      "active": 1013,
+      "offers": 3564,
+      "active": 1014,
       "verified": 51,
-      "unverified": 1936,
+      "unverified": 1938,
       "expired": 437,
       "queue": 537,
       "expiredExcluded": 3
@@ -1503,6 +1503,7 @@
       "apimoor-30usd-vps-draw-20261215",
       "apimoor-hk-cloud-lottery-20261211",
       "apimoor-linuxdo-30usd-20261218",
+      "apimoor-lottery-hk-4c4g-20261228-3434177",
       "apimoor-lottery-hk-cloud-20261210",
       "apimoor-lottery-hk-cloud-4c4g-20261211",
       "apimoor-reply-30usd-trial-20261218",
@@ -1619,6 +1620,7 @@
       "bee-cell-free-2m-tokens-202612",
       "bercea-plus-lifetime-20270103",
       "berget-ai-rui-dian-tuo-guan-tui-li-serverless-inference-de",
+      "berliner-philharmoniker-dch7joy-20261226",
       "bero-host-advent-calendar-20261206",
       "bf16-free-api-20261222",
       "bigmodel-glm-flash-free",
@@ -3195,6 +3197,7 @@
       "opencode-deepseek-v41-flash-free-2026-12",
       "opencode-deepseek-v41-flash-free-20261216",
       "opencode-free-models",
+      "opencode-hy4-flash-free-20261226",
       "opencode-zen-mian-fei-mo-xing-opencode-zen-mo-xing",
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
       "opencsg-newuser-30",
