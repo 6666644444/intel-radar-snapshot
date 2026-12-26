@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T15:24:51+08:00",
+  "generatedAt": "2026-12-26T15:56:10+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T07:24:27.016Z"
+      "exportedAt": "2026-12-26T07:55:10.739Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T15:24:29.470+08:00"
+      "exportedAt": "2026-12-26T15:56:02.213+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T07:24:27.016Z",
+    "updatedAt": "2026-12-26T07:55:10.739Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -579,7 +579,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T15:24:29.470+08:00",
+    "updatedAt": "2026-12-26T15:56:02.213+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -598,14 +598,6 @@
         "stableId": "zcode-glm54-christmas-100m-20261225"
       },
       {
-        "title": "ZCode 圣诞送 1 亿 GLM-5.4 Token（12月27日0点第二批）",
-        "score": 92,
-        "endsAt": "2026-12-28",
-        "claimUrl": null,
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-christmas-100m-glm54-20261225"
-      },
-      {
         "title": "ZCode圣诞送1亿GLM-5.4 Token第二批12月27日0点",
         "score": 92,
         "endsAt": "2026-12-28",
@@ -620,16 +612,24 @@
         "claimUrl": null,
         "provider": "智谱 ZCode",
         "stableId": "zcode-glm54-100m-christmas-20261227"
+      },
+      {
+        "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
+        "score": 92,
+        "endsAt": "2026-12-31",
+        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "provider": "七牛云",
+        "stableId": "3463"
       }
     ],
     "totals": {
-      "offers": 3534,
-      "active": 999,
+      "offers": 3546,
+      "active": 1005,
       "verified": 51,
-      "unverified": 1926,
+      "unverified": 1930,
       "expired": 437,
       "queue": 537,
-      "expiredExcluded": 0
+      "expiredExcluded": 2
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1423,6 +1423,7 @@
       "amd-developer-cloud-ai-developer-program-zeng-jin-amd-developer",
       "amd-instinct-dev-cloud-100usd-202612",
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
+      "amd-modelscope-100h-gpu-20261231",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
       "amd-radeon-token-factory-cn-20261214",
       "amd-radeon-token-factory-cn-20261217",
@@ -1636,6 +1637,7 @@
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "bosagent-pair-2000-credits-20261218",
       "botkeep-christmas-3mo-hosting",
+      "botkeep-christmas2026-3months-hosting",
       "botscanner-1-free-credit-20261213",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
       "bria-mian-fei-dang-100-ci-tu-xiang-bria-dang-100-ci",
@@ -1922,6 +1924,7 @@
       "doubao-work-onboarding-20261130",
       "doubao-work-welcome-1000-20261213",
       "doyourdata-super-eraser-lifetime-20261219",
+      "doyourdata-super-eraser-lifetime-20270108",
       "doyourdata-super-eraser-lifetime-giveaway-202612",
       "drawing-pad-lifetime-free-20261210",
       "dreamina-zi-jie-tiao-dong-dreamina-120-credits-shi-pin",
@@ -2309,6 +2312,7 @@
       "gcp-300-trial",
       "gcp-express-mode-gemini-90d-20261209",
       "ge-zhe-ppt-guan-fang-gong-gao-kou-jing-yong-jiu",
+      "gear-browser-pro-1year-v2ex26",
       "gear-browser-pro-1yr-v2ex26",
       "geeksforgeeks-build-with-codex-202612",
       "geeksforgeeks-build-with-codex-free-invite",
@@ -2944,6 +2948,7 @@
       "lovable-mobile-app-20-credits-dec2026",
       "lovable-mobile-app-20-free-credits-20261231",
       "lovable-mobile-first-20credits-20261231",
+      "lovable-mobile-first-message-20-credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
       "luckyg-deepseek-free-202612",
       "luckyg-final-free-20261224",
@@ -3166,6 +3171,7 @@
       "openai-codex-for-open-source-2026-12",
       "openai-codex-for-oss-6mo-pro",
       "openai-codex-for-oss-6month-pro",
+      "openai-codex-second-holiday-reset-20261227",
       "openai-codex-xue-sheng-fu-li-ling-100-2500credits",
       "openai-oss-maintainer-pro-20261208",
       "openai-targeted-offers-20261212",
@@ -3191,6 +3197,7 @@
       "openrouter-free-mian-fei-mo-xing-openrouter",
       "openrouter-glm53-free-2026-12",
       "openrouter-glm53-free-20261214",
+      "openrouter-glm54-free-20261225",
       "openrouter-intellect-4-free-2026-12-19",
       "openrouter-intellect-4-free-20261219",
       "openrouter-intellect4-free-20261219",
@@ -3229,6 +3236,7 @@
       "peek-calendar-ios-free-20261209",
       "perch-ai-starter-20k-pt-2026-12-11",
       "perch-deepseek-v41-flash-free-20261221",
+      "perplexity-100k-engineering-credits-20270103",
       "perplexity-free-api",
       "perplexity-holiday-100k-credits-20270102",
       "perplexity-orchestrator-flash-free-2026-12-15",
@@ -3266,6 +3274,7 @@
       "poe-mian-fei-mei-ri-ji-fen-yi-poe-mei-ri-ji-fen-gpt",
       "pollinations-ai-mian-fei-wen-sheng-tu-wen-pollinations-ai",
       "popcraft-100-free-credits-20261219",
+      "popvpn-free6m-6months-20261228",
       "ppio-pai-ou-yun-zhu-ce-zeng-song-jin-5-yuan",
       "presentations-ai-mian-fei-starter-dang-ai-zuo-presentations-ai",
       "priime-ios-free-20261206",
@@ -3375,6 +3384,7 @@
       "render-15-gitpush2027",
       "render-holiday-15-20270102",
       "render-holiday-15-credits-20270102",
+      "render-holiday-15-credits-gitpush2027",
       "render-holiday-15usd-20270102",
       "render-holiday-15usd-gitpush2027",
       "replit-pro-2-months-free-2026-12-31",
@@ -3616,6 +3626,7 @@
       "swifdoo-pdf-christmas-2026-pro-6mo",
       "swifdoo-xmas-2026",
       "switched-cloud-free-vps-20261205",
+      "sybil-all-models-free-20270101",
       "sybil-all-models-free-until-20270101",
       "sybil-free-until-20270101",
       "synth-vault-free-membership-20261209",
@@ -3847,6 +3858,7 @@
       "unhackme-1890-lifetime-free-20261207",
       "unicloud-coding-plan-free-20261216",
       "unicom-cloud-4c8g-free-20261216",
+      "uniform-3d-editor-2-free-ios-20261224",
       "unisound-u-plan-free-weekly-2500",
       "unisound-u2-decision-free",
       "unisound-uplan-weekly",
