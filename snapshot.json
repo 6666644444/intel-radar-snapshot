@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T11:25:18+08:00",
+  "generatedAt": "2026-12-26T11:54:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T03:24:27.143Z"
+      "exportedAt": "2026-12-26T03:54:27.288Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T11:24:38.920+08:00"
+      "exportedAt": "2026-12-26T11:54:28.882+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 6,
-    "total": 6,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T03:24:27.143Z",
+    "updatedAt": "2026-12-26T03:54:27.288Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -578,7 +578,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T11:24:38.920+08:00",
+    "updatedAt": "2026-12-26T11:54:28.882+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -613,7 +613,7 @@
         "stableId": "zcode-100m-20261227"
       },
       {
-        "title": "ZCode 圣诞送 1 亿 GLM-5.4 Token，12月27日0点第二批领取",
+        "title": "ZCode圣诞送1亿GLM-5.4 Token：12月27日0点第二批领取",
         "score": 92,
         "endsAt": "2026-12-28",
         "claimUrl": null,
@@ -622,10 +622,10 @@
       }
     ],
     "totals": {
-      "offers": 3525,
-      "active": 997,
+      "offers": 3533,
+      "active": 999,
       "verified": 51,
-      "unverified": 1919,
+      "unverified": 1925,
       "expired": 437,
       "queue": 537,
       "expiredExcluded": 0
@@ -1371,6 +1371,7 @@
       "alipay-aifuli-zhipu-glm-trial-2026-12",
       "alipay-free-1kwh-2026-12",
       "alipay-maas-1000-points-20261218",
+      "alipay-overseas-data-3d5gb-free-20261225",
       "alipay-pengyoujie-2026-12",
       "alipay-pengyoujie-2026-12-27",
       "alipay-pengyoujie-2yuan-2026-12",
@@ -1806,6 +1807,7 @@
       "crab-ai-5usd-card-20261219",
       "crab-ai-daily-300-20261217",
       "crab-ai-daily300-20261217",
+      "crab-ai-gpt62-free-200-20261225",
       "crab-ai-kivio-double12-trial-5-20261208",
       "craft-education-20261217",
       "craft-education-free-20261217",
@@ -2028,6 +2030,7 @@
       "fallout76-free-weekend-20261205",
       "fanatical-breathedge-free-20261219",
       "fanatical-letter-quest-free-20261215",
+      "fastai-christmas-free-draw-air-20261231",
       "fastai-linuxdo-floor-lottery-20261231",
       "fastai-newyear-floor-lottery-20261231",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
@@ -2601,6 +2604,7 @@
       "ios-dagongren-biaopan-iap-free-20261226",
       "ios-dagongren-unlock-skins-20261225",
       "ios-dagongren-unlock-skins-20261226",
+      "ios-dagongren-watchface-unlock-all-skins-free-20261226",
       "ios-daming-wannianli-vip-20261219",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
@@ -2692,6 +2696,7 @@
       "ios-nomo-widgets-free-20261207",
       "ios-paid-apps-gone-free-2026-12-22-360reader",
       "ios-paid-apps-gone-free-20261209",
+      "ios-paid-apps-gone-free-20261226",
       "ios-palzo-lifetime-free-20261218",
       "ios-peekaboo-free-20261216",
       "ios-percentage-calc-20261225",
@@ -2935,6 +2940,7 @@
       "lovable-mobile-20credits-20261231",
       "lovable-mobile-app-20-credits-20261231",
       "lovable-mobile-app-20-credits-dec2026",
+      "lovable-mobile-app-20-free-credits-20261231",
       "lovable-mobile-first-20credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
       "luckyg-deepseek-free-202612",
@@ -3608,6 +3614,7 @@
       "swifdoo-pdf-christmas-2026-pro-6mo",
       "swifdoo-xmas-2026",
       "switched-cloud-free-vps-20261205",
+      "sybil-all-models-free-until-20270101",
       "sybil-free-until-20270101",
       "synth-vault-free-membership-20261209",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
@@ -4002,6 +4009,7 @@
       "wonderfox-christmas-2026-round1",
       "wonderfox-christmas-5-licenses-20261218",
       "wonderfox-christmas-5apps-1year-wave1-dec27",
+      "wonderfox-christmas-free-1yr-2026",
       "wonderfox-christmas-free-2027-0104",
       "wonderfox-christmas-giveaway-2026",
       "wonderfox-recoveryfox-christmas-2026",
