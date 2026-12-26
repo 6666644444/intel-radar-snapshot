@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T17:25:20+08:00",
+  "generatedAt": "2026-12-26T17:54:40+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T09:24:34.925Z"
+      "exportedAt": "2026-12-26T09:54:24.134Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T17:24:37.156+08:00"
+      "exportedAt": "2026-12-26T17:54:26.793+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T09:24:34.925Z",
+    "updatedAt": "2026-12-26T09:54:24.134Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -579,7 +579,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T17:24:37.156+08:00",
+    "updatedAt": "2026-12-26T17:54:26.793+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -623,10 +623,10 @@
       }
     ],
     "totals": {
-      "offers": 3546,
-      "active": 1004,
+      "offers": 3561,
+      "active": 1013,
       "verified": 51,
-      "unverified": 1930,
+      "unverified": 1936,
       "expired": 437,
       "queue": 537,
       "expiredExcluded": 3
@@ -1267,6 +1267,7 @@
       "3645",
       "3646",
       "3655",
+      "3668",
       "382",
       "386",
       "390",
@@ -1317,6 +1318,7 @@
       "a-li-yun-zi-ran-yu-yan-chu-kai-tong-a-li-yun-zi-ran-yu-50-wan-ci",
       "a2agent-spin-20261227",
       "a6api-20m-20261225",
+      "a6api-christmas-20m-20261225",
       "abelssoft-antibrowserspy-2026-free-20261220",
       "abelssoft-antibrowserspy-snapfrog-20261220",
       "abelssoft-routerguard-2026se-giveaway",
@@ -1326,6 +1328,7 @@
       "acestes-cloud-free-trial-giveaway-20261216",
       "across-obelisk-free-weekend-20261205",
       "adc-capcut-30000-2026",
+      "adc-capcut-30000-20270220",
       "adc-capcut-30000-credits-2027",
       "adc-capcut-ai-30000-20270220",
       "adc-capcut-ai-30000-credits-20270305",
@@ -1423,6 +1426,7 @@
       "amd-developer-cloud-ai-developer-program-zeng-jin-amd-developer",
       "amd-instinct-dev-cloud-100usd-202612",
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
+      "amd-modelscope-100h-20261231",
       "amd-modelscope-100h-gpu-20261231",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
       "amd-radeon-token-factory-cn-20261214",
@@ -1451,6 +1455,7 @@
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
       "anthropic-claude-oss-6mo-ultra-2026-12",
       "antigravity-gemini-quota-reset-20261206",
+      "antigravity-gemini-reset-20261224",
       "antigravity-holiday-gemini-reset-20261224",
       "antigravity-holiday-gemini-reset-dec2026",
       "antigravity-reset-20261224",
@@ -1637,6 +1642,7 @@
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "bosagent-pair-2000-credits-20261218",
       "botkeep-christmas-3mo-hosting",
+      "botkeep-christmas2026",
       "botkeep-christmas2026-3months-hosting",
       "botscanner-1-free-credit-20261213",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
@@ -1677,6 +1683,7 @@
       "chatgpt-business-fast-free-20261231",
       "chatgpt-business-first-month-0-dec2026",
       "chatgpt-business-first-month-free-5-seats-20261210",
+      "chatgpt-business-free-20261231",
       "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
       "chatgpt-business-plugin-290-2026-12",
@@ -1781,6 +1788,7 @@
       "codex-for-open-source-6mo-pro",
       "codex-for-open-source-6mo-pro-20261207",
       "codex-second-holiday-reset-20261227",
+      "codex-second-reset-20261227",
       "cohere-trial-api-key-zhu-ce-zi-dong-fa-fang-trial-key-1000-ci",
       "cohere-trialapi-key-1-000-ci-diao-yong-zhu-000-ci",
       "comfy-cloud-5-free-gpu-runs",
@@ -1839,6 +1847,7 @@
       "dashpup-100usd-credits-20261216",
       "databricks-mian-fei-shi-yong-zui-gao-400-databricks-400-mei-yuan",
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
+      "daytona-100-20261226",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
       "daytona-xin-hao-song-200-suan-li",
       "dddai-3yuan-20261215",
@@ -2662,6 +2671,7 @@
       "ios-gratitu-lifetime-free-20261210",
       "ios-habit-tracker-widget-free-20261208",
       "ios-habit-tracker-widget-free-cn-20261206",
+      "ios-healia-lifetime-20261226",
       "ios-horizon-calendar-free",
       "ios-icoffeeman-pro-unlock-free-2026-12-13",
       "ios-icoffeeman-pro-unlock-free-20261214",
@@ -2715,6 +2725,7 @@
       "ios-printone-lifetime-iap-free-202612",
       "ios-pulsedrive-free-20261209",
       "ios-putty-buddy-free-20261219",
+      "ios-pwsafe-simple-20261226",
       "ios-pwsafe2-free-20261224",
       "ios-pxl-mosaic-art-free-20261206",
       "ios-pxl-mosaic-art-free-cn-20261206",
@@ -2771,6 +2782,7 @@
       "ios-tripzip-free-20261209",
       "ios-tritab-calc-flex-free-20261212",
       "ios-txt-edit-free-20261216",
+      "ios-uniform-free-20261226",
       "ios-vector-z-free-099-20261210",
       "ios-video-image-edit-free-20261218",
       "ios-vinylcrate-free-20261216",
@@ -2941,6 +2953,7 @@
       "loomy-5000",
       "lovable-gong-zuo-qu-fa-5-ge-build-credits-6-tian",
       "lovable-mian-fei-dang-mei-ri-5-ge-lovable-dang",
+      "lovable-mobile-20-20261231",
       "lovable-mobile-20-credits-202612",
       "lovable-mobile-20-credits-20261231",
       "lovable-mobile-20credits-20261231",
@@ -3274,6 +3287,7 @@
       "poe-mian-fei-mei-ri-ji-fen-yi-poe-mei-ri-ji-fen-gpt",
       "pollinations-ai-mian-fei-wen-sheng-tu-wen-pollinations-ai",
       "popcraft-100-free-credits-20261219",
+      "popvpn-free6m-20261228",
       "popvpn-free6m-6months-20261228",
       "ppio-pai-ou-yun-zhu-ce-zeng-song-jin-5-yuan",
       "presentations-ai-mian-fei-starter-dang-ai-zuo-presentations-ai",
@@ -4055,6 +4069,7 @@
       "workbuddy-kimi-20261226",
       "workbuddy-kimi-k32-flash-20261226",
       "workbuddy-kimi-k32-flash-free-20261226",
+      "workbuddy-kimi-k32-free-20261226",
       "wps-ai-zhu-ce-yong-hu-mei-ri-xiang-ai",
       "wu-jie-ai-ai-mo-fa-ka-mei-ri-0-dian-15-ci",
       "wuwen-ai-45m-tokens-dec-20261209",
