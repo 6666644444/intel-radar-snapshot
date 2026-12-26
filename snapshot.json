@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T19:54:40+08:00",
+  "generatedAt": "2026-12-26T20:24:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T11:54:23.617Z"
+      "exportedAt": "2026-12-26T12:24:25.363Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T19:54:25.592+08:00"
+      "exportedAt": "2026-12-26T20:24:27.426+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 6,
     "reset": 0,
-    "free": 3,
-    "total": 3,
+    "free": 0,
+    "total": 6,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T11:54:23.617Z",
+    "updatedAt": "2026-12-26T12:24:25.363Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 236,
+      "platforms": 242,
       "scored": 24,
       "purchasable": 4,
-      "pending": 323
+      "pending": 325
     },
     "allIds": [
       "api-108-186-180-92",
@@ -99,6 +99,7 @@
       "api-apinebula",
       "api-apione",
       "api-apiporter",
+      "api-atmorouter",
       "api-autorouter",
       "api-bestrelay",
       "api-bin-api",
@@ -118,10 +119,12 @@
       "api-cloudbridge",
       "api-code0-ai",
       "api-code2ai-codex",
+      "api-codeduo",
       "api-codex666ai",
       "api-codexzh",
       "api-codimixa",
       "api-codingpass",
+      "api-cooky",
       "api-cooper-api",
       "api-corecode",
       "api-crazyrouter",
@@ -214,6 +217,7 @@
       "api-spicygate",
       "api-spiderai",
       "api-sssaicode",
+      "api-starailink",
       "api-subrouter",
       "api-sudocode",
       "api-sudocode-us",
@@ -273,11 +277,13 @@
       "api-可乐ai",
       "api-合聚api",
       "api-吉吉不降智ai",
+      "api-哈吉米-api",
       "api-墨云-api",
       "api-天枢",
       "api-夯炸了ai",
       "api-小丁ai",
       "api-幻灵ai",
+      "api-悟空api",
       "api-星空ai",
       "api-星辰大王",
       "api-智惠api",
@@ -579,7 +585,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T19:54:25.592+08:00",
+    "updatedAt": "2026-12-26T20:24:27.426+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -627,9 +633,9 @@
       "active": 1014,
       "verified": 51,
       "unverified": 1938,
-      "expired": 437,
+      "expired": 440,
       "queue": 537,
-      "expiredExcluded": 3
+      "expiredExcluded": 0
     },
     "allIds": [
       "100milionseek-100m-tokens",
