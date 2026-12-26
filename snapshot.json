@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T23:24:42+08:00",
+  "generatedAt": "2026-12-26T23:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T15:24:23.973Z"
+      "exportedAt": "2026-12-26T15:54:23.522Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T23:24:25.972+08:00"
+      "exportedAt": "2026-12-26T23:54:25.305+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 1,
-    "total": 1,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T15:24:23.973Z",
+    "updatedAt": "2026-12-26T15:54:23.522Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 242,
       "scored": 24,
       "purchasable": 4,
-      "pending": 325
+      "pending": 327
     },
     "allIds": [
       "api-108-186-180-92",
@@ -586,7 +586,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T23:24:25.972+08:00",
+    "updatedAt": "2026-12-26T23:54:25.305+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -630,10 +630,10 @@
       }
     ],
     "totals": {
-      "offers": 3583,
+      "offers": 3596,
       "active": 1014,
       "verified": 51,
-      "unverified": 1957,
+      "unverified": 1968,
       "expired": 440,
       "queue": 538,
       "expiredExcluded": 0
@@ -1359,6 +1359,7 @@
       "adc-capcut-ai-30000-20270220",
       "adc-capcut-ai-30000-credits-20270305",
       "adhd-reader-iap-free-20261217",
+      "aetherhub-free-gpu-aggregate-20261226",
       "agenta-hobby-free-500-credits",
       "agentastic-particle1-free-mac",
       "agentastic-particle1-free-mac-20261223",
@@ -1714,6 +1715,7 @@
       "chatgpt-business-free-20261231",
       "chatgpt-business-free-trial-1mo-5seats-20261210",
       "chatgpt-business-gift",
+      "chatgpt-business-oracle-quickstart-50-250",
       "chatgpt-business-plugin-290-2026-12",
       "chatgpt-business-plugin-5500-credits-202612",
       "chatgpt-business-plugin-6000-20261212",
@@ -2563,6 +2565,7 @@
       "huo-shan-yin-qing-dou-bao-yu-yin-zai-dou-bao-yu-yin-kong-zhi",
       "huo-shan-yin-qing-huo-shan-fang-zhou-an-xin-mo-shi-xia-dou-bao",
       "huo-shan-yin-qing-ji-qi-fan-yi-kai-tong-huo-shan-yin-qing-ji-qi",
+      "hygraph-hobby-free-500k-api",
       "hyperbolic-tui-li-ping-tai-shou-ji-yan-hyperbolic-tui-li-ping",
       "hyperbrowser-mian-fei-zhang-hao-ai-agent-yun-hyperbrowser-zhang",
       "hyperset-december-build-pass-2027-01-03",
@@ -2628,9 +2631,11 @@
       "ios-back-to-earth-free-20261226",
       "ios-backtoearth-20261226",
       "ios-backtrainer-free-2026-12-10",
+      "ios-beatfocus-iap-free-20261226",
       "ios-bird-emojis-free-20261216",
       "ios-bloopblock-free-20261218",
       "ios-boosty-arnotes-free-20261217",
+      "ios-booth77-iap-free-20261226",
       "ios-calm-down-now-free-20261212",
       "ios-calorie-one-facetone-lifetime-20261220",
       "ios-cerevault-free-20261220",
@@ -2738,6 +2743,7 @@
       "ios-nanoflick-vip-lifetime-20261207",
       "ios-nasv-pro-code-2026-12",
       "ios-nomo-widgets-free-20261207",
+      "ios-notifyman-iap-free-20261226",
       "ios-paid-apps-gone-free-2026-12-22-360reader",
       "ios-paid-apps-gone-free-20261209",
       "ios-paid-apps-gone-free-20261226",
@@ -2747,6 +2753,7 @@
       "ios-phone-drive-pro-free-20261213",
       "ios-phone-storage-cleaner-shiny-2026-12-11",
       "ios-photoriver-classic-iap-free-20261210",
+      "ios-photowoven-iap-free-20261226",
       "ios-pixsafe-iap-free-20261215",
       "ios-poca-pro-lifetime-free-20261209",
       "ios-price-quote-free-20261219",
@@ -2977,6 +2984,7 @@
       "llamaparse-llamacloud-llamaparse-12-5-mei-yuan-llama",
       "llm-kiwi-free-tier-20261205",
       "llm7-kai-yuan-mian-fei-api-wang-guan-llm7-24-xiao-shi",
+      "llmlux-linuxdo-3yuan-20261226",
       "lm-studio-ke-hu-duan-ben-shen-wu-e-du",
       "loomy-5000",
       "lovable-gong-zuo-qu-fa-5-ge-build-credits-6-tian",
@@ -3054,6 +3062,7 @@
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-azure-grant-nonprofits-2000-20261210",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
+      "microsoft365-personal-first-month-free-20261226",
       "mimo-tts-v25-free",
       "mind-games-pro-free-google-play-20261206",
       "minicpm-ocr-free",
@@ -3224,6 +3233,7 @@
       "opencode-deepseek-v41-flash-free-20261216",
       "opencode-free-models",
       "opencode-hy4-flash-free-20261226",
+      "opencode-hy41-flash-free-20261226",
       "opencode-zen-mian-fei-mo-xing-opencode-zen-mo-xing",
       "opencsg-chuan-shen-xin-yong-hu-30-yuan-opencsg-chuan-shen-30",
       "opencsg-newuser-30",
@@ -3505,6 +3515,7 @@
       "sandbase-100-free-calls-daily-202612",
       "sandbase-100-free-data-calls-daily-2026-12",
       "sandscale-100-vcpu-hours",
+      "sandscale-holiday-3x-hours-20270103",
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
       "scaledown-5-models-dec-free",
       "scaledown-5-models-dec-free-2026-12",
@@ -3647,6 +3658,7 @@
       "stepfun-step5-free-2w-20261209",
       "stepfun-step5-opencode-free-20261208",
       "stepfun-step5-opencode-free-20261222",
+      "straight-up-digital-christmas-90-lifetime-20261226",
       "streamlake-wanqing-20",
       "subq-15-free-api-first10000-20261206",
       "subq-savant-1-4-free-20261213",
@@ -4020,6 +4032,7 @@
       "windows-speed-tuner-lifetime-20261223",
       "windsurf-dang-25-ge-prompt-credits-tab-bu-quan-25credits",
       "windsurf-free-tab-zi-dong-bu-quan-bu-xian-liang-25-ci",
+      "winsysclean-x12-pro-lifetime-20261228",
       "winter-games-challenge-free-pc-20261224",
       "winx-dvd-copy-pro-free-20261228",
       "winx-dvd-copy-pro-lifetime-20261215-28",
