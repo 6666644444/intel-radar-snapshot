@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T09:24:43+08:00",
+  "generatedAt": "2026-12-26T09:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T01:24:26.890Z"
+      "exportedAt": "2026-12-26T01:54:25.286Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T09:24:29.141+08:00"
+      "exportedAt": "2026-12-26T09:54:27.453+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 1,
-    "free": 0,
-    "total": 1,
+    "reset": 0,
+    "free": 8,
+    "total": 8,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T01:24:26.890Z",
+    "updatedAt": "2026-12-26T01:54:25.286Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -578,7 +578,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T09:24:29.141+08:00",
+    "updatedAt": "2026-12-26T09:54:27.453+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -613,19 +613,19 @@
         "stableId": "zcode-100m-20261227"
       },
       {
-        "title": "七牛云Conatus Free实名每日1亿Token至12月31日23:59",
+        "title": "ZCode 圣诞送 1 亿 GLM-5.4 Token，12月27日0点第二批领取",
         "score": 92,
-        "endsAt": "2026-12-31",
-        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
-        "provider": "七牛云",
-        "stableId": "3463"
+        "endsAt": "2026-12-28",
+        "claimUrl": null,
+        "provider": "智谱 ZCode",
+        "stableId": "zcode-glm54-100m-christmas-20261227"
       }
     ],
     "totals": {
-      "offers": 3511,
-      "active": 995,
+      "offers": 3519,
+      "active": 997,
       "verified": 51,
-      "unverified": 1907,
+      "unverified": 1913,
       "expired": 437,
       "queue": 531,
       "expiredExcluded": 0
@@ -1769,6 +1769,7 @@
       "coderouter-tokenwatt-qwen-free-20270105",
       "codex-for-open-source-6mo-pro",
       "codex-for-open-source-6mo-pro-20261207",
+      "codex-second-holiday-reset-20261227",
       "cohere-trial-api-key-zhu-ce-zi-dong-fa-fang-trial-key-1000-ci",
       "cohere-trialapi-key-1-000-ci-diao-yong-zhu-000-ci",
       "comfy-cloud-5-free-gpu-runs",
@@ -1929,6 +1930,7 @@
       "embedding-studio-10usd-credit-20261215",
       "emergent-mian-fei-dang-mei-yue-10-ge-emergent-dang",
       "emluma-pro-lifetime-ios-free",
+      "emrank-christmas-linuxdo-20261225",
       "enhanced-radar-1000-api-credits-20261214",
       "entrim-ou-meng-tuo-guan-tui-li-api-entrim-guan-fang-ding-jia-ye",
       "enzonic-50g-20261217",
@@ -2592,6 +2594,7 @@
       "ios-dagongren-alarm-iap-free-20261222",
       "ios-dagongren-biaopan-iap-free-20261226",
       "ios-dagongren-unlock-skins-20261225",
+      "ios-dagongren-unlock-skins-20261226",
       "ios-daming-wannianli-vip-20261219",
       "ios-db-meter-free-2026-12-10",
       "ios-decaf-art-feed-2026-12-11",
@@ -2923,6 +2926,7 @@
       "lovable-mian-fei-dang-mei-ri-5-ge-lovable-dang",
       "lovable-mobile-20-credits-202612",
       "lovable-mobile-20-credits-20261231",
+      "lovable-mobile-20credits-20261231",
       "lovable-mobile-app-20-credits-20261231",
       "lovable-mobile-app-20-credits-dec2026",
       "lovable-mobile-first-20credits-20261231",
@@ -3355,6 +3359,7 @@
       "remote-mouse-keyboard-iap-free-2026-12-14",
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
       "render-15-gitpush2027",
+      "render-holiday-15-20270102",
       "render-holiday-15-credits-20270102",
       "render-holiday-15usd-20270102",
       "render-holiday-15usd-gitpush2027",
@@ -3593,6 +3598,7 @@
       "supershot-zhang-jie-ping-pro-jie-suo-0-yuan",
       "superwhisper-mian-fei-ban-yu-yin-zhuan-wen-superwhisper-ban-0",
       "surething-500-credits-nocard-20261209",
+      "swifdoo-christmas-pdf-pro-20261228",
       "swifdoo-pdf-christmas-2026-pro-6mo",
       "swifdoo-xmas-2026",
       "switched-cloud-free-vps-20261205",
@@ -3873,6 +3879,7 @@
       "videoproc-advent-calendar-2026",
       "videoproc-advent-calendar-2026-12-10",
       "videoproc-christmas-2026-26apps",
+      "videoproc-christmas-26-20261227",
       "videoproc-christmas-26-licenses-20261227",
       "videoproc-christmas-27-giveaway-20261205",
       "videoproc-christmas-advent-2026",
@@ -4096,6 +4103,7 @@
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-20261213-batch2",
       "zcode-glm54-100m-20261218",
+      "zcode-glm54-100m-christmas-20261227",
       "zcode-glm54-100m-second-batch-20261227",
       "zcode-glm54-100m-tokens-2026-12-13",
       "zcode-glm54-100m-tokens-weekend-20261206",
