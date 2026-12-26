@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T21:24:51+08:00",
+  "generatedAt": "2026-12-26T21:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-26T13:24:25.105Z"
+      "exportedAt": "2026-12-26T13:54:24.016Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-26T21:24:27.397+08:00"
+      "exportedAt": "2026-12-26T21:54:25.730+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 18,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-26T13:24:25.105Z",
+    "updatedAt": "2026-12-26T13:54:24.016Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -344,7 +344,7 @@
       }
     ],
     "totals": {
-      "events": 231,
+      "events": 232,
       "confirmed": 94,
       "pending": null,
       "products": null
@@ -489,6 +489,7 @@
       "235",
       "236",
       "237",
+      "238",
       "28",
       "29",
       "36",
@@ -585,7 +586,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-26T21:24:27.397+08:00",
+    "updatedAt": "2026-12-26T21:54:25.730+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -629,10 +630,10 @@
       }
     ],
     "totals": {
-      "offers": 3564,
+      "offers": 3582,
       "active": 1014,
       "verified": 51,
-      "unverified": 1938,
+      "unverified": 1956,
       "expired": 440,
       "queue": 537,
       "expiredExcluded": 0
@@ -1274,6 +1275,24 @@
       "3646",
       "3655",
       "3668",
+      "3686",
+      "3687",
+      "3688",
+      "3689",
+      "3690",
+      "3691",
+      "3692",
+      "3693",
+      "3694",
+      "3695",
+      "3696",
+      "3697",
+      "3698",
+      "3699",
+      "3700",
+      "3701",
+      "3702",
+      "3703",
       "382",
       "386",
       "390",
