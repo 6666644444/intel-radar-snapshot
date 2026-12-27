@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T23:24:57+08:00",
+  "generatedAt": "2026-12-27T23:55:05+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-27T15:24:29.215Z"
+      "exportedAt": "2026-12-27T15:54:30.405Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-27T23:24:31.210+08:00"
+      "exportedAt": "2026-12-27T23:54:32.325+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 9,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-27T15:24:29.215Z",
+    "updatedAt": "2026-12-27T15:54:30.405Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 244,
+      "platforms": 245,
       "scored": 24,
       "purchasable": 4,
       "pending": 341
@@ -245,6 +245,7 @@
       "api-v-api",
       "api-ververoute",
       "api-vilao-ai",
+      "api-vm2-api",
       "api-vx-api",
       "api-wangzi-us",
       "api-wawapi-top",
@@ -594,7 +595,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-27T23:24:31.210+08:00",
+    "updatedAt": "2026-12-27T23:54:32.325+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -638,10 +639,10 @@
       }
     ],
     "totals": {
-      "offers": 3708,
-      "active": 1029,
+      "offers": 3717,
+      "active": 1027,
       "verified": 51,
-      "unverified": 2022,
+      "unverified": 2035,
       "expired": 465,
       "queue": 543,
       "expiredExcluded": 0
@@ -1905,6 +1906,7 @@
       "coderouter-tokenwatt-qwen-free-20270105",
       "codex-for-open-source-6mo-pro",
       "codex-for-open-source-6mo-pro-20261207",
+      "codex-holiday-reset-20261228",
       "codex-second-holiday-reset-20261227",
       "codex-second-reset-20261227",
       "codex-third-holiday-reset-20261228",
@@ -2019,6 +2021,7 @@
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
       "dl-new-free-10m-deepseek-weekly-20261216",
       "dlnew-free-10m-weekly",
+      "dlnew-free-tier-20261227",
       "dlnew-weekly-10m-tokens",
       "dlnew-weekly-10m-tokens-free",
       "dnshe-free-subdomain-unverified-20261223",
@@ -2214,6 +2217,7 @@
       "focus-stacker-pro-giveaway-20261218",
       "focus-stacker-pro-lifetime-20261218",
       "focus-stacker-pro-lifetime-giveaway-20261218",
+      "focusflow-pro-ios-free-20261227",
       "forgehacks-dec2026-perks",
       "formclub-ios-free-au-20261219",
       "fortytwo-deepseek-daily-3m-20261208",
@@ -3312,6 +3316,7 @@
       "ola-cv-free-domain-haxin26-202612",
       "ollama-wu-ren-he-e-du-gai-nian-mit",
       "omniai-register-88-signin-288-unverified",
+      "oo-autobackup8-lifetime-20261227",
       "oo-autobackup8-lifetime-20270110",
       "oo-autobackup8-lifetime-free-20270110",
       "oo-diskimage22-free-20261213",
@@ -3345,6 +3350,7 @@
       "openference-api-glm-jin-ri-zui-hou-yi-glm",
       "openference-xmas-20261225",
       "openhands-100-credits-202612",
+      "openhands-100-credits-20261227",
       "openhands-cloud-100-credits-apply-2026-12",
       "openhands-cloud-100usd-apply",
       "openhands-cloud-100usd-apply-20261222",
@@ -3639,6 +3645,7 @@
       "scaledown-five-models-free-20261210",
       "scaledown-five-models-free-dec-2026",
       "scaledown-five-models-free-dec2026",
+      "scaledown-free-models-20261231",
       "scaledown-free-unlimited-20261231",
       "scaledown-unlimited-free-20261231",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
@@ -3796,6 +3803,7 @@
       "switched-cloud-free-vps-20261205",
       "sybil-all-models-free-20270101",
       "sybil-all-models-free-until-20270101",
+      "sybil-free-api-20270101",
       "sybil-free-until-20270101",
       "synth-vault-free-membership-20261209",
       "synthesia-basic-mian-fei-dang-mei-yue-10-synthesia-basic-dang",
@@ -4155,6 +4163,7 @@
       "winxdvd-christmas-22-apps-20261207",
       "winxdvd-christmas-22-apps-20261209",
       "winxdvd-christmas-22-free-20261228",
+      "winxdvd-christmas-giveaway-20261228",
       "winxdvd-christmas-giveaway-round1-2026-12-14",
       "winxdvd-christmas-round2-20261228",
       "winxdvd-round2-20261228",
@@ -4314,6 +4323,7 @@
       "zcode-glm54-100m-tokens-weekend-20261206",
       "zcode-glm54-100m-weekend-20261213-soldout",
       "zcode-glm54-christmas-100m-20261225",
+      "zcode-glm54-christmas-100m-20261227",
       "zcode-newuser-5d-20261209",
       "zcode-newuser-5day",
       "zcode-nightly-300m-glm53flash-20261216",
@@ -4359,6 +4369,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-27T15:24:29.215Z"
+    "freshestAt": "2026-12-27T15:54:30.405Z"
   }
 }
