@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T11:24:45+08:00",
+  "generatedAt": "2026-12-27T11:54:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-27T03:24:24.517Z"
+      "exportedAt": "2026-12-27T03:54:23.846Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-27T11:24:26.552+08:00"
+      "exportedAt": "2026-12-27T11:54:25.931+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-27T03:24:24.517Z",
+    "updatedAt": "2026-12-27T03:54:23.846Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 242,
       "scored": 24,
       "purchasable": 4,
-      "pending": 335
+      "pending": 338
     },
     "allIds": [
       "api-108-186-180-92",
@@ -344,7 +344,7 @@
       }
     ],
     "totals": {
-      "events": 234,
+      "events": 235,
       "confirmed": 94,
       "pending": null,
       "products": null
@@ -492,6 +492,7 @@
       "238",
       "239",
       "240",
+      "241",
       "28",
       "29",
       "36",
@@ -588,7 +589,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-27T11:24:26.552+08:00",
+    "updatedAt": "2026-12-27T11:54:25.931+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -632,12 +633,12 @@
       }
     ],
     "totals": {
-      "offers": 3656,
-      "active": 1016,
+      "offers": 3669,
+      "active": 1019,
       "verified": 51,
-      "unverified": 1990,
+      "unverified": 1999,
       "expired": 465,
-      "queue": 538,
+      "queue": 543,
       "expiredExcluded": 0
     },
     "allIds": [
@@ -1344,6 +1345,19 @@
       "3775",
       "3776",
       "3777",
+      "3778",
+      "3779",
+      "3780",
+      "3781",
+      "3782",
+      "3783",
+      "3784",
+      "3785",
+      "3786",
+      "3787",
+      "3788",
+      "3789",
+      "3790",
       "382",
       "386",
       "390",
@@ -4301,6 +4315,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-27T03:24:24.517Z"
+    "freshestAt": "2026-12-27T03:54:23.846Z"
   }
 }
