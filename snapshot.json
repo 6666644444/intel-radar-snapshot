@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T17:54:39+08:00",
+  "generatedAt": "2026-12-27T18:24:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-27T09:54:22.340Z"
+      "exportedAt": "2026-12-27T10:24:22.689Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-27T17:54:23.065+08:00"
+      "exportedAt": "2026-12-27T18:24:24.857+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 5,
+    "total": 5,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-27T09:54:22.340Z",
+    "updatedAt": "2026-12-27T10:24:22.689Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -590,7 +590,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-27T17:54:23.065+08:00",
+    "updatedAt": "2026-12-27T18:24:24.857+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -634,10 +634,10 @@
       }
     ],
     "totals": {
-      "offers": 3679,
-      "active": 1018,
+      "offers": 3684,
+      "active": 1021,
       "verified": 51,
-      "unverified": 2003,
+      "unverified": 2005,
       "expired": 465,
       "queue": 543,
       "expiredExcluded": 0
@@ -1749,6 +1749,7 @@
       "botkeep-christmas-3mo-hosting",
       "botkeep-christmas-free-2026",
       "botkeep-christmas2026",
+      "botkeep-christmas2026-3mo",
       "botkeep-christmas2026-3months-hosting",
       "botscanner-1-free-credit-20261213",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
@@ -3446,6 +3447,7 @@
       "qianwen-work-28-98-nodeloc-dec25",
       "qingqing-ios-lifetime-pro-code-20261219",
       "qingqing-pro-lifetime-code-20261231",
+      "qiniu-conatus-100m-daily-20261231",
       "qiniu-conatus-daily",
       "qiniu-conatus-daily-100m-2026-12-31",
       "qiniu-conatus-daily-100m-20261208",
@@ -3625,6 +3627,7 @@
       "scnet-new-user-100m-token-20261231",
       "scnet-newcomer-gpu-200-card-hours-20261210",
       "scnet-newuser-10m-20261231",
+      "scnet-newuser-10m-token-20261231",
       "scoreboard-live-unlock-free-20261217",
       "screen-slinger-pro-free-2026-12",
       "segmind-pixi-daily-free-thinking-20261216",
@@ -4263,6 +4266,7 @@
       "zai-glm-trial-card-round3",
       "zapier-dec-pro-trial-14d-20261231",
       "zapier-dec2026-free-pro-trial",
+      "zapier-dec2026-pro-trial",
       "zapier-dec2026-professional-trial",
       "zapier-dec2026-professional-trial-14d",
       "zapier-mcp-free",
@@ -4271,6 +4275,7 @@
       "zcode-100m-glm54-weekend-20261218",
       "zcode-christmas-100m-glm54-20261225",
       "zcode-christmas-100m-glm54-20261227",
+      "zcode-christmas-glm54-100m-20261227",
       "zcode-glm54-100m",
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-20261213-batch2",
@@ -4326,6 +4331,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-27T09:54:22.340Z"
+    "freshestAt": "2026-12-27T10:24:22.689Z"
   }
 }
