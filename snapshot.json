@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T03:25:12+08:00",
+  "generatedAt": "2026-12-28T03:55:20+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-27T19:24:32.204Z"
+      "exportedAt": "2026-12-27T19:54:27.340Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-27T19:24:31.586Z"
+      "exportedAt": "2026-12-27T19:54:33.622Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-28T03:24:33.682+08:00"
+      "exportedAt": "2026-12-28T03:54:35.879+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 4,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 11,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-27T19:24:32.204Z",
+    "updatedAt": "2026-12-27T19:54:27.340Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 245,
+      "platforms": 249,
       "scored": 24,
       "purchasable": 4,
       "pending": 341
@@ -120,6 +120,7 @@
       "api-code0-ai",
       "api-code2ai-codex",
       "api-codeduo",
+      "api-coderelay-hub",
       "api-codex666ai",
       "api-codexzh",
       "api-codimixa",
@@ -170,6 +171,7 @@
       "api-memeapi",
       "api-milorouter",
       "api-modelflare",
+      "api-moe-api",
       "api-moerouter",
       "api-moniker",
       "api-mx-ai",
@@ -243,6 +245,7 @@
       "api-unirouter",
       "api-uu-api",
       "api-v-api",
+      "api-vana-api",
       "api-ververoute",
       "api-vilao-ai",
       "api-vm2-api",
@@ -314,6 +317,7 @@
       "api-速蹬",
       "api-酷站ai",
       "api-鑫旺neko-api",
+      "api-雪绒驿站",
       "api-黑黑"
     ]
   },
@@ -595,7 +599,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-28T03:24:33.682+08:00",
+    "updatedAt": "2026-12-28T03:54:35.879+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -639,13 +643,13 @@
       }
     ],
     "totals": {
-      "offers": 3729,
-      "active": 1010,
+      "offers": 3740,
+      "active": 1014,
       "verified": 51,
-      "unverified": 2036,
+      "unverified": 2041,
       "expired": 466,
       "queue": 543,
-      "expiredExcluded": 27
+      "expiredExcluded": 29
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1919,6 +1923,7 @@
       "codex-for-open-source-6mo-pro",
       "codex-for-open-source-6mo-pro-20261207",
       "codex-holiday-reset-20261228",
+      "codex-holiday-reset3-20261228",
       "codex-second-holiday-reset-20261227",
       "codex-second-reset-20261227",
       "codex-third-holiday-reset-20261228",
@@ -2026,6 +2031,7 @@
       "devin-swe-2-1-free-2026-12-09",
       "devin-swe2-flash-medium",
       "devin-swe21-free",
+      "devsky-free-vps-4c8g-20261227",
       "devswarm-pro-slayhacks-2026",
       "devv-ai-dang-an-yue-fa-fang-ji-fen-ji",
       "dianping-pingyoujie-free-milk-tea-20261208",
@@ -2131,6 +2137,7 @@
       "epic-julai-zi-free-20261214",
       "epic-mafia-hotel-free-2026-12",
       "epic-mobile-dark-meadow-20261217",
+      "epic-monument-valley3-20261228",
       "epic-my-time-at-sandrock-2026-12-17",
       "epic-my-time-at-sandrock-20261218",
       "epic-mystery-game-1-holiday-2026-20261206",
@@ -2159,6 +2166,7 @@
       "epic-strange-antiquities-free-20261208",
       "epic-strange-antiquities-free-20261209",
       "epic-strange-antiquities-free-20261211",
+      "epic-together-after-dark-20270102",
       "epic-together-after-dark-free-20270102",
       "epic-unbeatable-free-20261227",
       "ernie-55-flash-openrouter",
@@ -2209,6 +2217,7 @@
       "fireworks-free-training-20270107",
       "fireworks-free-training-inkling-glm-20270107",
       "fireworks-glimmer-free-finetune-20261207",
+      "fireworks-lora-free-20270107",
       "fireworks-nexus-pro-free-trial-1w-2026-12",
       "fireworks-nexus-pro-trial-20261205",
       "firmable-250-launch-week-20261205",
@@ -2779,6 +2788,7 @@
       "ios-docport-free-20261214",
       "ios-dongxi-zainar-lifetime-20261225",
       "ios-drover-herdr-rex-free-20261220",
+      "ios-escapeloop-free-20261226",
       "ios-expire-free-20261216",
       "ios-facetone-lifetime-free-20261220",
       "ios-fap-trainer-free-20261220",
@@ -3366,6 +3376,7 @@
       "openhands-cloud-100-credits-apply-2026-12",
       "openhands-cloud-100usd-apply",
       "openhands-cloud-100usd-apply-20261222",
+      "openhands-micro1-100usd-20261227",
       "openlux-gpt4o-free-35-20261225",
       "openlux-gpt4o-free-3p5-dec25",
       "openrouter-flint-11-free-20261214",
@@ -3657,6 +3668,7 @@
       "scaledown-five-models-free-20261210",
       "scaledown-five-models-free-dec-2026",
       "scaledown-five-models-free-dec2026",
+      "scaledown-free-dec-20261231",
       "scaledown-free-models-20261231",
       "scaledown-free-unlimited-20261231",
       "scaledown-unlimited-free-20261231",
@@ -3813,6 +3825,7 @@
       "swifdoo-pdf-christmas-2026-pro-6mo",
       "swifdoo-xmas-2026",
       "switched-cloud-free-vps-20261205",
+      "sybil-all-free-20270102",
       "sybil-all-models-free-20270101",
       "sybil-all-models-free-until-20270101",
       "sybil-free-api-20270101",
@@ -4067,6 +4080,7 @@
       "v0-mian-fei-dang-mei-yue-5-e-v0-dang",
       "v0-vercel-v0",
       "vaaya-free-200k-daily-20261213",
+      "vaaya-free-200k-daily-20261227",
       "vaaya-free-api-200k-daily-20261213",
       "valyu-sou-suo-nei-rong-deepresearch-api-zhu-valyu-sou-suo-nei",
       "vane-free-trial-10-ai-credits-20261213",
@@ -4329,6 +4343,7 @@
       "zcode-glm54-100m-20261205",
       "zcode-glm54-100m-20261213-batch2",
       "zcode-glm54-100m-20261218",
+      "zcode-glm54-100m-20261228",
       "zcode-glm54-100m-christmas-20261227",
       "zcode-glm54-100m-second-batch-20261227",
       "zcode-glm54-100m-tokens-2026-12-13",
@@ -4381,6 +4396,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-27T19:24:32.204Z"
+    "freshestAt": "2026-12-27T19:54:27.340Z"
   }
 }
