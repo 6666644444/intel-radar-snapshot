@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T01:55:18+08:00",
+  "generatedAt": "2026-12-28T02:25:11+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-27T17:54:29.851Z"
+      "exportedAt": "2026-12-27T18:24:31.320Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-27T17:54:29.285Z"
+      "exportedAt": "2026-12-27T18:24:31.618Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-28T01:54:31.159+08:00"
+      "exportedAt": "2026-12-28T02:24:33.743+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 12,
-    "total": 12,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-27T17:54:29.851Z",
+    "updatedAt": "2026-12-27T18:24:31.320Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -595,7 +595,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-28T01:54:31.159+08:00",
+    "updatedAt": "2026-12-28T02:24:33.743+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -643,9 +643,9 @@
       "active": 1010,
       "verified": 51,
       "unverified": 2036,
-      "expired": 465,
+      "expired": 466,
       "queue": 543,
-      "expiredExcluded": 28
+      "expiredExcluded": 27
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -4381,6 +4381,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-27T17:54:29.851Z"
+    "freshestAt": "2026-12-27T18:24:31.320Z"
   }
 }
