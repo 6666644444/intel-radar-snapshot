@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T21:24:59+08:00",
+  "generatedAt": "2026-12-27T21:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-27T13:24:30.036Z"
+      "exportedAt": "2026-12-27T13:54:23.760Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-27T21:24:32.522+08:00"
+      "exportedAt": "2026-12-27T21:54:26.018+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-27T13:24:30.036Z",
+    "updatedAt": "2026-12-27T13:54:23.760Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -346,8 +346,8 @@
       }
     ],
     "totals": {
-      "events": 237,
-      "confirmed": 95,
+      "events": 238,
+      "confirmed": 96,
       "pending": null,
       "products": null
     },
@@ -497,6 +497,7 @@
       "241",
       "242",
       "243",
+      "244",
       "28",
       "29",
       "36",
@@ -593,7 +594,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-27T21:24:32.522+08:00",
+    "updatedAt": "2026-12-27T21:54:26.018+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -602,14 +603,6 @@
         "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
         "provider": "七牛云",
         "stableId": "3577"
-      },
-      {
-        "title": "ZCode圣诞礼包每账号领1亿GLM-5.4 Token（12月27日第二轮）",
-        "score": 92,
-        "endsAt": "2026-12-28",
-        "claimUrl": null,
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-glm54-christmas-100m-20261225"
       },
       {
         "title": "ZCode圣诞送1亿GLM-5.4 Token第二批12月27日0点",
@@ -634,13 +627,21 @@
         "claimUrl": null,
         "provider": "智谱 ZCode",
         "stableId": "zcode-glm54-100m-christmas-20261227"
+      },
+      {
+        "title": "智谱 ZCode 圣诞送 1 亿 GLM-5.4 Token（12月27日0点第二批）",
+        "score": 92,
+        "endsAt": "2026-12-28",
+        "claimUrl": null,
+        "provider": "智谱 ZCode",
+        "stableId": "3718"
       }
     ],
     "totals": {
-      "offers": 3695,
-      "active": 1025,
+      "offers": 3708,
+      "active": 1029,
       "verified": 51,
-      "unverified": 2013,
+      "unverified": 2022,
       "expired": 465,
       "queue": 543,
       "expiredExcluded": 0
@@ -1534,6 +1535,7 @@
       "amd-kai-fa-zhe-ji-hua-100-instinct-50-xiao-shi",
       "amd-modelscope-100h-20261231",
       "amd-modelscope-100h-gpu-20261231",
+      "amd-modelscope-100h-gpu-notebook-20261231",
       "amd-modelscope-amd-mo-da-ling-100-xiao-shi-gpu-100-xiao-shi",
       "amd-radeon-token-factory-cn-20261214",
       "amd-radeon-token-factory-cn-20261217",
@@ -1621,6 +1623,7 @@
       "apple-app-store-360-reader-ios-jin-ri-85-kuan-fu-fei-app",
       "apple-cn-topup-10pct-20261222",
       "apple-cn-topup-20261222",
+      "apple-music-3months-free-20270106-cn",
       "apple-music-holiday-3months-us-20261223",
       "arcade-mian-fei-dang-mei-yue-2-000-arcade-dang-000-ci",
       "archil-hackathon-100-credit-20261210",
@@ -1754,6 +1757,7 @@
       "botkeep-christmas-free-2026",
       "botkeep-christmas2026",
       "botkeep-christmas2026-3mo",
+      "botkeep-christmas2026-3mo-free-hosting",
       "botkeep-christmas2026-3months-hosting",
       "botscanner-1-free-credit-20261213",
       "brave-search-api-mei-yue-mian-fei-5-brave-search-api-5-mei-yuan",
@@ -2016,6 +2020,7 @@
       "dl-new-free-10m-deepseek-weekly-20261216",
       "dlnew-free-10m-weekly",
       "dlnew-weekly-10m-tokens",
+      "dlnew-weekly-10m-tokens-free",
       "dnshe-free-subdomain-unverified-20261223",
       "docker-sandbox-250-credit-20270131",
       "docker-sandbox-250usd-credit-20270131",
@@ -2185,6 +2190,7 @@
       "fireworks-ai-zhu-ce-zi-dong-huo-de-1-wu-100-wan-token",
       "fireworks-buildathon-nexus-pro-40credits-20261213",
       "fireworks-free-lora-20270107",
+      "fireworks-free-lora-finetune-20270107",
       "fireworks-free-training-20270107",
       "fireworks-free-training-inkling-glm-20270107",
       "fireworks-glimmer-free-finetune-20261207",
@@ -2732,6 +2738,7 @@
       "ios-cerevault-free-20261220",
       "ios-chat-wrapped-2026-lifetime-free",
       "ios-chat-wrapped-lore-lifetime-20261225",
+      "ios-checkfolio-lifetime-free-20261227",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
       "ios-cogitus-unlock-all-free-20261220",
@@ -2822,6 +2829,7 @@
       "ios-markdown-master-free-20261220",
       "ios-markdown-master-free-20261226",
       "ios-math-solver-pro-free-20261215",
+      "ios-mathpk-pro-lifetime-free-20261227",
       "ios-medicinetimes-pro-20261219",
       "ios-mind-sutra-free-2026-12-22",
       "ios-minpick-free-20261214",
@@ -3305,6 +3313,7 @@
       "ollama-wu-ren-he-e-du-gai-nian-mit",
       "omniai-register-88-signin-288-unverified",
       "oo-autobackup8-lifetime-20270110",
+      "oo-autobackup8-lifetime-free-20270110",
       "oo-diskimage22-free-20261213",
       "oo-diskimage22-free-serial",
       "openai-academic-researchers-50k",
@@ -3317,6 +3326,7 @@
       "openai-codex-for-oss-6mo-pro",
       "openai-codex-for-oss-6month-pro",
       "openai-codex-second-holiday-reset-20261227",
+      "openai-codex-third-holiday-reset-20261227",
       "openai-codex-xue-sheng-fu-li-ling-100-2500credits",
       "openai-oss-maintainer-pro-20261208",
       "openai-targeted-offers-20261212",
@@ -3423,6 +3433,7 @@
       "poe-mian-fei-mei-ri-ji-fen-yi-poe-mei-ri-ji-fen-gpt",
       "pollinations-ai-mian-fei-wen-sheng-tu-wen-pollinations-ai",
       "popcraft-100-free-credits-20261219",
+      "popvpn-free6m-180days-20261228",
       "popvpn-free6m-20261228",
       "popvpn-free6m-6months-20261228",
       "ppio-pai-ou-yun-zhu-ce-zeng-song-jin-5-yuan",
@@ -3629,6 +3640,7 @@
       "scaledown-five-models-free-dec-2026",
       "scaledown-five-models-free-dec2026",
       "scaledown-free-unlimited-20261231",
+      "scaledown-unlimited-free-20261231",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
       "scango-ios-free-20261209",
       "scanpdf-pro-ios-free-20261205",
@@ -4174,6 +4186,7 @@
       "wonderfox-christmas-1year-20261219",
       "wonderfox-christmas-2026",
       "wonderfox-christmas-2026-5-apps",
+      "wonderfox-christmas-2026-5-software-1yr",
       "wonderfox-christmas-2026-5apps",
       "wonderfox-christmas-2026-giveaway",
       "wonderfox-christmas-2026-licenses",
@@ -4283,6 +4296,7 @@
       "zapier-dec2026-pro-trial",
       "zapier-dec2026-professional-trial",
       "zapier-dec2026-professional-trial-14d",
+      "zapier-december-pro-trial-14d-202612",
       "zapier-mcp-free",
       "zapier-pro-20261231",
       "zcode-100m-20261227",
@@ -4345,6 +4359,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-27T13:24:30.036Z"
+    "freshestAt": "2026-12-27T13:54:23.760Z"
   }
 }
