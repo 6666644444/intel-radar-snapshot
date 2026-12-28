@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T19:25:13+08:00",
+  "generatedAt": "2026-12-28T19:55:01+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-28T11:24:44.730Z"
+      "exportedAt": "2026-12-28T11:54:33.519Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-28T19:24:46.829+08:00"
+      "exportedAt": "2026-12-28T19:54:55.649+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 19,
+    "total": 19,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-28T11:24:44.730Z",
+    "updatedAt": "2026-12-28T11:54:33.519Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -601,7 +601,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-28T19:24:46.829+08:00",
+    "updatedAt": "2026-12-28T19:54:55.649+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -645,10 +645,10 @@
       }
     ],
     "totals": {
-      "offers": 3822,
-      "active": 1022,
+      "offers": 3841,
+      "active": 1032,
       "verified": 51,
-      "unverified": 2106,
+      "unverified": 2115,
       "expired": 505,
       "queue": 545,
       "expiredExcluded": 1
@@ -1599,6 +1599,7 @@
       "antares-vocal-reverb-free-20261213",
       "antares-vocal-reverb-free-license-202612",
       "antdigital-dtmaas-20261219",
+      "antdigital-dtmaas-newuser-1000-credit",
       "antdigital-dtmaas-winter-2000-credits",
       "antdigital-maas-1000-credit",
       "antdigital-maas-1000-credit-202612",
@@ -1610,6 +1611,7 @@
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
       "anthropic-claude-oss-6mo-ultra-2026-12",
       "antigravity-apps-10-free-20261228",
+      "antigravity-apps-10-free-cloud-run-2026-12",
       "antigravity-gemini-quota-reset-20261206",
       "antigravity-gemini-reset-20261224",
       "antigravity-holiday-gemini-reset-20261224",
@@ -1771,6 +1773,7 @@
       "baidu-qianfan-realname-20yuan-coupon-20261210",
       "bailian-student-300-20261209",
       "bandwagon-nodeseek-lottery-20261228",
+      "bandwagonhost-nodeseek-ultra-osaka-sg-draw-2026-12-28",
       "bandwagonhost-vps-lottery-2026-12-18",
       "base44-mian-fei-dang-mei-yue-25-tiao-base44-dang",
       "baseten-zhu-ce-zeng-jin-xin-jian-workspace-yi-ci-xing-huo-zeng",
@@ -1879,6 +1882,7 @@
       "china-broadcast-50gb-20261231",
       "china-mobile-lingxi-coupon-20261217",
       "china-mobile-lingxi-huoguo-20261215",
+      "china-mobile-moma-25m-tokens-2026-12-31",
       "china-telecom-aistore-1212-round3-20261225",
       "china-telecom-yearend-credit-20261211",
       "china-telecom-yearend-phone-credit-20261206",
@@ -2069,6 +2073,7 @@
       "devin-swe21-free",
       "devsky-free-vps-4c8g-20261227",
       "devsky-free-vps-4c8g-20261228",
+      "devsky-free-vps-4c8g-paris-2026-12",
       "devsky-free-vps-4c8g-paris-20261227",
       "devsky-vps-2026-12-28",
       "devswarm-pro-slayhacks-2026",
@@ -2125,6 +2130,7 @@
       "drivermax-18-pro-free-1yr-20261206",
       "duckduckgo-ai-chat-duck-ai-mian-zhu-ce-duckduckgo-ai-chat-claude",
       "e2b-hobby-100-credits",
+      "e2b-hobby-100usd-sandbox-credits",
       "e2b-hobby-dang-ai-agent-dai-ma-sha-e2b-hobby-dang-1-xiao-shi",
       "edge-tts-wei-ruan-lang-du-jie-kou-edge-tts",
       "edgeone-makers-500k",
@@ -2258,6 +2264,7 @@
       "fireworks-buildathon-nexus-pro-40credits-20261213",
       "fireworks-free-lora-20270107",
       "fireworks-free-lora-finetune-20270107",
+      "fireworks-free-serverless-training-2026-12",
       "fireworks-free-training-20270107",
       "fireworks-free-training-inkling-glm-20270107",
       "fireworks-glimmer-free-finetune-20261207",
@@ -2269,6 +2276,7 @@
       "fish-audio-s3-pro-free-20261206",
       "fish-audio-s3-pro-free-20261231",
       "fish-audio-s3-pro-free-month-20261206",
+      "fish-audio-vercel-ai-gateway-free-2026-12-31",
       "fish-audio-xin-10000-credits-10000credits",
       "fishaudio-s3pro-free-month-20261207",
       "fjkg-noxc-free-20261226",
@@ -2276,6 +2284,7 @@
       "flopbay-kvm-20261217",
       "flopbay-kvm-draw-20261217",
       "flopbay-kvm-draw-20261224",
+      "flopbay-tpsrouter-kvm-draw-2026-12-31",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
       "fm1993-pro-lifetime-free-20261205",
@@ -2737,9 +2746,11 @@
       "hygraph-hobby-free-500k-api",
       "hyperbolic-tui-li-ping-tai-shou-ji-yan-hyperbolic-tui-li-ping",
       "hyperbrowser-mian-fei-zhang-hao-ai-agent-yun-hyperbrowser-zhang",
+      "hyperset-december-build-pass-2026",
       "hyperset-december-build-pass-2027-01-03",
       "hyperset-december-pass-20270104",
       "ibm-linuxone-120d-20261228",
+      "ibm-linuxone-free-120-days-2026-12",
       "ibm-watson-yu-yin-he-cheng-lite-tao-lite-tao-can-he-cheng-10000",
       "ibm-watson-yu-yin-shi-bie-lite-tao-lite-tao-can-500-fen-zhong",
       "ibm-watson-zi-ran-yu-yan-li-jie-lite-tao-can-yong-jiu-mei-ge-zi",
@@ -2892,6 +2903,7 @@
       "ios-jindutiao-2026-12-28",
       "ios-jindutiao-lifetime-20261228",
       "ios-jindutiao-lifetime-free-20261226",
+      "ios-jindutiaolifetime-premium-free-2026-12-28",
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
       "ios-keepr-20261220",
@@ -3559,6 +3571,7 @@
       "qianwen-guming-draw-20261223",
       "qianwen-office-ecommerce",
       "qianwen-work-28-98-nodeloc-dec25",
+      "qianwen-year-end-invite-100m-token-2026-12-28",
       "qingqing-ios-lifetime-pro-code-20261219",
       "qingqing-pro-lifetime-code-20261231",
       "qiniu-conatus-100m-daily-20261231",
@@ -3654,6 +3667,7 @@
       "replit-pro-2months-20261231",
       "replit-pro-2months-enterprise-20261231",
       "replit-pro-2months-free-20261231",
+      "replit-pro-2months-free-holiday-2026",
       "replit-pro-2months-holiday-20261231",
       "replit-pro-2months-work-email-20261231",
       "replit-pro-free-2months-2026-12-31",
@@ -4300,6 +4314,7 @@
       "wonderfox-christmas-2026-giveaway",
       "wonderfox-christmas-2026-licenses",
       "wonderfox-christmas-2026-round1",
+      "wonderfox-christmas-2026-round2",
       "wonderfox-christmas-2026-round2-20261228",
       "wonderfox-christmas-5-licenses-20261218",
       "wonderfox-christmas-5apps-1year-wave1-dec27",
@@ -4366,6 +4381,7 @@
       "xiao-mi-chao-ji-xiao-ai-2-0-suo-you-xiao-mi-hong-mi-shou-ji",
       "xiaohongshu-dots-2026-12-27",
       "xiaohongshu-dots-api-free-20261227",
+      "xiaohongshu-dots-api-free-preview",
       "xiaohuanxiong-1500-credits-2026-12-10",
       "xiaomi-mimo-kai-fang-ping-tai-xin-ke-zhu-ce-xiaomi-mimo-kai",
       "xingchi-1000-daily300-20261207",
@@ -4401,6 +4417,7 @@
       "yun-zhi-sheng-u2-flash-api-xian-shi-qi-2026-09-30-zhi-2026-10",
       "yunamo-freedec2026-20261216",
       "yunamo-nic-domain-claim-20270315",
+      "yunyoo-3rd-anniversary-hk-server-draw-2026",
       "yunyoo-3rd-lottery-20261229",
       "yuqi-ai-v2ex-18usd-20261214",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
@@ -4412,6 +4429,7 @@
       "zapier-dec2026-professional-trial",
       "zapier-dec2026-professional-trial-14d",
       "zapier-december-pro-trial-14d-202612",
+      "zapier-december-professional-trial-14d-2026",
       "zapier-mcp-free",
       "zapier-pro-14d-2026-12",
       "zapier-pro-20261231",
@@ -4447,6 +4465,7 @@
       "zed-student-pro-1yr",
       "zed-trial-5usd",
       "zep-cloud-mian-fei-dang-mei-yue-10-zep-cloud-dang-000credits",
+      "zerocat-annual-report-2026-reward",
       "zerolimitai-free-api-7day-20261224",
       "zhi-hu-zhi-da-guan-fang-wei-gong-bu-dang-de-ren-1gb",
       "zhi-pu-autoglm-chen-si-ban-autoglm-chen-si-ban-wan-quan-bu-xian",
@@ -4480,6 +4499,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-28T11:24:44.730Z"
+    "freshestAt": "2026-12-28T11:54:33.519Z"
   }
 }
