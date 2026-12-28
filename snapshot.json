@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T07:29:32+08:00",
+  "generatedAt": "2026-12-29T07:59:53+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-28T23:26:22.993Z"
+      "exportedAt": "2026-12-28T23:57:40.515Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-28T23:57:40.722Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-29T07:26:25.049+08:00"
+      "exportedAt": "2026-12-29T07:57:42.701+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 1,
-    "free": 0,
-    "total": 1,
+    "reset": 3,
+    "free": 8,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-28T23:26:22.993Z",
+    "updatedAt": "2026-12-28T23:57:40.515Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -352,10 +352,10 @@
       }
     ],
     "totals": {
-      "events": 244,
+      "events": 247,
       "confirmed": 96,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -510,6 +510,9 @@
       "248",
       "249",
       "250",
+      "251",
+      "252",
+      "253",
       "28",
       "29",
       "36",
@@ -606,7 +609,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-29T07:26:25.049+08:00",
+    "updatedAt": "2026-12-29T07:57:42.701+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -650,13 +653,13 @@
       }
     ],
     "totals": {
-      "offers": 3888,
-      "active": 1038,
+      "offers": 3896,
+      "active": 1047,
       "verified": 51,
       "unverified": 2139,
       "expired": 508,
       "queue": 545,
-      "expiredExcluded": 5
+      "expiredExcluded": 4
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1613,6 +1616,7 @@
       "antares-vocal-reverb-free",
       "antares-vocal-reverb-free-20261213",
       "antares-vocal-reverb-free-license-202612",
+      "antdigital-dtmaas-1000-credit",
       "antdigital-dtmaas-1000-credits",
       "antdigital-dtmaas-20261219",
       "antdigital-dtmaas-newuser-1000-credit",
@@ -1635,6 +1639,7 @@
       "antigravity-holiday-gemini-reset-dec2026",
       "antigravity-reset-20261224",
       "antigravity-science-10k-waitlist",
+      "antigravity-year-end-gemini-reset-20261228",
       "anyrouter-daily-free-credits-20261219",
       "anyscale-xin-yong-hu-100-e-du-ray-anyscale-100-e-du",
       "anyscale-xin-zhang-hao-song-100-suan-li",
@@ -2073,6 +2078,7 @@
       "devin-chatgpt-200-cloud-20270103",
       "devin-chatgpt-200-cloud-credit-20270103",
       "devin-chatgpt-200-credit-20270103",
+      "devin-chatgpt-200-credit-jan3",
       "devin-chatgpt-200credit-20270103",
       "devin-chatgpt-200usd-30d-jan3",
       "devin-chatgpt-200usd-cloud-20270103",
@@ -2156,6 +2162,7 @@
       "e2b-hobby-100-usd-sandbox-credit",
       "e2b-hobby-100usd-sandbox-credits",
       "e2b-hobby-dang-ai-agent-dai-ma-sha-e2b-hobby-dang-1-xiao-shi",
+      "e2b-new-account-100-credits",
       "edge-tts-wei-ruan-lang-du-jie-kou-edge-tts",
       "edgeone-makers-500k",
       "ekhos-daily-transcribe",
@@ -2243,10 +2250,12 @@
       "epic-together-after-dark-20270102",
       "epic-together-after-dark-free-20270102",
       "epic-unbeatable-free-20261227",
+      "epochal-education-credits",
       "epochal-education-student-100-researcher-1000-20261228",
       "epochal-open-source-1000-credits",
       "epochal-open-source-maintainer-1000-20261228",
       "epochal-oss-1000-20261228",
+      "epochal-oss-1000-credits",
       "epochal-student-100-20261228",
       "epochal-student-researcher-credits",
       "ernie-55-flash-openrouter",
@@ -2316,6 +2325,7 @@
       "flopbay-kvm-draw-20261224",
       "flopbay-kvm-draw-20261231",
       "flopbay-kvm-lottery-2026-12-31",
+      "flopbay-kvm-lottery-20261231",
       "flopbay-tpsrouter-kvm-draw-2026-12-31",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
@@ -4473,6 +4483,7 @@
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zai-glm-coding-plan-trial-round3-20261215",
       "zai-glm-trial-card-round3",
+      "zapier-dec-pro-trial-14d",
       "zapier-dec-pro-trial-14d-20261231",
       "zapier-dec2026-free-pro-trial",
       "zapier-dec2026-pro-trial",
@@ -4551,6 +4562,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-28T23:26:22.993Z"
+    "freshestAt": "2026-12-28T23:57:40.515Z"
   }
 }
