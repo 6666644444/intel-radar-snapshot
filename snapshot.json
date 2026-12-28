@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T17:25:00+08:00",
+  "generatedAt": "2026-12-28T17:54:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-28T09:24:29.839Z"
+      "exportedAt": "2026-12-28T09:54:39.333Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-28T17:24:31.374+08:00"
+      "exportedAt": "2026-12-28T17:54:51.943+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 4,
+    "total": 4,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-28T09:24:29.839Z",
+    "updatedAt": "2026-12-28T09:54:39.333Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -601,7 +601,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-28T17:24:31.374+08:00",
+    "updatedAt": "2026-12-28T17:54:51.943+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -645,10 +645,10 @@
       }
     ],
     "totals": {
-      "offers": 3818,
+      "offers": 3822,
       "active": 1022,
       "verified": 51,
-      "unverified": 2102,
+      "unverified": 2106,
       "expired": 505,
       "queue": 545,
       "expiredExcluded": 1
@@ -2176,6 +2176,7 @@
       "epic-julai-zi-free-2026-12-14",
       "epic-julai-zi-free-20261214",
       "epic-mafia-hotel-free-2026-12",
+      "epic-mobile-calico-free-20261231",
       "epic-mobile-dark-meadow-20261217",
       "epic-monument-valley3-20261228",
       "epic-monument3-2026-12-28",
@@ -3010,6 +3011,8 @@
       "ios-world-studio-free-20261219",
       "ios-worthglade-ex-libris-free-2026-12-13",
       "ios-xiaoshike-timeline-diary-free-20261222",
+      "ios-xqr-safari-free-20261228",
+      "ios-yaobu-or-maybe-max-code-20261228",
       "ios-yingyu-danci-xiuxian-iap-free-20261215",
       "ios-yoktopix-free-20261213",
       "ios-yoktotext-free-20261214",
@@ -3183,6 +3186,7 @@
       "luma-dream-machine-dang-wei-xian-liang-ji-fen-guan-fang-5-ci",
       "lumen5-mian-fei-dang-ai-wen-zhang-zhuan-lumen5-dang-0-mei-yuan",
       "mac-deskcover-paid-free-20261216",
+      "mac-screenstamp-free-20261228",
       "mac-waerfa-christmas-pool-20261225",
       "macaly-mian-fei-dang-ai-jian-zhan-agent-macaly-dang-100-wan",
       "macrorit-data-wiper-pro-892-free-key-20261209",
@@ -4476,6 +4480,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-28T09:24:29.839Z"
+    "freshestAt": "2026-12-28T09:54:39.333Z"
   }
 }
