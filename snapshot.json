@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T03:24:51+08:00",
+  "generatedAt": "2026-12-29T03:57:47+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-28T19:24:28.154Z"
+      "exportedAt": "2026-12-28T19:56:24.061Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-29T03:24:30.791+08:00"
+      "exportedAt": "2026-12-29T03:56:26.173+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "api": 1,
+    "reset": 1,
+    "free": 7,
+    "total": 9,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-28T19:24:28.154Z",
+    "updatedAt": "2026-12-28T19:56:24.061Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 249,
+      "platforms": 250,
       "scored": 24,
       "purchasable": 4,
-      "pending": 343
+      "pending": 344
     },
     "allIds": [
       "api-108-186-180-92",
@@ -294,6 +294,7 @@
       "api-智惠api",
       "api-智流-fluxlane",
       "api-枢码ai",
+      "api-水果ai-fruit-api",
       "api-淘淘ai",
       "api-深云deepclub",
       "api-深空-api",
@@ -351,7 +352,7 @@
       }
     ],
     "totals": {
-      "events": 242,
+      "events": 243,
       "confirmed": 96,
       "pending": null,
       "products": null
@@ -507,6 +508,7 @@
       "246",
       "247",
       "248",
+      "249",
       "28",
       "29",
       "36",
@@ -603,7 +605,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-29T03:24:30.791+08:00",
+    "updatedAt": "2026-12-29T03:56:26.173+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -647,10 +649,10 @@
       }
     ],
     "totals": {
-      "offers": 3871,
-      "active": 1032,
+      "offers": 3878,
+      "active": 1028,
       "verified": 51,
-      "unverified": 2128,
+      "unverified": 2139,
       "expired": 508,
       "queue": 545,
       "expiredExcluded": 5
@@ -1813,6 +1815,7 @@
       "bolt-new-dang-shuang-zhong-shang-xian-zui-duo-300-000tokens",
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "bosagent-pair-2000-credits-20261218",
+      "botkeep-christmas-3mo-20270101",
       "botkeep-christmas-3mo-hosting",
       "botkeep-christmas-free-2026",
       "botkeep-christmas2026",
@@ -2212,6 +2215,7 @@
       "epic-sea-of-stars-sunset-20261225",
       "epic-sea-of-stars-sunset-20261226",
       "epic-sea-of-stars-sunset-free-20261226",
+      "epic-seven-enchantments-20261229",
       "epic-seven-enchantments-free-20261229",
       "epic-seven-enchantments-together-after-dark-dec2026",
       "epic-skull-and-bones-deluxe-2026-12",
@@ -2804,6 +2808,7 @@
       "inferaft-5m-tokens-day-20261219",
       "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
+      "inferway-christmas-20m-20261231",
       "inferway-daily-2m-20261220",
       "inferway-daily-2m-tokens-2026-12",
       "inferway-free-2m-tokens-daily-20261219",
@@ -3310,6 +3315,7 @@
       "mobile-moma-25m-token-20261231",
       "mobileclaw-25m-tokens-20261209",
       "mobilecloud-moma-25m-2026-12-31",
+      "mobilecloud-moma-25m-20261231",
       "modal-for-builders-credits-20261222",
       "modal-starter-30-monthly",
       "modal-starter-30-monthly-credits",
@@ -3410,6 +3416,7 @@
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
       "nodaroo-xin-zeng-vps-rong-qi-amd-9950x-2027-nian",
       "northflank-sandbox-20-monthly-20261227",
+      "northflank-sandbox-20usd-20261227",
       "northwest-first-domain-free-20261208",
       "notebooklm-xian-gemini-notebook-notebooklm-50-ci-gemini",
       "notion-ai-yu-plus-ji-hua-de-gong-zuo-qu-20-ci",
@@ -3641,6 +3648,7 @@
       "qoder-ultimate-free-20261221",
       "quillbot-ban-an-dan-ci-shu-ru-xian-zhang",
       "quotum-20m-deepseek-daily-20261228",
+      "quotum-free-deepseek-20m-20270101",
       "qwen-code-cli-guan-fang-qwen-oauth-yi-yu-2026-04-2000-ci-qwen",
       "qwen-work-30d-free-20261209",
       "qwen-work-30d-newuser-20261208",
@@ -3939,6 +3947,7 @@
       "sybil-all-free-20270102",
       "sybil-all-models-free-20270101",
       "sybil-all-models-free-until-20270101",
+      "sybil-free-all-models-20270101",
       "sybil-free-api-20270101",
       "sybil-free-until-20270101",
       "synth-vault-free-membership-20261209",
@@ -4531,6 +4540,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-28T19:24:28.154Z"
+    "freshestAt": "2026-12-28T19:56:24.061Z"
   }
 }
