@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T08:54:49+08:00",
+  "generatedAt": "2026-12-28T09:24:46+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-28T00:54:26.446Z"
+      "exportedAt": "2026-12-28T01:24:26.491Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-28T08:54:28.762+08:00"
+      "exportedAt": "2026-12-28T09:24:28.223+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-28T00:54:26.446Z",
+    "updatedAt": "2026-12-28T01:24:26.491Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -599,7 +599,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-28T08:54:28.762+08:00",
+    "updatedAt": "2026-12-28T09:24:28.223+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -618,14 +618,6 @@
         "stableId": "3463"
       },
       {
-        "title": "ZCode 圣诞送1亿 GLM-5.4 Token：12月27日00:00第二批领取",
-        "score": 90,
-        "endsAt": "2026-12-28T09:00:00+08:00",
-        "claimUrl": null,
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-glm54-100m-second-batch-20261227"
-      },
-      {
         "title": "AMD 魔搭100小时GPU Notebook至12月31日",
         "score": 90,
         "endsAt": "2026-12-31",
@@ -640,16 +632,24 @@
         "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
         "provider": "七牛云",
         "stableId": "qiniu-conatus-100m-daily-20261231"
+      },
+      {
+        "title": "七牛 Conatus 实名每日1亿Token至12月31日",
+        "score": 90,
+        "endsAt": "2026-12-31",
+        "claimUrl": null,
+        "provider": "七牛云",
+        "stableId": "3841"
       }
     ],
     "totals": {
       "offers": 3758,
-      "active": 1013,
+      "active": 1011,
       "verified": 51,
       "unverified": 2059,
       "expired": 502,
       "queue": 543,
-      "expiredExcluded": 0
+      "expiredExcluded": 2
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -4414,6 +4414,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-28T00:54:26.446Z"
+    "freshestAt": "2026-12-28T01:24:26.491Z"
   }
 }
