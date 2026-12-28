@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T23:24:50+08:00",
+  "generatedAt": "2026-12-28T23:54:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-28T15:24:28.899Z"
+      "exportedAt": "2026-12-28T15:54:25.507Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-28T23:24:31.135+08:00"
+      "exportedAt": "2026-12-28T23:54:27.303+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 15,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-28T15:24:28.899Z",
+    "updatedAt": "2026-12-28T15:54:25.507Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -351,7 +351,7 @@
       }
     ],
     "totals": {
-      "events": 240,
+      "events": 241,
       "confirmed": 96,
       "pending": null,
       "products": null
@@ -505,6 +505,7 @@
       "244",
       "245",
       "246",
+      "247",
       "28",
       "29",
       "36",
@@ -601,7 +602,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-28T23:24:31.135+08:00",
+    "updatedAt": "2026-12-28T23:54:27.303+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -636,19 +637,19 @@
         "stableId": "qiniu-conatus-100m-daily-20261231"
       },
       {
-        "title": "七牛 Conatus 实名每日1亿Token至12月31日",
+        "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
         "score": 90,
-        "endsAt": "2026-12-31",
+        "endsAt": "2027-01-02",
         "claimUrl": null,
-        "provider": "七牛云",
-        "stableId": "3841"
+        "provider": "阿里魔搭 ModelScope / AMD",
+        "stableId": "modelscope-amd-mi300x-100h"
       }
     ],
     "totals": {
-      "offers": 3842,
+      "offers": 3856,
       "active": 1031,
       "verified": 51,
-      "unverified": 2116,
+      "unverified": 2118,
       "expired": 506,
       "queue": 545,
       "expiredExcluded": 1
@@ -1382,7 +1383,6 @@
       "382",
       "3839",
       "3840",
-      "3841",
       "3842",
       "3843",
       "3844",
@@ -1599,6 +1599,7 @@
       "antares-vocal-reverb-free",
       "antares-vocal-reverb-free-20261213",
       "antares-vocal-reverb-free-license-202612",
+      "antdigital-dtmaas-1000-credits",
       "antdigital-dtmaas-20261219",
       "antdigital-dtmaas-newuser-1000-credit",
       "antdigital-dtmaas-winter-2000-credits",
@@ -1774,6 +1775,7 @@
       "baidu-qianfan-realname-20yuan-coupon-20261210",
       "bailian-student-300-20261209",
       "bandwagon-nodeseek-lottery-20261228",
+      "bandwagonhost-nodeseek-ultra-2026-12-28-wave",
       "bandwagonhost-nodeseek-ultra-osaka-sg-draw-2026-12-28",
       "bandwagonhost-vps-lottery-2026-12-18",
       "base44-mian-fei-dang-mei-yue-25-tiao-base44-dang",
@@ -2131,6 +2133,7 @@
       "drivermax-18-pro-free-1yr-20261206",
       "duckduckgo-ai-chat-duck-ai-mian-zhu-ce-duckduckgo-ai-chat-claude",
       "e2b-hobby-100-credits",
+      "e2b-hobby-100-usd-sandbox-credit",
       "e2b-hobby-100usd-sandbox-credits",
       "e2b-hobby-dang-ai-agent-dai-ma-sha-e2b-hobby-dang-1-xiao-shi",
       "edge-tts-wei-ruan-lang-du-jie-kou-edge-tts",
@@ -2204,6 +2207,7 @@
       "epic-sea-of-stars-sunset-20261226",
       "epic-sea-of-stars-sunset-free-20261226",
       "epic-seven-enchantments-free-20261229",
+      "epic-seven-enchantments-together-after-dark-dec2026",
       "epic-skull-and-bones-deluxe-2026-12",
       "epic-skull-and-bones-deluxe-202612",
       "epic-skull-and-bones-deluxe-20261217",
@@ -2219,7 +2223,9 @@
       "epic-together-after-dark-free-20270102",
       "epic-unbeatable-free-20261227",
       "epochal-education-student-100-researcher-1000-20261228",
+      "epochal-open-source-1000-credits",
       "epochal-open-source-maintainer-1000-20261228",
+      "epochal-student-researcher-credits",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
       "etk-image-compressor-pro-20261210",
@@ -2285,6 +2291,7 @@
       "flopbay-kvm-20261217",
       "flopbay-kvm-draw-20261217",
       "flopbay-kvm-draw-20261224",
+      "flopbay-kvm-lottery-2026-12-31",
       "flopbay-tpsrouter-kvm-draw-2026-12-31",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
       "fm1993-ios-free-20261205",
@@ -2751,6 +2758,7 @@
       "hyperset-december-build-pass-2027-01-03",
       "hyperset-december-pass-20270104",
       "ibm-linuxone-120d-20261228",
+      "ibm-linuxone-120days-free",
       "ibm-linuxone-free-120-days-2026-12",
       "ibm-watson-yu-yin-he-cheng-lite-tao-lite-tao-can-he-cheng-10000",
       "ibm-watson-yu-yin-shi-bie-lite-tao-lite-tao-can-500-fen-zhong",
@@ -2872,6 +2880,7 @@
       "ios-free-20261215-360reader-89apps",
       "ios-free-3-apps-smzdm-20261208",
       "ios-free-apps-2026-12-06-360reader",
+      "ios-free-apps-2026-12-26-28-collection",
       "ios-free-apps-20261205-360reader",
       "ios-free-apps-20261207-360reader",
       "ios-free-apps-20261207-todayiosfree",
@@ -3285,6 +3294,7 @@
       "mlh-x-premium-free-20261208",
       "mlh-x-premium-one-month-20261210",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
+      "mobile-cloud-moma-25m-tokens-2026-12-31",
       "mobile-cloud-moma-25m-tokens-20261205",
       "mobile-moma-25m-token-20261231",
       "mobileclaw-25m-tokens-20261209",
@@ -3537,6 +3547,7 @@
       "poe-mian-fei-mei-ri-ji-fen-yi-poe-mei-ri-ji-fen-gpt",
       "pollinations-ai-mian-fei-wen-sheng-tu-wen-pollinations-ai",
       "popcraft-100-free-credits-20261219",
+      "popvpn-free6m-180days-2026-12-28",
       "popvpn-free6m-180days-20261228",
       "popvpn-free6m-20261228",
       "popvpn-free6m-6months-20261228",
@@ -3580,6 +3591,7 @@
       "qiniu-conatus-daily-100m-2026-12-31",
       "qiniu-conatus-daily-100m-20261208",
       "qiniu-conatus-daily-100m-20261231",
+      "qiniu-conatus-daily-100m-tokens-2026-12-31",
       "qiniu-conatus-daily100m-20261205",
       "qiniu-conatus-free-100m-20261231",
       "qiniu-conatus-free-100m-daily-20261231",
@@ -3669,6 +3681,7 @@
       "replit-pro-2months-enterprise-20261231",
       "replit-pro-2months-free-20261231",
       "replit-pro-2months-free-holiday-2026",
+      "replit-pro-2months-holiday-2026",
       "replit-pro-2months-holiday-20261231",
       "replit-pro-2months-work-email-20261231",
       "replit-pro-free-2months-2026-12-31",
@@ -4419,6 +4432,7 @@
       "yunamo-freedec2026-20261216",
       "yunamo-nic-domain-claim-20270315",
       "yunyoo-3rd-anniversary-hk-server-draw-2026",
+      "yunyoo-3rd-anniversary-lottery-2026-12-29",
       "yunyoo-3rd-lottery-20261229",
       "yuqi-ai-v2ex-18usd-20261214",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
@@ -4466,6 +4480,7 @@
       "zed-student-pro-1yr",
       "zed-trial-5usd",
       "zep-cloud-mian-fei-dang-mei-yue-10-zep-cloud-dang-000credits",
+      "zerocat-annual-report-2026-12-28",
       "zerocat-annual-report-2026-reward",
       "zerolimitai-free-api-7day-20261224",
       "zhi-hu-zhi-da-guan-fang-wei-gong-bu-dang-de-ren-1gb",
@@ -4500,6 +4515,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-28T15:24:28.899Z"
+    "freshestAt": "2026-12-28T15:54:25.507Z"
   }
 }
