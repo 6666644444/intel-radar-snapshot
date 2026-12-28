@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T01:25:10+08:00",
+  "generatedAt": "2026-12-29T01:55:09+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-28T17:24:55.117Z"
+      "exportedAt": "2026-12-28T17:54:33.624Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2026-12-28T17:54:33.914Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-29T01:24:56.964+08:00"
+      "exportedAt": "2026-12-29T01:54:36.084+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 15,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-28T17:24:55.117Z",
+    "updatedAt": "2026-12-28T17:54:33.624Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -351,10 +351,10 @@
       }
     ],
     "totals": {
-      "events": 241,
+      "events": 242,
       "confirmed": 96,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -506,6 +506,7 @@
       "245",
       "246",
       "247",
+      "248",
       "28",
       "29",
       "36",
@@ -602,7 +603,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-29T01:24:56.964+08:00",
+    "updatedAt": "2026-12-29T01:54:36.084+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -646,13 +647,13 @@
       }
     ],
     "totals": {
-      "offers": 3856,
-      "active": 1028,
+      "offers": 3871,
+      "active": 1032,
       "verified": 51,
-      "unverified": 2118,
+      "unverified": 2128,
       "expired": 506,
       "queue": 545,
-      "expiredExcluded": 4
+      "expiredExcluded": 6
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1612,6 +1613,7 @@
       "ante-gong-ju-ben-shen-bu-she-e-du",
       "anthropic-claude-api-xin-zhang-hao-zeng-jin-xin-console-kai-fa",
       "anthropic-claude-oss-6mo-ultra-2026-12",
+      "antigravity-apps-10-free-20261227",
       "antigravity-apps-10-free-20261228",
       "antigravity-apps-10-free-cloud-run-2026-12",
       "antigravity-gemini-quota-reset-20261206",
@@ -1719,6 +1721,7 @@
       "assemblyai-yu-yin-zhuan-xie-mian-fei-ceng-assemblyai-yu-yin",
       "asus-google-ai-pro-script",
       "ateve-free-2000-requests-20261217",
+      "ateve-free-search-api-20261228",
       "ateve-search-api-free-20261228",
       "atomcode-codingplan-daily-free-202612",
       "atomgit-atomcode-codingplan-xian-shi-mian-fei-lite-atomgit",
@@ -1775,6 +1778,7 @@
       "baidu-qianfan-realname-20yuan-coupon-20261210",
       "bailian-student-300-20261209",
       "bandwagon-nodeseek-lottery-20261228",
+      "bandwagon-nodeseek-ultra-20261228",
       "bandwagonhost-nodeseek-ultra-2026-12-28-wave",
       "bandwagonhost-nodeseek-ultra-osaka-sg-draw-2026-12-28",
       "bandwagonhost-vps-lottery-2026-12-18",
@@ -1874,6 +1878,7 @@
       "chatgpt-codex-reset-card",
       "chatgpt-enterprise-dots-trial-20261205",
       "chatgpt-free-wang-ye-app-shi-yong-2026-08-06-gpt",
+      "chatgpt-plugins-credits-20261228",
       "chatgpt-plus-1m-free",
       "chatgpt-plus-first-month-0-dec2026",
       "chatgpt-plus-first-month-0-targeted-20261209",
@@ -2021,6 +2026,7 @@
       "cutout-9-free-2026-12",
       "cv-domain-free-1y-2026-12-09",
       "d-id-zeng-song-12-ge-ji-fen-mei-ge-3-fen-zhong",
+      "daex-free-500-credits-20261228",
       "dahl-inference-100m-20261208",
       "dahl-inference-100m-tokens-20261209",
       "dartcounter-pro-lifetime-free-20261215",
@@ -2225,6 +2231,8 @@
       "epochal-education-student-100-researcher-1000-20261228",
       "epochal-open-source-1000-credits",
       "epochal-open-source-maintainer-1000-20261228",
+      "epochal-oss-1000-20261228",
+      "epochal-student-100-20261228",
       "epochal-student-researcher-credits",
       "ernie-55-flash-openrouter",
       "esim-almond-privjet",
@@ -2291,6 +2299,7 @@
       "flopbay-kvm-20261217",
       "flopbay-kvm-draw-20261217",
       "flopbay-kvm-draw-20261224",
+      "flopbay-kvm-draw-20261231",
       "flopbay-kvm-lottery-2026-12-31",
       "flopbay-tpsrouter-kvm-draw-2026-12-31",
       "flowith-starter-ban-yi-ci-xing-300-1000-credits-1000credits",
@@ -2755,6 +2764,7 @@
       "hyperbolic-tui-li-ping-tai-shou-ji-yan-hyperbolic-tui-li-ping",
       "hyperbrowser-mian-fei-zhang-hao-ai-agent-yun-hyperbrowser-zhang",
       "hyperset-december-build-pass-2026",
+      "hyperset-december-build-pass-20261228",
       "hyperset-december-build-pass-2027-01-03",
       "hyperset-december-pass-20270104",
       "ibm-linuxone-120d-20261228",
@@ -2913,6 +2923,7 @@
       "ios-jindutiao-2026-12-28",
       "ios-jindutiao-lifetime-20261228",
       "ios-jindutiao-lifetime-free-20261226",
+      "ios-jindutiao-lifetime-free-20261229",
       "ios-jindutiaolifetime-premium-free-2026-12-28",
       "ios-jisho-iap-free-20261216",
       "ios-kadence-free-20261211",
@@ -3766,6 +3777,7 @@
       "scaledown-free-dec-20261231",
       "scaledown-free-models-20261231",
       "scaledown-free-unlimited-20261231",
+      "scaledown-unlimited-20261231",
       "scaledown-unlimited-free-20261231",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
       "scango-ios-free-20261209",
@@ -3850,6 +3862,7 @@
       "smol-machines-signup-100usd-2026-12-14",
       "smol-machines-signup-100usd-20261214",
       "snowflake-30-tian-shi-yong-400-mei-yuan-snowflake-30-tian-400",
+      "socialtap-100-credits-20261228",
       "solare-free-server-20261217",
       "solare-free-vps-2026-12-11",
       "somark-oxr-free",
@@ -4094,6 +4107,7 @@
       "tothost-flappy-santa-20261220",
       "tothost-santa-20270101",
       "tothost-vps-trial",
+      "tpsrouter-api-draw-20261229",
       "tpsrouter-flopbay-6usd-20261212",
       "tpsrouter-lottery-20261222-round2",
       "trae-agent-team-20261220",
@@ -4434,6 +4448,7 @@
       "yunyoo-3rd-anniversary-hk-server-draw-2026",
       "yunyoo-3rd-anniversary-lottery-2026-12-29",
       "yunyoo-3rd-lottery-20261229",
+      "yunyoo-hk-server-draw-20261229",
       "yuqi-ai-v2ex-18usd-20261214",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zai-glm-coding-plan-trial-round3-20261215",
@@ -4482,6 +4497,7 @@
       "zep-cloud-mian-fei-dang-mei-yue-10-zep-cloud-dang-000credits",
       "zerocat-annual-report-2026-12-28",
       "zerocat-annual-report-2026-reward",
+      "zerocat-annual-report-20261228",
       "zerolimitai-free-api-7day-20261224",
       "zhi-hu-zhi-da-guan-fang-wei-gong-bu-dang-de-ren-1gb",
       "zhi-pu-autoglm-chen-si-ban-autoglm-chen-si-ban-wan-quan-bu-xian",
@@ -4515,6 +4531,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-28T17:24:55.117Z"
+    "freshestAt": "2026-12-28T17:54:33.624Z"
   }
 }
