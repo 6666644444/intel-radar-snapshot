@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-30T05:24:42+08:00",
+  "generatedAt": "2026-12-30T05:54:43+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-29T21:24:26.279Z"
+      "exportedAt": "2026-12-29T21:54:30.134Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-30T05:24:28.495+08:00"
+      "exportedAt": "2026-12-30T05:54:32.795+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-29T21:24:26.279Z",
+    "updatedAt": "2026-12-29T21:54:30.134Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -618,7 +618,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-30T05:24:28.495+08:00",
+    "updatedAt": "2026-12-30T05:54:32.795+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -662,10 +662,10 @@
       }
     ],
     "totals": {
-      "offers": 4014,
-      "active": 1069,
+      "offers": 4026,
+      "active": 1067,
       "verified": 51,
-      "unverified": 2185,
+      "unverified": 2191,
       "expired": 518,
       "queue": 549,
       "expiredExcluded": 16
@@ -1961,6 +1961,7 @@
       "china-broadcast-50gb-20261231",
       "china-mobile-lingxi-coupon-20261217",
       "china-mobile-lingxi-huoguo-20261215",
+      "china-mobile-moma-25m-20261231",
       "china-mobile-moma-25m-tokens-2026-12-31",
       "china-telecom-aistore-1212-round3-20261225",
       "china-telecom-yearend-credit-20261211",
@@ -2105,6 +2106,7 @@
       "dartcounter-pro-lifetime-free-20261215",
       "dash-process-street-100usd-credits",
       "dashpup-100usd-credits-20261216",
+      "databricks-400-free",
       "databricks-mian-fei-shi-yong-zui-gao-400-databricks-400-mei-yuan",
       "databricks-trial-400",
       "databricks-trial-400-free-edition",
@@ -2313,6 +2315,7 @@
       "epic-strange-antiquities-free-20261208",
       "epic-strange-antiquities-free-20261209",
       "epic-strange-antiquities-free-20261211",
+      "epic-survivalists-20261230",
       "epic-the-survivalists-20261230",
       "epic-together-after-dark-20270102",
       "epic-together-after-dark-free-20270102",
@@ -2339,6 +2342,7 @@
       "exa-starter-10-plus-10-2026-12-11",
       "excire-christmas-draw-20261231",
       "explorerfocus-2-2-9-gotd-20261209",
+      "fab-assets-20270112",
       "fab-limited-time-free-20261215",
       "factory-droid-free-0",
       "factory-guildmas-50-credits-2026-12-11",
@@ -2898,6 +2902,7 @@
       "inception-mercury-100m-tokens-shutdown-20261228",
       "inception-mercury-2-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
+      "inferaft-10m-20270108",
       "inferaft-10m-daily-jan8",
       "inferaft-5m-daily-20270330",
       "inferaft-5m-tokens-day-20261219",
@@ -3084,6 +3089,7 @@
       "ios-price-quote-free-20261219",
       "ios-printone-lifetime-iap-free-202612",
       "ios-pulsedrive-free-20261209",
+      "ios-pureframe-20261231",
       "ios-putty-buddy-free-20261219",
       "ios-pwsafe-simple-20261226",
       "ios-pwsafe2-free-20261224",
@@ -3783,6 +3789,7 @@
       "qwenwork-desktop-30d",
       "qwenwork-desktop-basic-1month-20261221",
       "qwenwork-ecommerce-1m-free-20261208",
+      "qwenwork-ecommerce-20261231",
       "qwenwork-new-user-30d-coffee-20261223",
       "qwenwork-newuser-30day-2026-12",
       "ragflow-apache-2-0-kai-yuan-zi-tuo-guan-1gb",
@@ -3921,6 +3928,7 @@
       "scnet-10m-2026-12-31",
       "scnet-10m-20261231",
       "scnet-daily-30m-tokens-20261208",
+      "scnet-maas-10m-20261231",
       "scnet-maas-10m-glm53-flash-20261207",
       "scnet-maas-new-user-10m-tokens-2026",
       "scnet-new-user-100m-token-20261231",
@@ -4140,6 +4148,7 @@
       "tencent-lighthouse-workbuddy-1m-20261208",
       "tencent-lighthouse-workbuddy-1month-20261231",
       "tencent-lighthouse-workbuddy-20261205",
+      "tencent-lighthouse-workbuddy-20261231",
       "tencent-lighthouse-workbuddy-free-1mo-2026-12",
       "tencent-lighthouse-workbuddy-free-1month-20261231",
       "tencent-lightvela-free-2mo-20261212",
@@ -4161,6 +4170,7 @@
       "tencent-qclaw-4months-server-restock-20261217",
       "tencent-qclaw-migration-free-server",
       "tencent-qclaw-openclaw-server-free-20261206",
+      "tencent-tokenhub-1m-20261231",
       "tencent-tokenhub-1m-per-model-20261208",
       "tencent-tokenhub-1m-per-model-20261209",
       "tencent-tokenhub-1m-per-model-20261210",
@@ -4620,6 +4630,7 @@
       "zapier-pro-14d-2026-12",
       "zapier-pro-14d-20261231",
       "zapier-pro-20261231",
+      "zapier-pro-trial-20261231",
       "zapier-pro-trial-dec2026",
       "zcode-100m-20261227",
       "zcode-100m-glm54-weekend-20261218",
@@ -4672,6 +4683,7 @@
       "zhipu-glm-coding-plan-trial-card",
       "zhipu-glm-coding-plan-trial-card-20261221",
       "zhipu-glm-coding-plan-trial-card-7d",
+      "zhipu-glm-coding-trial-2000",
       "zhipu-glm-coding-trial-card-7d",
       "zhipu-zcode-newuser-5day-8m-daily-20261210",
       "zilliz-cloud-mian-fei-dang-tuo-guan-milvus-zilliz-cloud-dang-5gb",
@@ -4689,6 +4701,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-29T21:24:26.279Z"
+    "freshestAt": "2026-12-29T21:54:30.134Z"
   }
 }
