@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T13:24:48+08:00",
+  "generatedAt": "2026-12-29T13:55:27+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-29T05:24:26.077Z"
+      "exportedAt": "2026-12-29T05:54:28.916Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-29T13:24:28.027+08:00"
+      "exportedAt": "2026-12-29T13:54:31.245+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-29T05:24:26.077Z",
+    "updatedAt": "2026-12-29T05:54:28.916Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -353,7 +353,7 @@
       }
     ],
     "totals": {
-      "events": 250,
+      "events": 251,
       "confirmed": 96,
       "pending": null,
       "products": null
@@ -517,6 +517,7 @@
       "254",
       "255",
       "256",
+      "257",
       "28",
       "29",
       "36",
@@ -613,7 +614,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-29T13:24:28.027+08:00",
+    "updatedAt": "2026-12-29T13:54:31.245+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -657,10 +658,10 @@
       }
     ],
     "totals": {
-      "offers": 3923,
-      "active": 1043,
+      "offers": 3936,
+      "active": 1049,
       "verified": 51,
-      "unverified": 2158,
+      "unverified": 2159,
       "expired": 513,
       "queue": 549,
       "expiredExcluded": 0
@@ -2007,6 +2008,7 @@
       "codex-for-open-source-6mo-pro",
       "codex-for-open-source-6mo-pro-20261207",
       "codex-holiday-reset-20261228",
+      "codex-holiday-reset-4-20261229",
       "codex-holiday-reset3-20261228",
       "codex-second-holiday-reset-20261227",
       "codex-second-reset-20261227",
@@ -2074,6 +2076,7 @@
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
       "daytona-xin-hao-song-200-suan-li",
       "dddai-3yuan-20261215",
+      "dddai-3yuan-20261228",
       "dddai-free-image-3yuan-20261214",
       "dddai-free-image-group-3yuan-2026-12",
       "dddai-linuxdo-comment-3yuan-2026-12-15",
@@ -2096,6 +2099,7 @@
       "devin-chatgpt-200-cloud-credit-20270103",
       "devin-chatgpt-200-credit-20270103",
       "devin-chatgpt-200-credit-jan3",
+      "devin-chatgpt-200-jan3",
       "devin-chatgpt-200credit-20270103",
       "devin-chatgpt-200usd-30d-jan3",
       "devin-chatgpt-200usd-cloud-20270103",
@@ -2301,6 +2305,7 @@
       "fanatical-letter-quest-free-20261215",
       "fastai-christmas-free-draw-air-20261231",
       "fastai-draw-20261231",
+      "fastai-floor-lottery-20261231",
       "fastai-linuxdo-floor-lottery-20261231",
       "fastai-newyear-floor-lottery-20261231",
       "fastgpt-kai-yuan-she-qu-ban-zi-bu-shu-gpt",
@@ -2844,6 +2849,7 @@
       "inception-mercury-100m-tokens-shutdown-20261228",
       "inception-mercury-2-100m-tokens-20261228",
       "inception-mercury-kuo-san-yu-yan-mo-xing-inception-mercury-xin",
+      "inferaft-10m-daily-jan8",
       "inferaft-5m-daily-20270330",
       "inferaft-5m-tokens-day-20261219",
       "inferaft-daily-10m-20270108",
@@ -2935,6 +2941,7 @@
       "ios-free-20261205",
       "ios-free-20261207-batch",
       "ios-free-20261215-360reader-89apps",
+      "ios-free-20261229-grovetab",
       "ios-free-3-apps-smzdm-20261208",
       "ios-free-apps-2026-12-06-360reader",
       "ios-free-apps-2026-12-26-28-collection",
@@ -3173,6 +3180,7 @@
       "kiro-mian-fei-dang-50-credits-han-claude-kiro-dang-50credits",
       "kiro-pro-0yuan-10000-credits-dec2026",
       "kiro-pro-first-upgrade-100pct-20261209",
+      "kiro-students-1yr",
       "kiro-xue-sheng-ji-hua-ren-zheng-da-kiro-xue-sheng-ji-hua",
       "kiro-yong-jiu-dang-kiro-free-50-credits-yong-50credits-claude",
       "kling-image4-free-20261221",
@@ -3256,6 +3264,7 @@
       "lovable-mobile-20-20261231",
       "lovable-mobile-20-credits-202612",
       "lovable-mobile-20-credits-20261231",
+      "lovable-mobile-20-credits-dec2026",
       "lovable-mobile-20credits-20261231",
       "lovable-mobile-app-20-credits-20261231",
       "lovable-mobile-app-20-credits-dec2026",
@@ -3325,6 +3334,7 @@
       "meteoblue-christmas-point-plus-premium",
       "meteoblue-christmas-pointplus-premium",
       "meteoblue-christmas-premium-2027",
+      "meteoblue-premium-1mo-mbxmas26",
       "mi-ta-ai-sou-suo-ji-chu-ai-sou-suo-wen-da-xie",
       "microsoft-azure-grant-nonprofits-2000-20261210",
       "microsoft-copilot-wang-ye-app-shi-yong-tu-xiang-sheng",
@@ -3459,6 +3469,7 @@
       "nodaroo-free-vps-restock-20261206",
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
       "nodaroo-xin-zeng-vps-rong-qi-amd-9950x-2027-nian",
+      "nodeseek-newyear-lottery-20261231",
       "northflank-sandbox-20-monthly-20261227",
       "northflank-sandbox-20usd-20261227",
       "northwest-first-domain-free-20261208",
@@ -3730,6 +3741,7 @@
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
       "render-15-gitpush2027",
       "render-gitpush2027-15usd",
+      "render-holiday-15-2027",
       "render-holiday-15-20270102",
       "render-holiday-15-credits-20270102",
       "render-holiday-15-credits-gitpush2027",
@@ -4139,6 +4151,7 @@
       "tl-dv-mian-fei-dang-hui-yi-lu-tl-dv-dang-0-mei-yuan",
       "today-ai-pro-3m-invite-20261205",
       "today-ai-song-300m-tokens",
+      "todayai-3mo-pro-cn",
       "todayai-3month-pro-20261229",
       "todosub-free-20261213",
       "todosub-pro-lifetime-free",
@@ -4525,6 +4538,7 @@
       "zapier-pro-14d-2026-12",
       "zapier-pro-14d-20261231",
       "zapier-pro-20261231",
+      "zapier-pro-trial-dec2026",
       "zcode-100m-20261227",
       "zcode-100m-glm54-weekend-20261218",
       "zcode-christmas-100m-glm54-20261225",
@@ -4593,6 +4607,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-29T05:24:26.077Z"
+    "freshestAt": "2026-12-29T05:54:28.916Z"
   }
 }
