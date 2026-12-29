@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T17:24:45+08:00",
+  "generatedAt": "2026-12-29T17:54:39+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-29T09:24:27.026Z"
+      "exportedAt": "2026-12-29T09:54:26.935Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-29T17:24:30.076+08:00"
+      "exportedAt": "2026-12-29T17:54:36.664+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 10,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-29T09:24:27.026Z",
+    "updatedAt": "2026-12-29T09:54:26.935Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -616,7 +616,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-29T17:24:30.076+08:00",
+    "updatedAt": "2026-12-29T17:54:36.664+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -660,10 +660,10 @@
       }
     ],
     "totals": {
-      "offers": 3953,
-      "active": 1058,
+      "offers": 3963,
+      "active": 1063,
       "verified": 51,
-      "unverified": 2166,
+      "unverified": 2171,
       "expired": 514,
       "queue": 549,
       "expiredExcluded": 2
@@ -1655,6 +1655,7 @@
       "antdigital-dtmaas-1000-credit",
       "antdigital-dtmaas-1000-credits",
       "antdigital-dtmaas-20261219",
+      "antdigital-dtmaas-free-1000-credit-20261228",
       "antdigital-dtmaas-newuser-1000-credit",
       "antdigital-dtmaas-winter-2000-credits",
       "antdigital-maas-1000-credit",
@@ -2142,6 +2143,7 @@
       "devin-swe21-free",
       "devsky-free-vps-4c8g-20261227",
       "devsky-free-vps-4c8g-20261228",
+      "devsky-free-vps-4c8g-20261229",
       "devsky-free-vps-4c8g-paris-2026-12",
       "devsky-free-vps-4c8g-paris-20261227",
       "devsky-vps-2026-12-28",
@@ -2227,6 +2229,7 @@
       "epic-1000xresist-free-2026-12-20",
       "epic-1000xresist-free-20261220",
       "epic-alien-isolation-20261229",
+      "epic-alien-isolation-free-20261230",
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
       "epic-dark-meadow-mobile-20261224",
@@ -2872,6 +2875,7 @@
       "inferaft-5m-daily-20270330",
       "inferaft-5m-tokens-day-20261219",
       "inferaft-daily-10m-20270108",
+      "inferaft-deepseek-10m-daily-20270108",
       "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
       "inferway-christmas-20m-20261231",
@@ -2891,8 +2895,10 @@
       "intern-inkstone-token-plan-4-free-models",
       "invisible-friend-ios-free-20261206",
       "iobit-malware-fighter-14-pro-free-20261221",
+      "ios-3-lifetime-pro-free-20261230",
       "ios-4-lifetime-unlocks-free-20261223",
       "ios-5-apps-free-20261226",
+      "ios-8-apps-free-20261229",
       "ios-adhd-reader-3rd-books-iap-free-20261216",
       "ios-agentaudit-pro-lifetime-free-20261218",
       "ios-agistly-pro-lifetime-free-20261215",
@@ -3673,6 +3679,7 @@
       "qi-niu-yun-ai-da-mo-xing-tui-ai-da-mo-xing-tui-li-de-xin-300",
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
       "qianwen-guming-draw-20261223",
+      "qianwen-invite-token-20261228",
       "qianwen-office-ecommerce",
       "qianwen-work-28-98-nodeloc-dec25",
       "qianwen-year-end-invite-100m-token-2026-12-28",
@@ -3991,6 +3998,7 @@
       "step5-opencode-free-2026-12-08",
       "step5-opencode-free-20261208",
       "step5-opencode-free-dec2026",
+      "stepfun-step-code-desktop-free-credits-20261229",
       "stepfun-step-code-step5-free",
       "stepfun-step-code-step5-free-20261208",
       "stepfun-step5-free-2w-20261209",
@@ -4368,6 +4376,7 @@
       "wechat-mini-program-growth",
       "wechat-miniprogram-1b-20261231",
       "wechat-miniprogram-1b-token-20261231",
+      "wechat-miniprogram-ai-inspire-phase2-20261231",
       "wechat-miniprogram-growth-10b-2026-12-31",
       "wechat-miniprogram-growth-10b-token-2026-12",
       "wechat-miniprogram-growth-10b-tokens",
@@ -4552,6 +4561,7 @@
       "zapier-dec2026-professional-trial",
       "zapier-dec2026-professional-trial-14d",
       "zapier-december-pro-trial-14d-202612",
+      "zapier-december-pro-trial-14d-20261231",
       "zapier-december-professional-trial-14d-2026",
       "zapier-mcp-free",
       "zapier-pro-14d-2026-12",
@@ -4626,6 +4636,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-29T09:24:27.026Z"
+    "freshestAt": "2026-12-29T09:54:26.935Z"
   }
 }
