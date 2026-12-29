@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T21:24:59+08:00",
+  "generatedAt": "2026-12-29T21:54:38+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-29T13:24:36.086Z"
+      "exportedAt": "2026-12-29T13:54:25.949Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-29T21:24:53.216+08:00"
+      "exportedAt": "2026-12-29T21:54:35.862+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 17,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-29T13:24:36.086Z",
+    "updatedAt": "2026-12-29T13:54:25.949Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -616,7 +616,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-29T21:24:53.216+08:00",
+    "updatedAt": "2026-12-29T21:54:35.862+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -660,10 +660,10 @@
       }
     ],
     "totals": {
-      "offers": 3978,
-      "active": 1060,
+      "offers": 3994,
+      "active": 1068,
       "verified": 51,
-      "unverified": 2174,
+      "unverified": 2182,
       "expired": 516,
       "queue": 549,
       "expiredExcluded": 1
@@ -1464,7 +1464,6 @@
       "4059",
       "4060",
       "4061",
-      "4062",
       "4063",
       "4064",
       "4065",
@@ -1656,6 +1655,7 @@
       "antdigital-dtmaas-1000-credits",
       "antdigital-dtmaas-20261219",
       "antdigital-dtmaas-free-1000-credit-20261228",
+      "antdigital-dtmaas-new-1000-credit",
       "antdigital-dtmaas-newuser-1000-credit",
       "antdigital-dtmaas-winter-2000-credits",
       "antdigital-maas-1000-credit",
@@ -1912,6 +1912,7 @@
       "chatanywhere-gpt-api-free-github-mian-fei-zhong-chatanywhere",
       "chatflowsai-opus-daily-cdk-20261208",
       "chatglm-year-end-20261229",
+      "chatglm-year-end-lottery-2026-12-29",
       "chatgpt-2026-08-06-guan-fang-gong-gao-dang-gpt",
       "chatgpt-business-5500",
       "chatgpt-business-fast-free-20261231",
@@ -2093,6 +2094,7 @@
       "dashpup-100usd-credits-20261216",
       "databricks-mian-fei-shi-yong-zui-gao-400-databricks-400-mei-yuan",
       "databricks-trial-400",
+      "databricks-trial-400-free-edition",
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
       "daytona-100-20261226",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
@@ -2205,9 +2207,11 @@
       "duckduckgo-ai-chat-duck-ai-mian-zhu-ce-duckduckgo-ai-chat-claude",
       "e2b-hobby-100-credits",
       "e2b-hobby-100-usd-sandbox-credit",
+      "e2b-hobby-100usd-sandbox-credit",
       "e2b-hobby-100usd-sandbox-credits",
       "e2b-hobby-dang-ai-agent-dai-ma-sha-e2b-hobby-dang-1-xiao-shi",
       "e2b-new-account-100-credits",
+      "ecloud-moma-25m-tokens-2026",
       "edge-tts-wei-ruan-lang-du-jie-kou-edge-tts",
       "edgeone-makers-500k",
       "ekhos-daily-transcribe",
@@ -2233,6 +2237,7 @@
       "epic-1000xresist-free-20261220",
       "epic-alien-isolation-20261229",
       "epic-alien-isolation-dec29",
+      "epic-alien-isolation-free-2026-12-29",
       "epic-alien-isolation-free-20261230",
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
@@ -2354,6 +2359,7 @@
       "fireworks-buildathon-nexus-pro-40credits-20261213",
       "fireworks-free-lora-20270107",
       "fireworks-free-lora-finetune-20270107",
+      "fireworks-free-lora-finetune-to-2027-01-07",
       "fireworks-free-lora-jan7",
       "fireworks-free-serverless-training-2026-12",
       "fireworks-free-training-20270107",
@@ -2881,6 +2887,7 @@
       "inferaft-5m-daily-20270330",
       "inferaft-5m-tokens-day-20261219",
       "inferaft-daily-10m-20270108",
+      "inferaft-daily-10m-deepseek-to-2027-01-08",
       "inferaft-deepseek-10m-daily-20270108",
       "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
@@ -2975,6 +2982,7 @@
       "ios-free-20261215-360reader-89apps",
       "ios-free-20261229-grovetab",
       "ios-free-3-apps-smzdm-20261208",
+      "ios-free-8-apps-2026-12-29",
       "ios-free-apps-2026-12-06-360reader",
       "ios-free-apps-2026-12-26-28-collection",
       "ios-free-apps-20261205-360reader",
@@ -3302,6 +3310,7 @@
       "lovable-mobile-app-20-credits-20261231",
       "lovable-mobile-app-20-credits-dec2026",
       "lovable-mobile-app-20-free-credits-20261231",
+      "lovable-mobile-first-20-credits-dec2026",
       "lovable-mobile-first-20credits-20261231",
       "lovable-mobile-first-message-20-credits-20261231",
       "ltx-studio-mian-fei-dang-yi-ci-xing-ltx-studio-dang-800credits",
@@ -3398,6 +3407,7 @@
       "mlh-x-premium-free-20261208",
       "mlh-x-premium-one-month-20261210",
       "mo-da-modelscope-api-inference-xiang-zhu-ce-yong-hu-ti-gong-kai",
+      "moark-gitee-100-free-calls-daily",
       "mobile-cloud-moma-25m-tokens-2026-12-31",
       "mobile-cloud-moma-25m-tokens-20261205",
       "mobile-moma-25m-token-20261231",
@@ -3704,6 +3714,7 @@
       "qiniu-conatus-daily-100m-tokens-2026-12-31",
       "qiniu-conatus-daily100m-20261205",
       "qiniu-conatus-free-100m-20261231",
+      "qiniu-conatus-free-100m-daily-2026",
       "qiniu-conatus-free-100m-daily-20261231",
       "qiniu-conatus-free-20261231",
       "qiniu-conatus-free-daily-100m",
@@ -3890,6 +3901,7 @@
       "scnet-10m-20261231",
       "scnet-daily-30m-tokens-20261208",
       "scnet-maas-10m-glm53-flash-20261207",
+      "scnet-maas-new-user-10m-tokens-2026",
       "scnet-new-user-100m-token-20261231",
       "scnet-newcomer-10m-dec31",
       "scnet-newcomer-gpu-200-card-hours-20261210",
@@ -4010,6 +4022,7 @@
       "step5-opencode-free-2026-12-08",
       "step5-opencode-free-20261208",
       "step5-opencode-free-dec2026",
+      "stepfun-step-code-desktop-free-credits-2026-12-28",
       "stepfun-step-code-desktop-free-credits-20261229",
       "stepfun-step-code-step5-free",
       "stepfun-step-code-step5-free-20261208",
@@ -4133,6 +4146,7 @@
       "tencent-tokenhub-1m-per-model-20261231",
       "tencent-tokenhub-2026-12-31",
       "tencent-tokenhub-dec31",
+      "tencent-tokenhub-new-user-1m-per-model-2026",
       "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
       "tencent-tokenhub-new-user-20261231",
       "tencent-tokenhub-newcomer-20261231",
@@ -4173,6 +4187,7 @@
       "tianyi-ai-1b-token-20261215",
       "tianyi-ai-1b-tokens-xing41-2026-12",
       "tianyi-ai-cloud-pc-1month-20261211",
+      "tianyi-ai-cloud-pc-4c8g-25m-2026",
       "tianyi-ai-xing41-10b-tokens-20261210",
       "tianyi-ai-xing41-1b-tokens-2026-12-15",
       "tianyi-ai-xing41-1b-tokens-dec2026",
@@ -4435,6 +4450,7 @@
       "wiro-students-200-usd-credits",
       "wise-care-365-pro-lifetime-winningpc-20261207",
       "wise-folder-hider-pro-free-20261206",
+      "wisecleaner-christmas2026-picture-doctor-round",
       "wisecleaner-dec24",
       "wisecleaner-hasleo-wintousb-20261205",
       "wisecleaner-magic-recovery-key-20261207",
@@ -4651,6 +4667,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-29T13:24:36.086Z"
+    "freshestAt": "2026-12-29T13:54:25.949Z"
   }
 }
