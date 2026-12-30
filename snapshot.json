@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-30T21:25:10+08:00",
+  "generatedAt": "2026-12-30T21:54:42+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-30T13:24:31.824Z"
+      "exportedAt": "2026-12-30T13:54:24.311Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-30T13:24:31.099Z"
+      "exportedAt": "2026-12-30T13:54:24.644Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-30T21:24:33.375+08:00"
+      "exportedAt": "2026-12-30T21:54:26.795+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 19,
+    "total": 20,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-30T13:24:31.824Z",
+    "updatedAt": "2026-12-30T13:54:24.311Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -363,7 +363,7 @@
       }
     ],
     "totals": {
-      "events": 258,
+      "events": 259,
       "confirmed": 98,
       "pending": 14,
       "products": 20
@@ -535,6 +535,7 @@
       "262",
       "263",
       "264",
+      "265",
       "28",
       "29",
       "36",
@@ -631,7 +632,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-30T21:24:33.375+08:00",
+    "updatedAt": "2026-12-30T21:54:26.795+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -675,10 +676,10 @@
       }
     ],
     "totals": {
-      "offers": 4097,
-      "active": 1075,
+      "offers": 4116,
+      "active": 1074,
       "verified": 51,
-      "unverified": 2252,
+      "unverified": 2262,
       "expired": 537,
       "queue": 553,
       "expiredExcluded": 0
@@ -1539,6 +1540,25 @@
       "4216",
       "4217",
       "4218",
+      "4219",
+      "4220",
+      "4221",
+      "4222",
+      "4223",
+      "4224",
+      "4225",
+      "4226",
+      "4227",
+      "4228",
+      "4229",
+      "4230",
+      "4231",
+      "4232",
+      "4233",
+      "4234",
+      "4235",
+      "4236",
+      "4237",
       "471",
       "474",
       "492",
@@ -4785,6 +4805,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-30T13:24:31.824Z"
+    "freshestAt": "2026-12-30T13:54:24.311Z"
   }
 }
