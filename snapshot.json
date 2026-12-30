@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T04:24:44+08:00",
+  "generatedAt": "2026-12-31T04:55:07+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-30T20:24:25.487Z"
+      "exportedAt": "2026-12-30T20:54:30.035Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T04:24:28.147+08:00"
+      "exportedAt": "2026-12-31T04:54:32.092+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-30T20:24:25.487Z",
+    "updatedAt": "2026-12-30T20:54:30.035Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -633,7 +633,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T04:24:28.147+08:00",
+    "updatedAt": "2026-12-31T04:54:32.092+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -4835,6 +4835,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-30T20:24:25.487Z"
+    "freshestAt": "2026-12-30T20:54:30.035Z"
   }
 }
