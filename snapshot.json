@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T03:24:56+08:00",
+  "generatedAt": "2026-12-31T03:54:53+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-30T19:24:33.743Z"
+      "exportedAt": "2026-12-30T19:54:27.813Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T03:24:51.472+08:00"
+      "exportedAt": "2026-12-31T03:54:29.825+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 6,
+    "total": 6,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-30T19:24:33.743Z",
+    "updatedAt": "2026-12-30T19:54:27.813Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 262,
       "scored": 24,
       "purchasable": 4,
-      "pending": 361
+      "pending": 362
     },
     "allIds": [
       "api-108-186-180-92",
@@ -633,7 +633,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T03:24:51.472+08:00",
+    "updatedAt": "2026-12-31T03:54:29.825+08:00",
     "top": [
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -642,6 +642,14 @@
         "claimUrl": null,
         "provider": "阿里魔搭 ModelScope / AMD",
         "stableId": "modelscope-amd-mi300x-100h"
+      },
+      {
+        "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
+        "score": 90,
+        "endsAt": "2027-01-31 23:59",
+        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "provider": "七牛云",
+        "stableId": "qiniu-conatus-free-daily-100m"
       },
       {
         "title": "阿里云双十二：新用户超7000万免费Token + 176款产品免费试用",
@@ -666,24 +674,16 @@
         "claimUrl": "https://devsky.cloud/pricing",
         "provider": "Devsky",
         "stableId": "3839"
-      },
-      {
-        "title": "微信小程序云开发成长计划第二期：10 亿 Token + 10 万张 AI 生图",
-        "score": 87,
-        "endsAt": "2026-12-31 23:59",
-        "claimUrl": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
-        "provider": "微信 / 腾讯云开发 CloudBase",
-        "stableId": "cloudbase-wechat-growth-plan-20261206"
       }
     ],
     "totals": {
-      "offers": 4139,
-      "active": 936,
+      "offers": 4145,
+      "active": 935,
       "verified": 51,
-      "unverified": 2267,
+      "unverified": 2273,
       "expired": 541,
       "queue": 553,
-      "expiredExcluded": 153
+      "expiredExcluded": 151
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -2138,6 +2138,7 @@
       "codegeex-dai-ma-sheng-cheng-mei-ri-50-ci-50-ci",
       "codegpt-mian-fei-dang-vs-code-jetbrains-bian-codegpt-dang-10-ci",
       "coderabbit-individual-50-carrot-monthly",
+      "coderabbit-individual-50usd-monthly-20261230",
       "coderabbit-kai-yuan-ban-gong-kai-cang-ku-coderabbit-kai-yuan-ban",
       "coderouter-tokenwatt-qwen-free-20270105",
       "codex-for-open-source-6mo-pro",
@@ -2914,6 +2915,7 @@
       "hive-early-access-free-20261220",
       "hive-starter-20usd-20261230",
       "hive-starter-credits-20-usd-20261230",
+      "hive-starter-credits-20usd-20261230",
       "hoonify-10usd-glm53",
       "hoonify-signup-10-usd-glm53-2026-12",
       "hoonify-signup-10usd",
@@ -3070,6 +3072,7 @@
       "ios-checkfolio-lifetime-free-20261227",
       "ios-chord-free-20261213",
       "ios-cn-5apps-free-20261215",
+      "ios-cn-free-20261230-bundle",
       "ios-cogitus-unlock-all-free-20261220",
       "ios-consoles-free-20261219",
       "ios-cube-path-out-remove-ads-free-20261219",
@@ -3739,6 +3742,7 @@
       "opusclip-mian-fei-ban-mei-yue-60-ji-opusclip-ban-60-ji-fen",
       "oracle-always-free",
       "orcarouter-glm-5-4-economy-20261209",
+      "orion-personal-ai-lifetime-code-dec31",
       "oss-club-instabox-500-2026",
       "oss-club-instabox-500-monthly",
       "oss-club-instabox-500usd-monthly",
@@ -3926,6 +3930,7 @@
       "regolo-ai-30-tian-mian-fei-shi-yong-regolo-ai-30-tian-100-wan",
       "relayrouter-2026-12-28",
       "relayrouter-linuxdo-new-user-credits-2026-12-17",
+      "relayrouter-linuxdo-newuser-0.5usd-20261230",
       "relayrouter-new-user-050-20261210",
       "relayrouter-newuser-50cny-20261217",
       "relayrouter-newuser-credit-20261209",
@@ -4308,6 +4313,7 @@
       "tencent-tokenhub-newuser-1m-20261206",
       "tencent-tokenhub-newuser-1m-20261231",
       "tencent-tokenhub-newuser-1m-per-model-20261231",
+      "tencent-tokenhub-newuser-1m-per-model-dec31",
       "tencent-tokenhub-newuser-2026-12-31",
       "tencent-tokenhub-newuser-20261231",
       "tencent-tokenhub-newuser-2m-2026",
@@ -4829,6 +4835,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-30T19:24:33.743Z"
+    "freshestAt": "2026-12-30T19:54:27.813Z"
   }
 }
