@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-30T11:24:49+08:00",
+  "generatedAt": "2026-12-30T11:54:57+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-30T03:24:33.883Z"
+      "exportedAt": "2026-12-30T03:54:31.245Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-30T11:24:45.911+08:00"
+      "exportedAt": "2026-12-30T11:54:33.066+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 2,
+    "free": 15,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-30T03:24:33.883Z",
+    "updatedAt": "2026-12-30T03:54:31.245Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -358,8 +358,8 @@
       }
     ],
     "totals": {
-      "events": 254,
-      "confirmed": 96,
+      "events": 256,
+      "confirmed": 97,
       "pending": null,
       "products": null
     },
@@ -526,6 +526,8 @@
       "258",
       "259",
       "260",
+      "261",
+      "262",
       "28",
       "29",
       "36",
@@ -622,7 +624,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-30T11:24:45.911+08:00",
+    "updatedAt": "2026-12-30T11:54:33.066+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -666,12 +668,12 @@
       }
     ],
     "totals": {
-      "offers": 4048,
+      "offers": 4062,
       "active": 1068,
       "verified": 51,
-      "unverified": 2209,
+      "unverified": 2223,
       "expired": 536,
-      "queue": 549,
+      "queue": 553,
       "expiredExcluded": 0
     },
     "allIds": [
@@ -1483,7 +1485,6 @@
       "4073",
       "4074",
       "4116",
-      "4117",
       "4118",
       "4119",
       "4120",
@@ -1513,6 +1514,10 @@
       "4167",
       "4168",
       "4169",
+      "4170",
+      "4171",
+      "4172",
+      "4173",
       "471",
       "474",
       "492",
@@ -2190,6 +2195,7 @@
       "devsky-free-vps-4c8g-20261227",
       "devsky-free-vps-4c8g-20261228",
       "devsky-free-vps-4c8g-20261229",
+      "devsky-free-vps-4c8g-paris",
       "devsky-free-vps-4c8g-paris-2026-12",
       "devsky-free-vps-4c8g-paris-20261227",
       "devsky-vps-2026-12-28",
@@ -2342,12 +2348,14 @@
       "epic-strange-antiquities-free-20261209",
       "epic-strange-antiquities-free-20261211",
       "epic-survivalists-20261230",
+      "epic-survivalists-free-20261230",
       "epic-the-survivalists-20261230",
       "epic-together-after-dark-20270102",
       "epic-together-after-dark-free-20270102",
       "epic-unbeatable-free-20261227",
       "epochal-education-credits",
       "epochal-education-student-100-researcher-1000-20261228",
+      "epochal-monthly-10usd-search-api",
       "epochal-open-source-1000-credits",
       "epochal-open-source-maintainer-1000-20261228",
       "epochal-oss-1000-20261228",
@@ -2830,6 +2838,7 @@
       "hibido-pro-ios-free-20261209",
       "hidencloud-free-server-202612",
       "higgsfield-signup-10-credits-20261221",
+      "hive-20usd-credits-login",
       "hive-20usd-starter-credits",
       "hive-early-access-free-20261220",
       "hoonify-10usd-glm53",
@@ -2935,6 +2944,7 @@
       "inferaft-daily-10m-20270108",
       "inferaft-daily-10m-deepseek-20270108",
       "inferaft-daily-10m-deepseek-to-2027-01-08",
+      "inferaft-daily-10m-tokens",
       "inferaft-deepseek-10m-daily-20270108",
       "inferbase-free-20261216",
       "inferbase-mian-fei-dang-mei-tian-100-ci-inferbase-dang-100-ci",
@@ -3112,6 +3122,7 @@
       "ios-pixsafe-iap-free-20261215",
       "ios-poca-pro-lifetime-free-20261209",
       "ios-pocketshot-lifetime",
+      "ios-pretiosa-free-20261229",
       "ios-price-quote-free-20261219",
       "ios-printone-lifetime-iap-free-202612",
       "ios-pulsedrive-free-20261209",
@@ -3448,6 +3459,7 @@
       "mistral-vibe-education-free-student-20261213",
       "mixedbread-mian-fei-dang-yi-ci-xing-5-mixedbread-dang-5-mei-yuan",
       "mixlayer-free-tier-20261205",
+      "mixroute-new-5usd-credits",
       "mlh-cursor-pro-1m-20261208",
       "mlh-grok-1mo-free-20261207",
       "mlh-open-source-week-x-premium",
@@ -3564,6 +3576,7 @@
       "nodaroo-free-vps-restock-20261206",
       "nodaroo-vps-bu-huo-bu-ding-shi-fang-12-yue",
       "nodaroo-xin-zeng-vps-rong-qi-amd-9950x-2027-nian",
+      "nodeseek-newyear-draw-20261231",
       "nodeseek-newyear-lottery-20261231",
       "northflank-sandbox-20-monthly-20261227",
       "northflank-sandbox-20usd-20261227",
@@ -3709,6 +3722,7 @@
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
       "playground-mian-fei-dang-mei-3-xiao-shi-playground-dang-3-xiao",
       "plivo-10-free-credits-no-card-20261213",
+      "plivo-10usd-voice-credits",
       "pntr-free-subdomain-20261222",
       "poca-pro-lifetime-ios-20261209",
       "poca-pro-lifetime-ios-free-20261209",
@@ -3957,6 +3971,7 @@
       "scnet-maas-10m-20261231",
       "scnet-maas-10m-glm53-flash-20261207",
       "scnet-maas-new-user-10m-tokens-2026",
+      "scnet-new-10m-tokens-20261231",
       "scnet-new-user-100m-token-20261231",
       "scnet-newcomer-10m-dec31",
       "scnet-newcomer-gpu-200-card-hours-20261210",
@@ -4644,6 +4659,7 @@
       "zai-glm-coding-plan-trial-round3-20261215",
       "zai-glm-trial-card-round3",
       "zapier-dec-pro-trial-14d",
+      "zapier-dec-pro-trial-14d-2026",
       "zapier-dec-pro-trial-14d-20261231",
       "zapier-dec2026-free-pro-trial",
       "zapier-dec2026-pro-trial",
@@ -4727,6 +4743,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-30T03:24:33.883Z"
+    "freshestAt": "2026-12-30T03:54:31.245Z"
   }
 }
