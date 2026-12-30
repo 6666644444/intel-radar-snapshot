@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-30T15:24:40+08:00",
+  "generatedAt": "2026-12-30T15:55:23+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-30T07:24:27.923Z"
+      "exportedAt": "2026-12-30T07:54:28.625Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-30T15:24:37.731+08:00"
+      "exportedAt": "2026-12-30T15:54:30.908+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 13,
+    "total": 14,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-30T07:24:27.923Z",
+    "updatedAt": "2026-12-30T07:54:28.625Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -335,8 +335,16 @@
   },
   "reset": {
     "title": "Reset Radar",
-    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "updatedAt": "2026-12-30T02:00:00.000Z",
     "latest": [
+      {
+        "id": "264",
+        "title": "多源称Codex负责人表示北京时间12月30日10:00的假日额度重置为最后一次，后续触顶需使用已保存的banked重置",
+        "grade": "A",
+        "occurredAt": "2026-12-30T02:00:00.000Z",
+        "product": "ChatGPT/Codex",
+        "sourceUrl": "https://ochtendkrant.be/en/2026-12-30/tech-agents-codex-laatste-reset"
+      },
       {
         "id": "236",
         "title": "多源称Codex圣诞第二波全量额度重置预计北京时间12月27日08:00进行",
@@ -352,19 +360,11 @@
         "occurredAt": "2026-12-24T00:24:00.000Z",
         "product": "Codex",
         "sourceUrl": "https://resetnow.ai/en/events/2026-12-24-codex-holiday-reset-teaser/"
-      },
-      {
-        "id": "229",
-        "title": "多个追踪页称Codex于12月19日进行全球额度重置，另一追踪页记为12月20日",
-        "grade": "B",
-        "occurredAt": "2026-12-18T16:00:00.000Z",
-        "product": "Codex",
-        "sourceUrl": "https://codexreset.today/"
       }
     ],
     "totals": {
-      "events": 257,
-      "confirmed": 97,
+      "events": 258,
+      "confirmed": 98,
       "pending": null,
       "products": null
     },
@@ -534,6 +534,7 @@
       "261",
       "262",
       "263",
+      "264",
       "28",
       "29",
       "36",
@@ -630,7 +631,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-30T15:24:37.731+08:00",
+    "updatedAt": "2026-12-30T15:54:30.908+08:00",
     "top": [
       {
         "title": "七牛 Conatus 实名每日免费1亿Token至12月31日",
@@ -674,10 +675,10 @@
       }
     ],
     "totals": {
-      "offers": 4070,
-      "active": 1072,
+      "offers": 4083,
+      "active": 1077,
       "verified": 51,
-      "unverified": 2228,
+      "unverified": 2237,
       "expired": 536,
       "queue": 553,
       "expiredExcluded": 0
@@ -1578,6 +1579,7 @@
       "aceframe-feedback-30d-pro-free",
       "acestes-cloud-free-trial-giveaway-20261216",
       "across-obelisk-free-weekend-20261205",
+      "adaption-newuser-1000-credits-20261229",
       "adc-capcut-30000-2026",
       "adc-capcut-30000-20270220",
       "adc-capcut-30000-credits-2027",
@@ -2000,6 +2002,7 @@
       "china-mobile-lingxi-huoguo-20261215",
       "china-mobile-moma-25m-20261231",
       "china-mobile-moma-25m-tokens-2026-12-31",
+      "china-mobile-moma-25m-tokens-20261231",
       "china-telecom-aistore-1212-round3-20261225",
       "china-telecom-yearend-credit-20261211",
       "china-telecom-yearend-phone-credit-20261206",
@@ -2149,6 +2152,7 @@
       "databricks-trial-400",
       "databricks-trial-400-free-edition",
       "databricks-trial-400usd-20261229",
+      "databricks-trial-up-to-400-usd-free-edition",
       "datalab-wen-dang-jie-xi-yu-ocr-api-xin-tuan-dui-yi-ci-xing-gong",
       "daytona-100-20261226",
       "daytona-sha-xiang-ai-agent-dai-ma-sha-daytona-sha-xiang",
@@ -2851,6 +2855,7 @@
       "hive-20usd-starter-credits",
       "hive-early-access-free-20261220",
       "hive-starter-20usd-20261230",
+      "hive-starter-credits-20-usd-20261230",
       "hoonify-10usd-glm53",
       "hoonify-signup-10-usd-glm53-2026-12",
       "hoonify-signup-10usd",
@@ -2888,6 +2893,7 @@
       "huawei-codearts-daily-50-register-300-20261231",
       "huawei-codearts-daily-checkin-20261231",
       "huawei-codearts-new-user-300-points-20261231",
+      "huawei-codearts-newuser-300-student-4000-20261231",
       "huawei-codearts-signin-50",
       "huawei-codearts-skill-contest",
       "huawei-dev-space-180h",
@@ -2953,6 +2959,7 @@
       "inferaft-5m-tokens-day-20261219",
       "inferaft-daily-10m-20270108",
       "inferaft-daily-10m-deepseek-20270108",
+      "inferaft-daily-10m-deepseek-flash-20270108",
       "inferaft-daily-10m-deepseek-to-2027-01-08",
       "inferaft-daily-10m-tokens",
       "inferaft-deepseek-10m-daily-20270108",
@@ -3158,6 +3165,7 @@
       "ios-shier-shiyan-free-20261222",
       "ios-shinphony-pro-iap-free-20261225",
       "ios-shinphony-pro-inapp-free-20261224",
+      "ios-shiny-pro-lifetime-free-20261230",
       "ios-simplchores-free-20261212",
       "ios-simplify-square-root-free-20261219",
       "ios-situationmonitor-analyst-free-20261221",
@@ -3723,6 +3731,7 @@
       "pirouter-gpt-free-2026-12-16",
       "pirouter-gpt-free-20261216",
       "pirouter-gpt62-astra-free-20261215",
+      "pirouter-newyear-gpt62-sol-free-20261231",
       "pitch-mian-fei-dang-ai-yan-shi-wen-pitch-dang",
       "pitchnet-1-0-free-open-source-20261210",
       "pixai-credits-codes-20261221",
@@ -3989,6 +3998,7 @@
       "scnet-newcomer-gpu-200-card-hours-20261210",
       "scnet-newuser-10m-20261231",
       "scnet-newuser-10m-token-20261231",
+      "scnet-newuser-10m-tokens-20261231",
       "scoreboard-live-unlock-free-20261217",
       "screen-slinger-pro-free-2026-12",
       "segmind-pixi-daily-free-thinking-20261216",
@@ -4239,6 +4249,7 @@
       "tencent-tokenhub-newuser",
       "tencent-tokenhub-newuser-1m-20261206",
       "tencent-tokenhub-newuser-1m-20261231",
+      "tencent-tokenhub-newuser-1m-per-model-20261231",
       "tencent-tokenhub-newuser-2026-12-31",
       "tencent-tokenhub-newuser-20261231",
       "tencent-tokenhub-newuser-2m-2026",
@@ -4441,6 +4452,7 @@
       "videoproc-christmas-advent-2026-20261206",
       "videoproc-christmas-advent-27-software-20261205",
       "videoproc-christmas-advent-giveaway-2026",
+      "videoproc-christmas-advent-lifetime-202612",
       "videoproc-christmas-calendar-2026",
       "videoproc-christmas-giveaway-2026",
       "videoproc-christmas-giveaway-20261213",
@@ -4499,6 +4511,7 @@
       "wechat-miniprogram-growth-1b-20261231",
       "wechat-miniprogram-growth-1b-token-2026",
       "wechat-miniprogram-growth-1b-token-20261231",
+      "wechat-miniprogram-growth-1b-tokens-phase2-3",
       "wechat-miniprogram-growth-ai-pack-20261213",
       "wechat-miniprogram-growth-phase2-20261231",
       "wechat-miniprogram-growth-plan-2",
@@ -4543,6 +4556,7 @@
       "wisecleaner-magic-recovery-key-20261207",
       "wisecleaner-magic-recovery-key-20261209",
       "wisecleaner-moviejack-2026-12-13",
+      "wisecleaner-picture-doctor-20261228-30",
       "wisecleaner-videoproc-20261221",
       "wisecleaner-videoproc-ai-20261219",
       "wisecleaner-videoproc-ai-20261221",
@@ -4757,6 +4771,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-30T07:24:27.923Z"
+    "freshestAt": "2026-12-30T07:54:28.625Z"
   }
 }
