@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T07:24:55+08:00",
+  "generatedAt": "2026-12-31T07:55:26+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-30T23:24:28.191Z"
+      "exportedAt": "2026-12-30T23:54:40.263Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-30T23:24:28.427Z"
+      "exportedAt": "2026-12-30T23:54:40.422Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T07:24:30.855+08:00"
+      "exportedAt": "2026-12-31T07:54:41.607+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-30T23:24:28.191Z",
+    "updatedAt": "2026-12-30T23:54:40.263Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -633,8 +633,16 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T07:24:30.855+08:00",
+    "updatedAt": "2026-12-31T07:54:41.607+08:00",
     "top": [
+      {
+        "title": "微信小程序成长计划三期：10亿文本Token+10万生图+14亿视频Token（1月1日开）",
+        "score": 92,
+        "endsAt": "2027-06-30",
+        "claimUrl": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
+        "provider": "腾讯云开发 CloudBase / 微信",
+        "stableId": "wechat-miniprogram-growth-phase3-2027"
+      },
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
         "score": 90,
@@ -642,6 +650,14 @@
         "claimUrl": null,
         "provider": "阿里魔搭 ModelScope / AMD",
         "stableId": "modelscope-amd-mi300x-100h"
+      },
+      {
+        "title": "七牛云Conatus实名每日1亿Token延期至2027年1月31日",
+        "score": 90,
+        "endsAt": "2027-01-31",
+        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "provider": "七牛云",
+        "stableId": "qiniu-conatus-free-100m-daily"
       },
       {
         "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
@@ -658,32 +674,16 @@
         "claimUrl": "https://free.aliyun.com/product/ai",
         "provider": "阿里云",
         "stableId": "aliyun-double12-free-tokens-20261230"
-      },
-      {
-        "title": "Fish Audio S3 Pro 免费版 s3-pro-free：旗舰 TTS 模型 $0 调用至 12 月 31 日",
-        "score": 88,
-        "endsAt": "2026-12-31T23:59:59+08:00",
-        "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
-        "provider": "Fish Audio",
-        "stableId": "fish-audio-s3-pro-free-20261231"
-      },
-      {
-        "title": "七牛云 Conatus Free 每日1亿 Token（官方延期至2027-01-31）",
-        "score": 88,
-        "endsAt": "2027-01-31 23:59",
-        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
-        "provider": "七牛云",
-        "stableId": "4267"
       }
     ],
     "totals": {
-      "offers": 4163,
-      "active": 937,
+      "offers": 4177,
+      "active": 941,
       "verified": 51,
-      "unverified": 2287,
+      "unverified": 2293,
       "expired": 541,
       "queue": 553,
-      "expiredExcluded": 153
+      "expiredExcluded": 156
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -1552,7 +1552,6 @@
       "4227",
       "4228",
       "4229",
-      "4230",
       "4231",
       "4232",
       "4233",
@@ -1655,6 +1654,7 @@
       "aceframe-feedback-30d-pro-free",
       "acestes-cloud-free-trial-giveaway-20261216",
       "across-obelisk-free-weekend-20261205",
+      "adaption-labs-1000-credits",
       "adaption-newuser-1000-credits-20261229",
       "adc-capcut-30000-2026",
       "adc-capcut-30000-20270220",
@@ -2040,6 +2040,7 @@
       "chatglm-year-end-20261229",
       "chatglm-year-end-lottery-2026-12-29",
       "chatglm-year-end-lottery-20261229",
+      "chatglm-year-end-lottery-25000",
       "chatgpt-2026-08-06-guan-fang-gong-gao-dang-gpt",
       "chatgpt-business-5500",
       "chatgpt-business-fast-free-20261231",
@@ -2077,6 +2078,7 @@
       "china-mobile-lingxi-coupon-20261217",
       "china-mobile-lingxi-huoguo-20261215",
       "china-mobile-moma-25m-20261231",
+      "china-mobile-moma-25m-tokens",
       "china-mobile-moma-25m-tokens-2026-12-31",
       "china-mobile-moma-25m-tokens-20261231",
       "china-telecom-aistore-1212-round3-20261225",
@@ -2156,6 +2158,7 @@
       "codegeex-dai-ma-sheng-cheng-mei-ri-50-ci-50-ci",
       "codegpt-mian-fei-dang-vs-code-jetbrains-bian-codegpt-dang-10-ci",
       "coderabbit-individual-50-carrot-monthly",
+      "coderabbit-individual-50-monthly",
       "coderabbit-individual-50usd-monthly-20261230",
       "coderabbit-kai-yuan-ban-gong-kai-cang-ku-coderabbit-kai-yuan-ban",
       "coderouter-tokenwatt-qwen-free-20270105",
@@ -2376,6 +2379,7 @@
       "epic-alien-isolation-dec29",
       "epic-alien-isolation-free-2026-12-29",
       "epic-alien-isolation-free-20261230",
+      "epic-another-crabs-treasure-20261231",
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
       "epic-dark-meadow-mobile-20261224",
@@ -2932,6 +2936,7 @@
       "hive-20usd-starter-credits",
       "hive-early-access-free-20261220",
       "hive-starter-20usd-20261230",
+      "hive-starter-credits-20",
       "hive-starter-credits-20-usd-20261230",
       "hive-starter-credits-20usd-20261230",
       "hoonify-10usd-glm53",
@@ -2994,6 +2999,7 @@
       "hygraph-hobby-free-500k-api",
       "hyperbolic-tui-li-ping-tai-shou-ji-yan-hyperbolic-tui-li-ping",
       "hyperbrowser-mian-fei-zhang-hao-ai-agent-yun-hyperbrowser-zhang",
+      "hyperset-december-build-pass",
       "hyperset-december-build-pass-2026",
       "hyperset-december-build-pass-20261228",
       "hyperset-december-build-pass-2027-01-03",
@@ -3760,6 +3766,7 @@
       "opusclip-mian-fei-ban-mei-yue-60-ji-opusclip-ban-60-ji-fen",
       "oracle-always-free",
       "orcarouter-glm-5-4-economy-20261209",
+      "orion-personal-ai-lifetime-code",
       "orion-personal-ai-lifetime-code-dec31",
       "oss-club-instabox-500-2026",
       "oss-club-instabox-500-monthly",
@@ -3807,6 +3814,7 @@
       "pika-dang-ke-yong-pika-2-5-mo-xing",
       "pika-paid-models-free-until-20261220",
       "pinecone-embedding-double",
+      "pinecone-starter-embedding-double",
       "pinecone-starter-mian-fei-dang-xiang-liang-shu-pinecone-starter",
       "pirouter-gpt-free-2026-12-16",
       "pirouter-gpt-free-20261216",
@@ -3881,6 +3889,7 @@
       "qiniu-conatus-daily-100m-tokens-2026-12-31",
       "qiniu-conatus-daily100m-20261205",
       "qiniu-conatus-free-100m-20261231",
+      "qiniu-conatus-free-100m-daily",
       "qiniu-conatus-free-100m-daily-2026",
       "qiniu-conatus-free-100m-daily-20261231",
       "qiniu-conatus-free-20261231",
@@ -4044,6 +4053,7 @@
       "sandbase-100-free-data-calls-daily-2026-12",
       "sandscale-100-vcpu-hours",
       "sandscale-holiday-3x-hours-20270103",
+      "sap-joule-studio-free-cert",
       "sarvam-ai-api-zhu-ce-song-100-lu-sarvam-ai-api-100-lu-bi-e-du-1",
       "scaledown-5-models-dec-free",
       "scaledown-5-models-dec-free-2026-12",
@@ -4136,6 +4146,7 @@
       "silver-palace-launch-code-20261221",
       "simafri-free-vps-2026-12-10",
       "simafri-free-vps-20261210",
+      "simple-zazen-timer-ios-free",
       "slidesai-mian-fei-ban-mei-yue-200-ai-slidesai-ban",
       "slimverb-2-free-code-slim2free-20261210",
       "slowedlab-free-20261205",
@@ -4322,6 +4333,7 @@
       "tencent-tokenhub-1m-per-model-20261231",
       "tencent-tokenhub-2026-12-31",
       "tencent-tokenhub-dec31",
+      "tencent-tokenhub-new-user-1m-per-model",
       "tencent-tokenhub-new-user-1m-per-model-2026",
       "tencent-tokenhub-new-user-1m-per-model-2026-12-31",
       "tencent-tokenhub-new-user-20261231",
@@ -4596,6 +4608,7 @@
       "wechat-miniprogram-growth-1b-tokens-phase2-3",
       "wechat-miniprogram-growth-ai-pack-20261213",
       "wechat-miniprogram-growth-phase2-20261231",
+      "wechat-miniprogram-growth-phase3-2027",
       "wechat-miniprogram-growth-plan-2",
       "weeny-cloud-free-hosting-waitlist-20261221",
       "wei-ruan-copilot-dang-15-ge-boosts-yong-yu-sheng-cheng-24-xiao",
@@ -4779,6 +4792,7 @@
       "zapier-december-pro-trial-14d-20261231",
       "zapier-december-professional-trial-14d-2026",
       "zapier-mcp-free",
+      "zapier-mcp-zero-tasks",
       "zapier-pro-14d-2026-12",
       "zapier-pro-14d-20261231",
       "zapier-pro-20261231",
@@ -4853,6 +4867,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-30T23:24:28.191Z"
+    "freshestAt": "2026-12-30T23:54:40.263Z"
   }
 }
