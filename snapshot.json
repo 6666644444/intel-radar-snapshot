@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T23:25:05+08:00",
+  "generatedAt": "2026-12-31T23:54:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T15:24:24.700Z"
+      "exportedAt": "2026-12-31T15:54:26.121Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T15:24:33.130Z"
+      "exportedAt": "2026-12-31T15:54:26.403Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T23:24:35.524+08:00"
+      "exportedAt": "2026-12-31T23:54:28.309+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 10,
+    "total": 10,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T15:24:24.700Z",
+    "updatedAt": "2026-12-31T15:54:26.121Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 265,
       "scored": 24,
       "purchasable": 4,
-      "pending": 366
+      "pending": 367
     },
     "allIds": [
       "api-108-186-180-92",
@@ -640,7 +640,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T23:24:35.524+08:00",
+    "updatedAt": "2026-12-31T23:54:28.309+08:00",
     "top": [
       {
         "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
@@ -649,14 +649,6 @@
         "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
         "provider": "七牛云",
         "stableId": "qiniu-conatus-free-100m-daily"
-      },
-      {
-        "title": "微信小程序成长计划三期：10亿文本Token+10万生图+14亿视频Token（1月1日开）",
-        "score": 92,
-        "endsAt": "2027-06-30",
-        "claimUrl": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
-        "provider": "腾讯云开发 CloudBase / 微信",
-        "stableId": "wechat-miniprogram-growth-phase3-2027"
       },
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -681,14 +673,22 @@
         "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
         "provider": "Fish Audio",
         "stableId": "fish-audio-s3-pro-free-20261231"
+      },
+      {
+        "title": "七牛云 Conatus Free 每日1亿 Token（官方延期至2027-01-31）",
+        "score": 88,
+        "endsAt": "2027-01-31 23:59",
+        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "provider": "七牛云",
+        "stableId": "4267"
       }
     ],
     "totals": {
-      "offers": 4226,
-      "active": 955,
+      "offers": 4236,
+      "active": 962,
       "verified": 50,
-      "unverified": 2321,
-      "expired": 752,
+      "unverified": 2325,
+      "expired": 751,
       "queue": 557,
       "expiredExcluded": 1
     },
@@ -1877,6 +1877,7 @@
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
       "aomei-xmas-21-software-20261214",
       "apart-adaption-500-credits-20261207",
+      "apevon-science-3000-credits-xbfems",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
       "apimoor-1212-reply-30-trial-vps-draw-2026",
       "apimoor-30-20261221",
@@ -2020,6 +2021,7 @@
       "berget-ai-rui-dian-tuo-guan-tui-li-serverless-inference-de",
       "berliner-philharmoniker-dch7joy-20261226",
       "bero-host-advent-calendar-20261206",
+      "beststill-ios-lifetime-free-20270102",
       "bf16-free-api-20261222",
       "bigmodel-glm-flash-free",
       "bilibili-index-translate",
@@ -2427,6 +2429,7 @@
       "epic-alien-isolation-free-2026-12-29",
       "epic-alien-isolation-free-20261230",
       "epic-another-crabs-treasure-20261231",
+      "epic-another-crabs-treasure-free-20261231",
       "epic-bunnyhop-free-20261231",
       "epic-bunnyhop-free-20270101",
       "epic-dark-meadow-mobile-20261224",
@@ -3499,6 +3502,7 @@
       "linuxdo-hk-server-lottery-2026-12-24",
       "linuxdo-hk-server-lottery-20261224",
       "linuxdo-hk-server-lottery-3413879",
+      "linuxdo-public-image25-invite-20261231",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
@@ -3524,6 +3528,7 @@
       "lovable-mobile-20-credits-dec2026",
       "lovable-mobile-20credits-20261231",
       "lovable-mobile-app-20-credits-20261231",
+      "lovable-mobile-app-20-credits-dec",
       "lovable-mobile-app-20-credits-dec2026",
       "lovable-mobile-app-20-free-credits-20261231",
       "lovable-mobile-first-20-credits-dec2026",
@@ -3541,6 +3546,7 @@
       "macrorit-data-wiper-pro-892-free-key-20261209",
       "magic-ntfs-mac-basic-lifetime-20261216",
       "magicshot-free-ai-tools-20261209",
+      "magius-image-100-codes-lottery-20261231",
       "manus-1000-300",
       "manus-free-plan-300-daily-20261206",
       "manus-guest-pass-20261230",
@@ -3915,6 +3921,7 @@
       "public-ai-inference-utility-xin-zhang-hao-2-mei-ge-xin-zhang",
       "pulsedrive-ios-free-20261209",
       "pulsedrive-ios-free-20261210",
+      "pureframe-ios-free-20261231",
       "pureide-beta-60-credits-20261209",
       "puter-js-mian-fei-diao-yong-gpt-claude-puter-js-gpt",
       "pwr-450-credits-20261212",
@@ -3946,6 +3953,7 @@
       "qiniu-conatus-free-20261231",
       "qiniu-conatus-free-daily-100m",
       "qiniu-conatus-free-daily-100m-20261231",
+      "qiniu-conatus-free-extended-20270131",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
       "qoder-bot-1000-2026-12-17",
@@ -4137,6 +4145,7 @@
       "scnet-maas-new-user-10m-tokens-2026",
       "scnet-new-10m-tokens-20261231",
       "scnet-new-user-100m-token-20261231",
+      "scnet-new-user-tokens-20261231",
       "scnet-newcomer-10m-dec31",
       "scnet-newcomer-gpu-200-card-hours-20261210",
       "scnet-newuser-10m-20261231",
@@ -4874,6 +4883,7 @@
       "zcode-glm54-christmas-100m-20261227",
       "zcode-newuser-5d-20261209",
       "zcode-newuser-5day",
+      "zcode-newyear-100m-glm54-20261231",
       "zcode-nightly-300m-glm53flash-20261216",
       "zcode-start-plan-5day-20261205",
       "zcode-weekend-100m",
@@ -4923,6 +4933,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T15:24:24.700Z"
+    "freshestAt": "2026-12-31T15:54:26.121Z"
   }
 }
