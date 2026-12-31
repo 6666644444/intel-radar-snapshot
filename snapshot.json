@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T09:24:56+08:00",
+  "generatedAt": "2026-12-31T09:54:58+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T01:24:30.064Z"
+      "exportedAt": "2026-12-31T01:54:27.064Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T01:24:29.441Z"
+      "exportedAt": "2026-12-31T01:54:27.581Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T09:24:30.898+08:00"
+      "exportedAt": "2026-12-31T09:54:28.980+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 16,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T01:24:30.064Z",
+    "updatedAt": "2026-12-31T01:54:27.064Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -365,7 +365,7 @@
       }
     ],
     "totals": {
-      "events": 259,
+      "events": 260,
       "confirmed": 98,
       "pending": 14,
       "products": 20
@@ -538,6 +538,7 @@
       "263",
       "264",
       "265",
+      "266",
       "28",
       "29",
       "36",
@@ -634,7 +635,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T09:24:30.898+08:00",
+    "updatedAt": "2026-12-31T09:54:28.980+08:00",
     "top": [
       {
         "title": "微信小程序成长计划三期：10亿文本Token+10万生图+14亿视频Token（1月1日开）",
@@ -678,10 +679,10 @@
       }
     ],
     "totals": {
-      "offers": 4177,
+      "offers": 4193,
       "active": 939,
       "verified": 50,
-      "unverified": 2293,
+      "unverified": 2307,
       "expired": 749,
       "queue": 553,
       "expiredExcluded": 0
@@ -1601,6 +1602,22 @@
       "4282",
       "4283",
       "4284",
+      "4299",
+      "4300",
+      "4301",
+      "4302",
+      "4303",
+      "4304",
+      "4305",
+      "4306",
+      "4307",
+      "4308",
+      "4309",
+      "4310",
+      "4311",
+      "4312",
+      "4313",
+      "4314",
       "471",
       "474",
       "492",
@@ -4868,6 +4885,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T01:24:30.064Z"
+    "freshestAt": "2026-12-31T01:54:27.064Z"
   }
 }
