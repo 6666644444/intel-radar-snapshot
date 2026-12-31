@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T11:24:47+08:00",
+  "generatedAt": "2026-12-31T11:55:03+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T03:24:24.394Z"
+      "exportedAt": "2026-12-31T03:54:26.854Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T03:24:25.122Z"
+      "exportedAt": "2026-12-31T03:54:27.039Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T11:24:26.908+08:00"
+      "exportedAt": "2026-12-31T11:54:29.065+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
+    "api": 1,
     "reset": 0,
-    "free": 4,
-    "total": 4,
+    "free": 10,
+    "total": 11,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T03:24:24.394Z",
+    "updatedAt": "2026-12-31T03:54:26.854Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,10 +64,10 @@
       }
     ],
     "totals": {
-      "platforms": 263,
+      "platforms": 264,
       "scored": 24,
       "purchasable": 4,
-      "pending": 364
+      "pending": 365
     },
     "allIds": [
       "api-108-186-180-92",
@@ -150,6 +150,7 @@
       "api-gettoken",
       "api-gguuai",
       "api-giao",
+      "api-goodapi-click",
       "api-gpteam",
       "api-h-api",
       "api-hao-ai",
@@ -636,8 +637,16 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T11:24:26.908+08:00",
+    "updatedAt": "2026-12-31T11:54:29.065+08:00",
     "top": [
+      {
+        "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
+        "score": 92,
+        "endsAt": "2027-01-31 23:59",
+        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "provider": "七牛云",
+        "stableId": "qiniu-conatus-free-100m-daily"
+      },
       {
         "title": "微信小程序成长计划三期：10亿文本Token+10万生图+14亿视频Token（1月1日开）",
         "score": 92,
@@ -653,14 +662,6 @@
         "claimUrl": null,
         "provider": "阿里魔搭 ModelScope / AMD",
         "stableId": "modelscope-amd-mi300x-100h"
-      },
-      {
-        "title": "七牛云Conatus实名每日1亿Token延期至2027年1月31日",
-        "score": 90,
-        "endsAt": "2027-01-31",
-        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
-        "provider": "七牛云",
-        "stableId": "qiniu-conatus-free-100m-daily"
       },
       {
         "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
@@ -680,13 +681,13 @@
       }
     ],
     "totals": {
-      "offers": 4197,
-      "active": 939,
+      "offers": 4207,
+      "active": 950,
       "verified": 50,
-      "unverified": 2311,
+      "unverified": 2309,
       "expired": 749,
       "queue": 557,
-      "expiredExcluded": 0
+      "expiredExcluded": 3
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -2011,6 +2012,7 @@
       "blink-mercurial-tones-free-20261225",
       "blink-mian-fei-dang-ai-quan-zhan-ying-blink-dang-0-mei-yuan",
       "blockrun-free-nemotron-no-key",
+      "blockworks-100usd-api-mcp-credits",
       "blueservers-she-hui-zhi-chi-ji-hua-tuan-1gb",
       "boc-15rmb-wechat-coupon-20261207",
       "bohr-science-space-photons-20261216",
@@ -2900,6 +2902,7 @@
       "gpt4c-shuang12-free-image-20261212",
       "gptzero-dang-10-000-ci-dan-ci-sao-miao-000-zi-fu-gpt",
       "gptzero-mian-fei-ban-ai-wen-ben-jian-gptzero-ban-1-ci-gpt",
+      "graitness-premium-3months-free-2027",
       "grammarly-dang-100-ci-sheng-cheng-shi-ai-prompts-100-ci",
       "grammarly-mian-fei-dang-ying-wen-xie-zuo-grammarly-dang-100-ci",
       "gratisvps-2-he-2g-vps-yong-yi-nian-1-nian",
@@ -2961,6 +2964,7 @@
       "hive-starter-20usd-20261230",
       "hive-starter-credits-20",
       "hive-starter-credits-20-usd-20261230",
+      "hive-starter-credits-20usd",
       "hive-starter-credits-20usd-20261230",
       "hoonify-10usd-glm53",
       "hoonify-signup-10-usd-glm53-2026-12",
@@ -3361,6 +3365,7 @@
       "jing-dong-yun-joycode-tuan-dui-ban-xian-joycode-tuan-dui-ban",
       "julius-ai-daily-25-welcome-75-20261221",
       "juxing-api-001-20261212",
+      "kado-holiday-25m-tokens",
       "kaggle-notebooks-mian-fei-gpu-tpu-shi-zhang-kaggle-notebooks-30",
       "kamatera-100-trial-30d",
       "kamatera-100-usd-vps-trial-20261208",
@@ -3778,6 +3783,7 @@
       "openrouter-glm53-free-2026-12",
       "openrouter-glm53-free-20261214",
       "openrouter-glm54-free-20261225",
+      "openrouter-intellect-4-free",
       "openrouter-intellect-4-free-2026-12-19",
       "openrouter-intellect-4-free-20261219",
       "openrouter-intellect4-free-20261219",
@@ -4094,6 +4100,7 @@
       "scaledown-free-models-20261231",
       "scaledown-free-unlimited-20261231",
       "scaledown-unlimited-20261231",
+      "scaledown-unlimited-december-2026",
       "scaledown-unlimited-free-20261231",
       "scaleway-generative-apis-mian-fei-ceng-100-wan-scaleway",
       "scango-ios-free-20261209",
@@ -4219,6 +4226,7 @@
       "steam-free-weekend-everybodys-golf-hot-shots-20261205",
       "steam-free-weekend-speed-freeks-20261205",
       "steam-holiday-express-dlc-202612",
+      "steam-holiday-express-free-jan4",
       "steam-marathon-ark-free-20261216",
       "steam-metrolink-holiday-train-pack-free-20261219",
       "steam-palworld-free-weekend-20261215",
@@ -4670,6 +4678,7 @@
       "wise-folder-hider-pro-free-20261206",
       "wisecleaner-christmas2026-picture-doctor-round",
       "wisecleaner-dec24",
+      "wisecleaner-geekersoft-compressor-dec31",
       "wisecleaner-hasleo-wintousb-20261205",
       "wisecleaner-magic-recovery-key-20261207",
       "wisecleaner-magic-recovery-key-20261209",
@@ -4801,6 +4810,7 @@
       "yunyoo-3rd-lottery-20261229",
       "yunyoo-hk-server-draw-20261229",
       "yuqi-ai-v2ex-18usd-20261214",
+      "yuyu-api-linuxdo-50m-tokens-dec30",
       "z-ai-guo-ji-zhan-glm-4-7-z-ai-guo-ji-zhan-kai-fang-ping-glm-4-7",
       "zai-glm-coding-plan-trial-round3-20261215",
       "zai-glm-trial-card-round3",
@@ -4811,6 +4821,7 @@
       "zapier-dec2026-pro-trial",
       "zapier-dec2026-professional-trial",
       "zapier-dec2026-professional-trial-14d",
+      "zapier-december-pro-trial-14d",
       "zapier-december-pro-trial-14d-202612",
       "zapier-december-pro-trial-14d-20261231",
       "zapier-december-professional-trial-14d-2026",
@@ -4890,6 +4901,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T03:24:24.394Z"
+    "freshestAt": "2026-12-31T03:54:26.854Z"
   }
 }
