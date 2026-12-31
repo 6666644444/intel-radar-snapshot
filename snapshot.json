@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T08:54:46+08:00",
+  "generatedAt": "2026-12-31T09:24:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T00:54:24.929Z"
+      "exportedAt": "2026-12-31T01:24:30.064Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T00:54:25.213Z"
+      "exportedAt": "2026-12-31T01:24:29.441Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T08:54:27.675+08:00"
+      "exportedAt": "2026-12-31T09:24:30.898+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T00:54:24.929Z",
+    "updatedAt": "2026-12-31T01:24:30.064Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -634,7 +634,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T08:54:27.675+08:00",
+    "updatedAt": "2026-12-31T09:24:30.898+08:00",
     "top": [
       {
         "title": "微信小程序成长计划三期：10亿文本Token+10万生图+14亿视频Token（1月1日开）",
@@ -4868,6 +4868,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T00:54:24.929Z"
+    "freshestAt": "2026-12-31T01:24:30.064Z"
   }
 }
