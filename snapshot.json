@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T08:24:45+08:00",
+  "generatedAt": "2026-12-31T08:54:46+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T00:24:25.470Z"
+      "exportedAt": "2026-12-31T00:54:24.929Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T00:24:25.835Z"
+      "exportedAt": "2026-12-31T00:54:25.213Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T08:24:28.076+08:00"
+      "exportedAt": "2026-12-31T08:54:27.675+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 1,
+    "api": 0,
     "reset": 0,
     "free": 0,
-    "total": 1,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T00:24:25.470Z",
+    "updatedAt": "2026-12-31T00:54:24.929Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -634,7 +634,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T08:24:28.076+08:00",
+    "updatedAt": "2026-12-31T08:54:27.675+08:00",
     "top": [
       {
         "title": "微信小程序成长计划三期：10亿文本Token+10万生图+14亿视频Token（1月1日开）",
@@ -4868,6 +4868,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T00:24:25.470Z"
+    "freshestAt": "2026-12-31T00:54:24.929Z"
   }
 }
