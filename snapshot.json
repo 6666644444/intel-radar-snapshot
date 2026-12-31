@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T05:25:07+08:00",
+  "generatedAt": "2027-01-01T05:54:45+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T21:24:34.649Z"
+      "exportedAt": "2026-12-31T21:54:23.377Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T21:24:34.876Z"
+      "exportedAt": "2026-12-31T21:54:22.759Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-01T05:24:36.881+08:00"
+      "exportedAt": "2027-01-01T05:54:24.988+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 17,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T21:24:34.649Z",
+    "updatedAt": "2026-12-31T21:54:23.377Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -641,7 +641,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-01T05:24:36.881+08:00",
+    "updatedAt": "2027-01-01T05:54:24.988+08:00",
     "top": [
       {
         "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
@@ -685,10 +685,10 @@
       }
     ],
     "totals": {
-      "offers": 4246,
-      "active": 926,
+      "offers": 4263,
+      "active": 933,
       "verified": 47,
-      "unverified": 2332,
+      "unverified": 2342,
       "expired": 783,
       "queue": 557,
       "expiredExcluded": 19
@@ -1657,6 +1657,23 @@
       "4365",
       "4366",
       "4367",
+      "4368",
+      "4369",
+      "4370",
+      "4371",
+      "4372",
+      "4373",
+      "4374",
+      "4375",
+      "4376",
+      "4377",
+      "4378",
+      "4379",
+      "4380",
+      "4381",
+      "4382",
+      "4383",
+      "4384",
       "471",
       "474",
       "492",
@@ -4944,6 +4961,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T21:24:34.649Z"
+    "freshestAt": "2026-12-31T21:54:23.377Z"
   }
 }
