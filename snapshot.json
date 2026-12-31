@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T23:54:59+08:00",
+  "generatedAt": "2027-01-01T00:25:09+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T15:54:26.121Z"
+      "exportedAt": "2026-12-31T16:24:45.606Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T15:54:26.403Z"
+      "exportedAt": "2026-12-31T16:24:51.923Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T23:54:28.309+08:00"
+      "exportedAt": "2027-01-01T00:25:01.797+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 10,
-    "total": 10,
+    "reset": 1,
+    "free": 0,
+    "total": 1,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T15:54:26.121Z",
+    "updatedAt": "2026-12-31T16:24:45.606Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -367,7 +367,7 @@
       }
     ],
     "totals": {
-      "events": 263,
+      "events": 264,
       "confirmed": 99,
       "pending": 14,
       "products": 20
@@ -544,6 +544,7 @@
       "267",
       "268",
       "269",
+      "270",
       "28",
       "29",
       "36",
@@ -640,7 +641,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T23:54:28.309+08:00",
+    "updatedAt": "2027-01-01T00:25:01.797+08:00",
     "top": [
       {
         "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
@@ -667,30 +668,30 @@
         "stableId": "qiniu-conatus-free-daily-100m"
       },
       {
-        "title": "Fish Audio S3 Pro 免费版 s3-pro-free：旗舰 TTS 模型 $0 调用至 12 月 31 日",
-        "score": 88,
-        "endsAt": "2026-12-31T23:59:59+08:00",
-        "claimUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
-        "provider": "Fish Audio",
-        "stableId": "fish-audio-s3-pro-free-20261231"
-      },
-      {
         "title": "七牛云 Conatus Free 每日1亿 Token（官方延期至2027-01-31）",
         "score": 88,
         "endsAt": "2027-01-31 23:59",
         "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
         "provider": "七牛云",
         "stableId": "4267"
+      },
+      {
+        "title": "微信小程序成长计划三期：10亿文本Token+14亿视频Token+10万张生图（2027-01-01开启）",
+        "score": 88,
+        "endsAt": "2027-06-30",
+        "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+        "provider": "微信云开发 / 腾讯云开发 CloudBase",
+        "stableId": "wechat-miniprogram-growth-phase3-2027"
       }
     ],
     "totals": {
       "offers": 4236,
-      "active": 962,
+      "active": 923,
       "verified": 50,
       "unverified": 2325,
       "expired": 751,
       "queue": 557,
-      "expiredExcluded": 1
+      "expiredExcluded": 40
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -4933,6 +4934,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T15:54:26.121Z"
+    "freshestAt": "2026-12-31T16:24:45.606Z"
   }
 }
