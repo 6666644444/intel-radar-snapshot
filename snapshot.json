@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T13:24:46+08:00",
+  "generatedAt": "2026-12-31T13:55:00+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T05:24:36.952Z"
+      "exportedAt": "2026-12-31T05:54:30.044Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T13:24:38.744+08:00"
+      "exportedAt": "2026-12-31T13:54:31.746+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 1,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T05:24:36.952Z",
+    "updatedAt": "2026-12-31T05:54:30.044Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -366,7 +366,7 @@
       }
     ],
     "totals": {
-      "events": 261,
+      "events": 262,
       "confirmed": 99,
       "pending": null,
       "products": null
@@ -541,6 +541,7 @@
       "265",
       "266",
       "267",
+      "268",
       "28",
       "29",
       "36",
@@ -637,7 +638,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T13:24:38.744+08:00",
+    "updatedAt": "2026-12-31T13:54:31.746+08:00",
     "top": [
       {
         "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
@@ -681,10 +682,10 @@
       }
     ],
     "totals": {
-      "offers": 4207,
+      "offers": 4208,
       "active": 950,
       "verified": 50,
-      "unverified": 2309,
+      "unverified": 2310,
       "expired": 749,
       "queue": 557,
       "expiredExcluded": 3
@@ -1624,6 +1625,7 @@
       "4316",
       "4317",
       "4318",
+      "4329",
       "471",
       "474",
       "492",
@@ -4901,6 +4903,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T05:24:36.952Z"
+    "freshestAt": "2026-12-31T05:54:30.044Z"
   }
 }
