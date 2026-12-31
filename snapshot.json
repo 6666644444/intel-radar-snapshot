@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T12:25:00+08:00",
+  "generatedAt": "2026-12-31T12:54:51+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T04:24:39.744Z"
+      "exportedAt": "2026-12-31T04:54:28.942Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T04:24:47.201Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2026-12-31T12:24:56.958+08:00"
+      "exportedAt": "2026-12-31T12:54:30.402+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T04:24:39.744Z",
+    "updatedAt": "2026-12-31T04:54:28.942Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -368,8 +368,8 @@
     "totals": {
       "events": 261,
       "confirmed": 99,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -637,7 +637,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2026-12-31T12:24:56.958+08:00",
+    "updatedAt": "2026-12-31T12:54:30.402+08:00",
     "top": [
       {
         "title": "七牛云 Conatus 实名每日1亿Token延期至2027年1月31日",
@@ -4901,6 +4901,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T04:24:39.744Z"
+    "freshestAt": "2026-12-31T04:54:28.942Z"
   }
 }
