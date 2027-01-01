@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T17:24:53+08:00",
+  "generatedAt": "2027-01-01T17:54:45+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-01T09:24:27.042Z"
+      "exportedAt": "2027-01-01T09:54:24.923Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-01T17:24:29.482+08:00"
+      "exportedAt": "2027-01-01T17:54:27.296+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-01T09:24:27.042Z",
+    "updatedAt": "2027-01-01T09:54:24.923Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -648,16 +648,8 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-01T17:24:29.482+08:00",
+    "updatedAt": "2027-01-01T17:54:27.296+08:00",
     "top": [
-      {
-        "title": "ZCode 新年送 1 亿 GLM-5.4 Token（12月31日21点应用内领取，1月4日9点前使用）",
-        "score": 92,
-        "endsAt": "2027-01-04",
-        "claimUrl": "https://jidan.si/free/683-zcode-newyear-100m-glm-5-4-tokens-1231",
-        "provider": "智谱 ZCode",
-        "stableId": "zcode-newyear-2027-100m-glm54"
-      },
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
         "score": 92,
@@ -665,6 +657,14 @@
         "claimUrl": null,
         "provider": "智谱 ZCode",
         "stableId": "4393"
+      },
+      {
+        "title": "七牛云 Conatus Free 每日1亿Token延期至2027年1月31日",
+        "score": 92,
+        "endsAt": "2027-01-31T23:59:59+08:00",
+        "claimUrl": "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "provider": "七牛云",
+        "stableId": "qiniu-conatus-free-2026"
       },
       {
         "title": "阿里魔搭×AMD MI300X 192G显存GPU 100小时免费",
@@ -692,10 +692,10 @@
       }
     ],
     "totals": {
-      "offers": 4327,
-      "active": 934,
+      "offers": 4342,
+      "active": 936,
       "verified": 46,
-      "unverified": 2375,
+      "unverified": 2385,
       "expired": 813,
       "queue": 561,
       "expiredExcluded": 3
@@ -2100,6 +2100,7 @@
       "bosagent-10500-20270114",
       "bosagent-newyear-10500-credits-2027",
       "bosagent-newyear-10500-credits-20270114",
+      "bosagent-newyear-2027-10500",
       "bosagent-pair-2000-credits-20261218",
       "botkeep-christmas-3mo-20270101",
       "botkeep-christmas-3mo-hosting",
@@ -2107,6 +2108,7 @@
       "botkeep-christmas2026",
       "botkeep-christmas2026-3mo",
       "botkeep-christmas2026-3mo-free-hosting",
+      "botkeep-christmas2026-3months",
       "botkeep-christmas2026-3months-20270102",
       "botkeep-christmas2026-3months-hosting",
       "botscanner-1-free-credit-20261213",
@@ -2242,6 +2244,7 @@
       "claude-workshop-max-1mo-20270108",
       "claude-workshop-max-1mo-jan8",
       "clawifi-free-tier-20261221",
+      "cleansight-pro-lifetime-ios-free",
       "cline-kuo-zhan-ben-shen-kai-yuan-dui-ge",
       "cline-mian-fei-mo-xing-lun-huan-chi-cline-mo-xing-lun-huan-chi",
       "clixad-daily-300k",
@@ -2269,6 +2272,7 @@
       "coderabbit-individual-50usd-monthly",
       "coderabbit-individual-50usd-monthly-20261230",
       "coderabbit-kai-yuan-ban-gong-kai-cang-ku-coderabbit-kai-yuan-ban",
+      "coderouter-tokenwatt-qwen-free-2027-01-06",
       "coderouter-tokenwatt-qwen-free-20270105",
       "codex-for-open-source-6mo-pro",
       "codex-for-open-source-6mo-pro-20261207",
@@ -3094,6 +3098,7 @@
       "huawei-codearts-checkin-50-register-300-20261231",
       "huawei-codearts-checkin-credits-20261231",
       "huawei-codearts-credits",
+      "huawei-codearts-credits-extended-2027-02",
       "huawei-codearts-daily-50-register-300-20261231",
       "huawei-codearts-daily-checkin-20261231",
       "huawei-codearts-new-user-300-points-20261231",
@@ -3126,6 +3131,7 @@
       "hyperset-december-build-pass-20261228",
       "hyperset-december-build-pass-2027-01-03",
       "hyperset-december-pass-20270104",
+      "hyperset-free-access-2027-01-09",
       "ibm-linuxone-120d-20261228",
       "ibm-linuxone-120days-free",
       "ibm-linuxone-free-120-days-2026-12",
@@ -3581,6 +3587,7 @@
       "linuxdo-public-image25-invite-20261231",
       "linuxdo-shiqi-free-gpt-image-2026-12-15",
       "liquid-ai-api-kong-zhi-tai-xin-zu-liquid-ai-api-kong-zhi-tai-2",
+      "liubuliu-pro-lifetime-ios-free",
       "livekit-cloud-build-mian-fei-dang-han-2-livekit-cloud-build",
       "livenow-basss-free-20261231",
       "liveterminal-1year-free-unverified-20261231",
@@ -3623,6 +3630,7 @@
       "magic-ntfs-mac-basic-lifetime-20261216",
       "magicshot-free-ai-tools-20261209",
       "magius-image-100-codes-lottery-20261231",
+      "makispace-pro-lifetime-free-2027-01-10",
       "manus-1000-300",
       "manus-free-plan-300-daily-20261206",
       "manus-guest-pass-20261230",
@@ -3931,6 +3939,7 @@
       "perfloop-100-free-budget",
       "perplexity-100k-engineering-credits-20270103",
       "perplexity-100k-holiday-credits-20270103",
+      "perplexity-computer-github-2027-01",
       "perplexity-free-api",
       "perplexity-github-computer-credits-20270131",
       "perplexity-holiday-100k-credits-20270102",
@@ -4028,6 +4037,7 @@
       "qiniu-conatus-free-100m-daily",
       "qiniu-conatus-free-100m-daily-2026",
       "qiniu-conatus-free-100m-daily-20261231",
+      "qiniu-conatus-free-2026",
       "qiniu-conatus-free-20261231",
       "qiniu-conatus-free-20270131",
       "qiniu-conatus-free-daily-100m",
@@ -4322,6 +4332,7 @@
       "speechmatics-xin-zhang-hao-zeng-100-e-du-xin-zhang-hao-zeng-100",
       "spoilalert-pro-ios-free-2026-12-05",
       "spoilalert-pro-ios-free-cn-20261206",
+      "squeeze-pro-lifetime-ios-free-2027-01-08",
       "squeeze-pro-lifetime-ios-free-20270108",
       "st-hosting-giveaway-10-vps-20261221",
       "st-hosting-vps-giveaway-202612",
@@ -4388,6 +4399,7 @@
       "swifdoo-xmas-2026",
       "switched-cloud-free-vps-20261205",
       "sybil-all-free-20270102",
+      "sybil-all-models-free-2027-01-02",
       "sybil-all-models-free-20270101",
       "sybil-all-models-free-20270102",
       "sybil-all-models-free-ending-20270102",
@@ -4667,6 +4679,7 @@
       "vane-free-trial-10-ai-credits-20261213",
       "vapi-yu-yin-ai-ping-tai-zhu-ce-vapi-yu-yin-ai-ping-tai-5-mei",
       "venice-mian-fei-dang-mei-ri-10-tiao-venice-dang",
+      "verba-lifetime-pro-verba2027",
       "vercel-ai-gateway-5usd-monthly-20261215",
       "vercel-ai-gateway-mian-fei-dang-mei-yue-vercel-ai-gateway-dang",
       "vercel-arrow25-20261218",
@@ -4751,6 +4764,7 @@
       "wechat-miniprogram-1b-token-20261231",
       "wechat-miniprogram-ai-inspire-phase2-20261231",
       "wechat-miniprogram-ai-plan-phase3",
+      "wechat-miniprogram-grow-phase3",
       "wechat-miniprogram-grow-phase3-2027",
       "wechat-miniprogram-grow-phase3-20270101",
       "wechat-miniprogram-growth-10b-2026-12-31",
@@ -4846,6 +4860,7 @@
       "workbuddy-deepseek1214-free-20261231",
       "workbuddy-ds-20261231",
       "workbuddy-flash-20270114",
+      "workbuddy-flash-free-2027-01",
       "workbuddy-flash-free-20270114-hy41-20270131",
       "workbuddy-follow-50-credits-20261211",
       "workbuddy-free-20261214",
@@ -5032,6 +5047,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-01T09:24:27.042Z"
+    "freshestAt": "2027-01-01T09:54:24.923Z"
   }
 }
