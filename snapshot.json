@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T22:25:32+08:00",
+  "generatedAt": "2027-01-01T22:54:57+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-01T14:24:30.061Z"
+      "exportedAt": "2027-01-01T14:54:26.071Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2027-01-01T14:24:38.256Z"
+      "exportedAt": "2027-01-01T14:54:26.281Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-01T22:24:46.627+08:00"
+      "exportedAt": "2027-01-01T22:54:28.115+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-01T14:24:30.061Z",
+    "updatedAt": "2027-01-01T14:54:26.071Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -648,7 +648,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-01T22:24:46.627+08:00",
+    "updatedAt": "2027-01-01T22:54:28.115+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -5070,6 +5070,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-01T14:24:30.061Z"
+    "freshestAt": "2027-01-01T14:54:26.071Z"
   }
 }
