@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T05:25:23+08:00",
+  "generatedAt": "2027-01-02T05:54:41+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-01T21:24:31.468Z"
+      "exportedAt": "2027-01-01T21:54:26.242Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2027-01-01T21:24:32.209Z"
+      "exportedAt": null
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T05:24:33.790+08:00"
+      "exportedAt": "2027-01-02T05:54:28.800+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 13,
+    "total": 13,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-01T21:24:31.468Z",
+    "updatedAt": "2027-01-01T21:54:26.242Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -373,8 +373,8 @@
     "totals": {
       "events": 269,
       "confirmed": 102,
-      "pending": 14,
-      "products": 20
+      "pending": null,
+      "products": null
     },
     "allIds": [
       "100",
@@ -650,7 +650,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T05:24:33.790+08:00",
+    "updatedAt": "2027-01-02T05:54:28.800+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -694,10 +694,10 @@
       }
     ],
     "totals": {
-      "offers": 4395,
-      "active": 944,
+      "offers": 4408,
+      "active": 950,
       "verified": 46,
-      "unverified": 2411,
+      "unverified": 2420,
       "expired": 819,
       "queue": 561,
       "expiredExcluded": 17
@@ -1792,6 +1792,7 @@
       "acestes-cloud-free-trial-giveaway-20261216",
       "across-obelisk-free-weekend-20261205",
       "adaption-labs-1000-credits",
+      "adaption-labs-1000-credits-20261229",
       "adaption-labs-1000-signup-credits",
       "adaption-newuser-1000-credits-20261229",
       "adc-capcut-30000-2026",
@@ -2138,6 +2139,7 @@
       "bolt-new-dang-shuang-zhong-shang-xian-zui-duo-300-000tokens",
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "bosagent-10500-20270114",
+      "bosagent-newyear-10000-20270114",
       "bosagent-newyear-10500-credits-2027",
       "bosagent-newyear-10500-credits-20270114",
       "bosagent-newyear-2027-10500",
@@ -2269,6 +2271,7 @@
       "claude-holiday-double-usage-20270103",
       "claude-holiday-double-usage-guest-pass-2026-12",
       "claude-holiday-jan3",
+      "claude-max-workshop-20270108",
       "claude-monthly-api-credits-20261219",
       "claude-quick-write-free-20261217",
       "claude-sheets-free-ga-20261217",
@@ -2312,6 +2315,7 @@
       "coderabbit-individual-50usd-monthly",
       "coderabbit-individual-50usd-monthly-20261230",
       "coderabbit-kai-yuan-ban-gong-kai-cang-ku-coderabbit-kai-yuan-ban",
+      "coderouter-qwen-free-20270105",
       "coderouter-tokenwatt-qwen-free-2027-01-06",
       "coderouter-tokenwatt-qwen-free-20270105",
       "codex-for-open-source-6mo-pro",
@@ -3136,6 +3140,7 @@
       "huawei-codearts-checkin-300-2026-12-31",
       "huawei-codearts-checkin-300-20261231",
       "huawei-codearts-checkin-50-20261231",
+      "huawei-codearts-checkin-50-20270228",
       "huawei-codearts-checkin-50-register-300",
       "huawei-codearts-checkin-50-register-300-2026-12-31",
       "huawei-codearts-checkin-50-register-300-20261231",
@@ -3303,6 +3308,7 @@
       "ios-file-explorer-player-pro-free-2026-12-12",
       "ios-file-explorer-player-pro-free-20261210",
       "ios-file-explorer-player-pro-free-20261212",
+      "ios-fitalarm-pro-free-20270103",
       "ios-flexstreak-free-2026-12-16",
       "ios-flexstreak-free-20261214",
       "ios-flicit-1month-free-20261221",
@@ -3368,6 +3374,7 @@
       "ios-little-compass-growth-2026-12-11",
       "ios-liubuliu-20270101",
       "ios-liubuliu-lifetime-free-20270101",
+      "ios-liubuliu-pro-free-20261231",
       "ios-lost-fountain-free-20261221",
       "ios-mactrip-free-20261220",
       "ios-markdown-master-free-2026-12-26",
@@ -3400,6 +3407,7 @@
       "ios-photoriver-classic-iap-free-20261210",
       "ios-photowoven-iap-free-20261226",
       "ios-piano-metronome-lifetime-free",
+      "ios-pivots-lifetime-ozbargain",
       "ios-pixsafe-iap-free-20261215",
       "ios-poca-pro-lifetime-free-20261209",
       "ios-pocketshot-lifetime",
@@ -3988,6 +3996,7 @@
       "perplexity-100k-engineering-credits-20270103",
       "perplexity-100k-holiday-credits-20270103",
       "perplexity-computer-github-2027-01",
+      "perplexity-computer-github-25-20270131",
       "perplexity-computer-github-25usd-20270101",
       "perplexity-free-api",
       "perplexity-github-computer-credits-20270131",
@@ -4128,6 +4137,7 @@
       "quotum-free-deepseek-20m-20270101",
       "qwen-audio4-free-90d-20270101",
       "qwen-code-cli-guan-fang-qwen-oauth-yi-yu-2026-04-2000-ci-qwen",
+      "qwen-invite-100m-token",
       "qwen-work-30d-free-20261209",
       "qwen-work-30d-newuser-20261208",
       "qwen-yearend-invite-token-2026-12-28",
@@ -4236,6 +4246,7 @@
       "runs-at-dev-free-subdomain-20261210",
       "runway-ji-hua-wei-yi-ci-xing-fa-fang-125-ji-fen",
       "runway-mian-fei-dang-yi-ci-xing-125-runway-dang-125credits",
+      "sail-api-newyear-6usd-20270103",
       "sail-research-tui-li-api-mei-yue-5-sail-research-tui-li-api-5",
       "sakana-10usd-20270131",
       "sakana-code-10-credits-5000",
@@ -4415,6 +4426,7 @@
       "steel-launch-30-credits-20261210",
       "steel-launch-dang-ai-agent-yun-liu-lan-steel-launch-dang-15-fen",
       "steelsub-lifetime-free-20261220",
+      "stellaisle-jd-ecard-1000-20270107",
       "step5-opencode-free-2026-12-08",
       "step5-opencode-free-20261208",
       "step5-opencode-free-dec2026",
@@ -4913,6 +4925,7 @@
       "workbuddy-deepseek1214-free-20261231",
       "workbuddy-ds-20261231",
       "workbuddy-flash-20270114",
+      "workbuddy-flash-free-20261231",
       "workbuddy-flash-free-2027-01",
       "workbuddy-flash-free-20270101",
       "workbuddy-flash-free-20270114-hy41-20270131",
@@ -5102,6 +5115,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-01T21:24:31.468Z"
+    "freshestAt": "2027-01-01T21:54:26.242Z"
   }
 }
