@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T15:24:57+08:00",
+  "generatedAt": "2027-01-01T15:54:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-01T07:24:27.873Z"
+      "exportedAt": "2027-01-01T07:54:30.239Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-01T15:24:30.480+08:00"
+      "exportedAt": "2027-01-01T15:54:33.376+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-01T07:24:27.873Z",
+    "updatedAt": "2027-01-01T07:54:30.239Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -648,7 +648,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-01T15:24:30.480+08:00",
+    "updatedAt": "2027-01-01T15:54:33.376+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（12月31日21点应用内领取，1月4日9点前使用）",
@@ -692,10 +692,10 @@
       }
     ],
     "totals": {
-      "offers": 4312,
+      "offers": 4327,
       "active": 936,
       "verified": 46,
-      "unverified": 2366,
+      "unverified": 2375,
       "expired": 813,
       "queue": 561,
       "expiredExcluded": 1
@@ -1696,6 +1696,7 @@
       "4405",
       "4406",
       "4407",
+      "4434",
       "471",
       "474",
       "492",
@@ -1928,6 +1929,7 @@
       "aomei-sheng-dan-21-kuan-fu-fei-gong-1-nian",
       "aomei-xmas-21-software-20261214",
       "apart-adaption-500-credits-20261207",
+      "apevon-science-3000-credits-20270131",
       "apevon-science-3000-credits-xbfems",
       "apevon-science-3000-points-xbfems",
       "apify-free-dang-wang-ye-zhua-qu-ai-apify-free-dang",
@@ -2097,6 +2099,7 @@
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "bosagent-10500-20270114",
       "bosagent-newyear-10500-credits-2027",
+      "bosagent-newyear-10500-credits-20270114",
       "bosagent-pair-2000-credits-20261218",
       "botkeep-christmas-3mo-20270101",
       "botkeep-christmas-3mo-hosting",
@@ -2310,6 +2313,7 @@
       "craft-education-20261217",
       "craft-education-free-20261217",
       "craft-education-plan-free-12-months",
+      "craftive-pro-lifetime-ios-free-20270101",
       "creonai-500-free-credits-20261219",
       "croli-free-3500-credits-opus-20261211",
       "ct-1point-guangyao-20261214",
@@ -2401,6 +2405,7 @@
       "dianping-pingyoujie-free-milk-tea-20261208",
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
+      "discloud-200-codes-30days-20270101",
       "dl-new-free-10m-deepseek-weekly-20261216",
       "dlnew-free-10m-weekly",
       "dlnew-free-tier-20261227",
@@ -2526,6 +2531,7 @@
       "epic-mystery-game2-20261217",
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
+      "epic-payday3-free-20270107",
       "epic-plateup-free-20261219",
       "epic-plateup-free-20261220",
       "epic-sandrock-20261218",
@@ -2880,6 +2886,7 @@
       "gcp-300-trial",
       "gcp-express-mode-gemini-90d-20261209",
       "ge-zhe-ppt-guan-fang-gong-gao-kou-jing-yong-jiu",
+      "gear-browser-pro-1year-code-20270101",
       "gear-browser-pro-1year-v2ex26",
       "gear-browser-pro-1yr-v2ex26",
       "geeksforgeeks-build-with-codex-202612",
@@ -3925,6 +3932,7 @@
       "perplexity-100k-engineering-credits-20270103",
       "perplexity-100k-holiday-credits-20270103",
       "perplexity-free-api",
+      "perplexity-github-computer-credits-20270131",
       "perplexity-holiday-100k-credits-20270102",
       "perplexity-orchestrator-flash-free-2026-12-15",
       "perplexity-orchestrator-flash-free-20261215",
@@ -3954,6 +3962,7 @@
       "pixlr-ji-chu-zai-xian-xiu-tu-shi-yong-20-zhang",
       "pixverse-60-credits-zhi-hou-30-credits-60credits",
       "pixverse-ai-shi-ke-ji-pixverse-60-ji-fen",
+      "plamo-translate-api-free-20270131",
       "playground-mian-fei-dang-mei-3-xiao-shi-playground-dang-3-xiao",
       "plivo-10-free-credits-no-card-20261213",
       "plivo-10usd-voice-20261229",
@@ -4095,6 +4104,7 @@
       "remove-bg-wang-ye-ban-kou-tu-yu-lan-fen-50-ci",
       "render-15-gitpush2027",
       "render-gitpush2027-15usd",
+      "render-gitpush2027-15usd-credit",
       "render-holiday-15-2027",
       "render-holiday-15-20270102",
       "render-holiday-15-credits-20270102",
@@ -4173,6 +4183,7 @@
       "sakana-code-10usd-20270131",
       "sakana-code-10usd-credits",
       "sakana-code-10usd-credits-20261215",
+      "sakana-code-10usd-credits-20270131",
       "sakana-code-login-10-usd-2027-01-31",
       "sakana-code-login-10usd-2026-12",
       "sakana-code-login-10usd-20270131",
@@ -4311,6 +4322,7 @@
       "speechmatics-xin-zhang-hao-zeng-100-e-du-xin-zhang-hao-zeng-100",
       "spoilalert-pro-ios-free-2026-12-05",
       "spoilalert-pro-ios-free-cn-20261206",
+      "squeeze-pro-lifetime-ios-free-20270108",
       "st-hosting-giveaway-10-vps-20261221",
       "st-hosting-vps-giveaway-202612",
       "stable-audio-mian-fei-dang-mei-yue-50-stable-audio-dang",
@@ -4378,6 +4390,7 @@
       "sybil-all-free-20270102",
       "sybil-all-models-free-20270101",
       "sybil-all-models-free-20270102",
+      "sybil-all-models-free-ending-20270102",
       "sybil-all-models-free-until-20270101",
       "sybil-free-all-models-20270101",
       "sybil-free-api-20270101",
@@ -4826,6 +4839,7 @@
       "wonderfox-round2-20270104",
       "wonderfox-xmas-2026",
       "wordvice-ai-basic-dang-gai-xie-dan-ci-zui-duo-500-zi-fu",
+      "workbuddy-cn-flash-free-20270114",
       "workbuddy-deepseek-1214-free-dec2026",
       "workbuddy-deepseek-flash-free-202612",
       "workbuddy-deepseek-v41-flash-1214-free-20261231",
@@ -4939,6 +4953,7 @@
       "zapier-december-professional-trial-14d-2026",
       "zapier-mcp-20270105",
       "zapier-mcp-free",
+      "zapier-mcp-free-until-20270105",
       "zapier-mcp-zero-tasks",
       "zapier-pro-14d-2026-12",
       "zapier-pro-14d-20261231",
@@ -5017,6 +5032,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-01T07:24:27.873Z"
+    "freshestAt": "2027-01-01T07:54:30.239Z"
   }
 }
