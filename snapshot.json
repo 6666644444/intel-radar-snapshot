@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T03:25:14+08:00",
+  "generatedAt": "2027-01-02T03:55:09+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-01T19:24:29.937Z"
+      "exportedAt": "2027-01-01T19:54:28.199Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2027-01-01T19:24:30.125Z"
+      "exportedAt": "2027-01-01T19:54:28.764Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T03:24:32.016+08:00"
+      "exportedAt": "2027-01-02T03:54:30.582+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 16,
+    "total": 16,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-01T19:24:29.937Z",
+    "updatedAt": "2027-01-01T19:54:28.199Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -648,7 +648,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T03:24:32.016+08:00",
+    "updatedAt": "2027-01-02T03:54:30.582+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -692,10 +692,10 @@
       }
     ],
     "totals": {
-      "offers": 4379,
-      "active": 938,
+      "offers": 4395,
+      "active": 944,
       "verified": 46,
-      "unverified": 2399,
+      "unverified": 2411,
       "expired": 819,
       "queue": 561,
       "expiredExcluded": 17
@@ -1719,6 +1719,22 @@
       "4498",
       "4499",
       "4500",
+      "4507",
+      "4508",
+      "4509",
+      "4510",
+      "4511",
+      "4512",
+      "4513",
+      "4514",
+      "4515",
+      "4516",
+      "4517",
+      "4518",
+      "4519",
+      "4520",
+      "4521",
+      "4522",
       "471",
       "474",
       "492",
@@ -5084,6 +5100,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-01T19:24:29.937Z"
+    "freshestAt": "2027-01-01T19:54:28.199Z"
   }
 }
