@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T07:54:49+08:00",
+  "generatedAt": "2027-01-01T08:24:59+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2026-12-31T23:54:26.787Z"
+      "exportedAt": "2027-01-01T00:24:29.378Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2026-12-31T23:54:26.297Z"
+      "exportedAt": "2027-01-01T00:24:29.573Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-01T07:54:28.283+08:00"
+      "exportedAt": "2027-01-01T08:24:31.609+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 0,
-    "reset": 0,
-    "free": 8,
-    "total": 8,
+    "api": 1,
+    "reset": 1,
+    "free": 0,
+    "total": 2,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2026-12-31T23:54:26.787Z",
+    "updatedAt": "2027-01-01T00:24:29.378Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -64,7 +64,7 @@
       }
     ],
     "totals": {
-      "platforms": 265,
+      "platforms": 266,
       "scored": 24,
       "purchasable": 4,
       "pending": 367
@@ -230,6 +230,7 @@
       "api-spiderai",
       "api-sssaicode",
       "api-starailink",
+      "api-stochedge",
       "api-subrouter",
       "api-sudocode",
       "api-sudocode-us",
@@ -367,7 +368,7 @@
       }
     ],
     "totals": {
-      "events": 264,
+      "events": 265,
       "confirmed": 99,
       "pending": 14,
       "products": 20
@@ -545,6 +546,7 @@
       "268",
       "269",
       "270",
+      "271",
       "28",
       "29",
       "36",
@@ -641,7 +643,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-01T07:54:28.283+08:00",
+    "updatedAt": "2027-01-01T08:24:31.609+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（12月31日21点应用内领取，1月4日9点前使用）",
@@ -686,12 +688,12 @@
     ],
     "totals": {
       "offers": 4271,
-      "active": 934,
-      "verified": 47,
+      "active": 933,
+      "verified": 46,
       "unverified": 2345,
-      "expired": 783,
+      "expired": 810,
       "queue": 557,
-      "expiredExcluded": 23
+      "expiredExcluded": 1
     },
     "allIds": [
       "100milionseek-100m-tokens",
@@ -4969,6 +4971,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2026-12-31T23:54:26.787Z"
+    "freshestAt": "2027-01-01T00:24:29.378Z"
   }
 }
