@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T19:24:38+08:00",
+  "generatedAt": "2027-01-01T19:54:41+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-01T11:24:23.873Z"
+      "exportedAt": "2027-01-01T11:54:23.491Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-01T19:24:26.254+08:00"
+      "exportedAt": "2027-01-01T19:54:26.605+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-01T11:24:23.873Z",
+    "updatedAt": "2027-01-01T11:54:23.491Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 267,
       "scored": 24,
       "purchasable": 4,
-      "pending": 371
+      "pending": 372
     },
     "allIds": [
       "api-108-186-180-92",
@@ -648,7 +648,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-01T19:24:26.254+08:00",
+    "updatedAt": "2027-01-01T19:54:26.605+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -692,10 +692,10 @@
       }
     ],
     "totals": {
-      "offers": 4342,
-      "active": 936,
+      "offers": 4356,
+      "active": 943,
       "verified": 46,
-      "unverified": 2385,
+      "unverified": 2393,
       "expired": 813,
       "queue": 561,
       "expiredExcluded": 3
@@ -1638,7 +1638,6 @@
       "4329",
       "4330",
       "4331",
-      "4332",
       "4333",
       "4334",
       "4335",
@@ -2535,6 +2534,7 @@
       "epic-mystery-game2-20261217",
       "epic-mystery-giveaway-2026-dec11",
       "epic-nitro-free",
+      "epic-payday3-free-20270101",
       "epic-payday3-free-20270107",
       "epic-plateup-free-20261219",
       "epic-plateup-free-20261220",
@@ -2999,6 +2999,7 @@
       "gptzero-dang-10-000-ci-dan-ci-sao-miao-000-zi-fu-gpt",
       "gptzero-mian-fei-ban-ai-wen-ben-jian-gptzero-ban-1-ci-gpt",
       "graitness-premium-3months-free-2027",
+      "graitness-premium-3months-free-20270101",
       "grammarly-dang-100-ci-sheng-cheng-shi-ai-prompts-100-ci",
       "grammarly-mian-fei-dang-ying-wen-xie-zuo-grammarly-dang-100-ci",
       "gratisvps-2-he-2g-vps-yong-yi-nian-1-nian",
@@ -3059,6 +3060,7 @@
       "hive-20usd-starter-credits",
       "hive-early-access-free-20261220",
       "hive-starter-20usd-20261230",
+      "hive-starter-20usd-20270101",
       "hive-starter-credits-20",
       "hive-starter-credits-20-usd-20261230",
       "hive-starter-credits-20usd",
@@ -3097,6 +3099,7 @@
       "huawei-codearts-checkin-50-register-300-2026-12-31",
       "huawei-codearts-checkin-50-register-300-20261231",
       "huawei-codearts-checkin-credits-20261231",
+      "huawei-codearts-checkin-extended-20270101",
       "huawei-codearts-credits",
       "huawei-codearts-credits-extended-2027-02",
       "huawei-codearts-daily-50-register-300-20261231",
@@ -3203,6 +3206,7 @@
       "ios-adhd-reader-3rd-books-iap-free-20261216",
       "ios-agentaudit-pro-lifetime-free-20261218",
       "ios-agistly-pro-lifetime-free-20261215",
+      "ios-airports-free-20270101",
       "ios-aizip-20261229",
       "ios-aloud-iap-free-20261216",
       "ios-amperes4-free-20261211",
@@ -3322,6 +3326,7 @@
       "ios-litossh-20261223",
       "ios-little-compass-growth-2026-12-11",
       "ios-liubuliu-20270101",
+      "ios-liubuliu-lifetime-free-20270101",
       "ios-lost-fountain-free-20261221",
       "ios-mactrip-free-20261220",
       "ios-markdown-master-free-2026-12-26",
@@ -3631,6 +3636,7 @@
       "magicshot-free-ai-tools-20261209",
       "magius-image-100-codes-lottery-20261231",
       "makispace-pro-lifetime-free-2027-01-10",
+      "makispace-pro-lifetime-free-20270101",
       "manus-1000-300",
       "manus-free-plan-300-daily-20261206",
       "manus-guest-pass-20261230",
@@ -3814,6 +3820,7 @@
       "netlify-free-300-credits-20261220",
       "netlify-free-300-credits-ai-gateway-20261220",
       "netlify-mian-fei-dang-agent-runners-yu-ai-netlify-dang",
+      "nexroute-free-daily-100k-20270101",
       "nhn-cloud-startup-credits-20261211",
       "niuproxy-free-1gb-20261222",
       "nodaroo-free-container-20261206",
@@ -3940,6 +3947,7 @@
       "perplexity-100k-engineering-credits-20270103",
       "perplexity-100k-holiday-credits-20270103",
       "perplexity-computer-github-2027-01",
+      "perplexity-computer-github-25usd-20270101",
       "perplexity-free-api",
       "perplexity-github-computer-credits-20270131",
       "perplexity-holiday-100k-credits-20270102",
@@ -4042,6 +4050,7 @@
       "qiniu-conatus-free-20270131",
       "qiniu-conatus-free-daily-100m",
       "qiniu-conatus-free-daily-100m-20261231",
+      "qiniu-conatus-free-extended-20270101",
       "qiniu-conatus-free-extended-20270131",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
@@ -4076,6 +4085,7 @@
       "quillbot-ban-an-dan-ci-shu-ru-xian-zhang",
       "quotum-20m-deepseek-daily-20261228",
       "quotum-free-deepseek-20m-20270101",
+      "qwen-audio4-free-90d-20270101",
       "qwen-code-cli-guan-fang-qwen-oauth-yi-yu-2026-04-2000-ci-qwen",
       "qwen-work-30d-free-20261209",
       "qwen-work-30d-newuser-20261208",
@@ -4190,6 +4200,7 @@
       "sakana-code-10-credits-5000",
       "sakana-code-10usd",
       "sakana-code-10usd-2027-01-31",
+      "sakana-code-10usd-20270101",
       "sakana-code-10usd-20270131",
       "sakana-code-10usd-credits",
       "sakana-code-10usd-credits-20261215",
@@ -4402,6 +4413,7 @@
       "sybil-all-models-free-2027-01-02",
       "sybil-all-models-free-20270101",
       "sybil-all-models-free-20270102",
+      "sybil-all-models-free-ending-20270101",
       "sybil-all-models-free-ending-20270102",
       "sybil-all-models-free-until-20270101",
       "sybil-free-all-models-20270101",
@@ -4861,6 +4873,7 @@
       "workbuddy-ds-20261231",
       "workbuddy-flash-20270114",
       "workbuddy-flash-free-2027-01",
+      "workbuddy-flash-free-20270101",
       "workbuddy-flash-free-20270114-hy41-20270131",
       "workbuddy-follow-50-credits-20261211",
       "workbuddy-free-20261214",
@@ -4997,6 +5010,7 @@
       "zcode-newuser-5day",
       "zcode-newyear-100m-20270104",
       "zcode-newyear-100m-glm54-20261231",
+      "zcode-newyear-100m-glm54-20270101",
       "zcode-newyear-2027-100m-glm54",
       "zcode-nightly-300m-glm53flash-20261216",
       "zcode-start-plan-5day-20261205",
@@ -5047,6 +5061,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-01T11:24:23.873Z"
+    "freshestAt": "2027-01-01T11:54:23.491Z"
   }
 }
