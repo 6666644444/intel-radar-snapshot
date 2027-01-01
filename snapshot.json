@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T11:55:12+08:00",
+  "generatedAt": "2027-01-01T12:24:56+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-01T03:54:31.204Z"
+      "exportedAt": "2027-01-01T04:24:26.176Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2027-01-01T03:54:31.532Z"
+      "exportedAt": "2027-01-01T04:24:26.501Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-01T11:54:33.753+08:00"
+      "exportedAt": "2027-01-01T12:24:28.740+08:00"
     }
   },
   "spaces": {
@@ -31,15 +31,15 @@
     }
   },
   "newSincePrev": {
-    "api": 1,
-    "reset": 3,
-    "free": 11,
-    "total": 15,
+    "api": 0,
+    "reset": 0,
+    "free": 0,
+    "total": 0,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-01T03:54:31.204Z",
+    "updatedAt": "2027-01-01T04:24:26.176Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -648,7 +648,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-01T11:54:33.753+08:00",
+    "updatedAt": "2027-01-01T12:24:28.740+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（12月31日21点应用内领取，1月4日9点前使用）",
@@ -5002,6 +5002,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-01T03:54:31.204Z"
+    "freshestAt": "2027-01-01T04:24:26.176Z"
   }
 }
