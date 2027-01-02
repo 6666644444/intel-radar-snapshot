@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T16:54:51+08:00",
+  "generatedAt": "2027-01-02T17:25:02+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-02T08:54:32.563Z"
+      "exportedAt": "2027-01-02T09:24:30.956Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2027-01-02T09:24:31.138Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T16:54:48.258+08:00"
+      "exportedAt": "2027-01-02T17:24:33.732+08:00"
     }
   },
   "spaces": {
@@ -39,7 +39,7 @@
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-02T08:54:32.563Z",
+    "updatedAt": "2027-01-02T09:24:30.956Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -374,8 +374,8 @@
     "totals": {
       "events": 272,
       "confirmed": 103,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -654,7 +654,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T16:54:48.258+08:00",
+    "updatedAt": "2027-01-02T17:24:33.732+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -5180,6 +5180,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-02T08:54:32.563Z"
+    "freshestAt": "2027-01-02T09:24:30.956Z"
   }
 }
