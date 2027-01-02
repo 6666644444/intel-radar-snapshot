@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T21:24:57+08:00",
+  "generatedAt": "2027-01-02T21:54:54+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-02T13:24:28.994Z"
+      "exportedAt": "2027-01-02T13:54:29.758Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
@@ -13,7 +13,7 @@
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T21:24:32.431+08:00"
+      "exportedAt": "2027-01-02T21:54:32.618+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 12,
+    "total": 12,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-02T13:24:28.994Z",
+    "updatedAt": "2027-01-02T13:54:29.758Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -654,7 +654,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T21:24:32.431+08:00",
+    "updatedAt": "2027-01-02T21:54:32.618+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -698,10 +698,10 @@
       }
     ],
     "totals": {
-      "offers": 4488,
-      "active": 972,
+      "offers": 4498,
+      "active": 973,
       "verified": 46,
-      "unverified": 2477,
+      "unverified": 2486,
       "expired": 846,
       "queue": 565,
       "expiredExcluded": 0
@@ -758,6 +758,7 @@
       "115-life-anniversary-storage-2026",
       "115-life-storage-20261212",
       "115-newyear-18t-20270102",
+      "115-newyear-18tb-20270103",
       "115-newyear-18tb-jan2027",
       "1193",
       "1194",
@@ -1661,7 +1662,6 @@
       "4345",
       "4346",
       "4347",
-      "4358",
       "4359",
       "4360",
       "4361",
@@ -1762,7 +1762,6 @@
       "4552",
       "4553",
       "4554",
-      "4557",
       "4559",
       "4560",
       "4561",
@@ -2195,6 +2194,7 @@
       "bolt-new-mian-fei-dang-mei-ri-30-bolt-new-dang-30-wan-token",
       "bosagent-10500-20270114",
       "bosagent-newyear-10000-20270114",
+      "bosagent-newyear-10500-20270114",
       "bosagent-newyear-10500-credits-2027",
       "bosagent-newyear-10500-credits-20270114",
       "bosagent-newyear-2027-10500",
@@ -2508,6 +2508,7 @@
       "devsky-vps-2026-12-28",
       "devswarm-pro-slayhacks-2026",
       "devv-ai-dang-an-yue-fa-fang-ji-fen-ji",
+      "dial-signup-5usd-20270102",
       "dianping-pingyoujie-free-milk-tea-20261208",
       "diffbot-mian-fei-dang-wang-ye-chou-qu-diffbot-dang-000credits",
       "dify-kai-yuan-ban-zi-bu-shu-wan-quan-200-ci",
@@ -2640,6 +2641,7 @@
       "epic-nitro-free",
       "epic-payday3-free-20270101",
       "epic-payday3-free-20270107",
+      "epic-payday3-free-20270108",
       "epic-payday3-free-jan2027",
       "epic-plateup-free-20261219",
       "epic-plateup-free-20261220",
@@ -2826,6 +2828,7 @@
       "fr-20261210-xiaohuanxiong-credits",
       "framer-dang-guan-fang-ming-ma-10-ge-cms-5mb",
       "framespace-pro-lifetime-free-20270102",
+      "framespace-pro-lifetime-ios-free-20270102",
       "free-ai-api-collection-2026-12-08",
       "free-ai-daily-30k-tokens",
       "free-radar-2026-12-06-manus-mexico-100k",
@@ -4056,6 +4059,7 @@
       "pause-premium-december-free-2026-12-10",
       "pause-premium-free-dec2026-ios",
       "pause-premium-free-december-20261206",
+      "pc-place-3usd-cloud-20270131",
       "pdf-office-student-free-1yr",
       "pdfco-10000-trial-credits-no-card",
       "pdfolio-light-12month-giveaway-20261220",
@@ -4069,6 +4073,7 @@
       "perplexity-computer-github-20270131",
       "perplexity-computer-github-25-20270131",
       "perplexity-computer-github-25usd-20270101",
+      "perplexity-computer-github-25usd-20270131",
       "perplexity-free-api",
       "perplexity-github-computer-credits-20270131",
       "perplexity-holiday-100k-credits-20270102",
@@ -4293,6 +4298,7 @@
       "rime-50usd-monthly",
       "rime-free-50-monthly",
       "rime-free-50-monthly-2027",
+      "rime-free-50usd-monthly-20270102",
       "rime-yu-yin-he-cheng-api-xin-zhang-starter-dang-xin-zhang-hao",
       "river-25-api-credits",
       "river-25-signup-api-credit",
@@ -4841,6 +4847,7 @@
       "vercel-sandbox-hobby-mian-fei-e-du-ai-vercel-sandbox-hobby-5",
       "verifly-100-free-credits-20261215",
       "verizon-google-ai-pro-6mo-20261207",
+      "vertex-nodes-free-vps-20270102",
       "videoproc-advent-2026",
       "videoproc-advent-2026-20261210",
       "videoproc-advent-27-apps-20261209",
@@ -4897,6 +4904,7 @@
       "waves-curves-equator-20261223",
       "wealthnow-free-10000-credits-month-20261213",
       "weaviate-cloud-yong-jiu-mian-fei-ji-qun-weaviate-cloud-yong-jiu",
+      "webcarer-n8n-giveaway-20270110",
       "website-x5-go-2026-lifetime-20261210",
       "wechat-cloudbase-10b-20261205",
       "wechat-cloudbase-1b-token-20261231",
@@ -4912,6 +4920,7 @@
       "wechat-miniprogram-grow-phase3",
       "wechat-miniprogram-grow-phase3-2027",
       "wechat-miniprogram-grow-phase3-20270101",
+      "wechat-miniprogram-grow-phase3-20270630",
       "wechat-miniprogram-growth-10b-2026-12-31",
       "wechat-miniprogram-growth-10b-token-2026-12",
       "wechat-miniprogram-growth-10b-tokens",
@@ -5177,6 +5186,7 @@
       "zhipu-autoclaw-5000-credits-20261208",
       "zhipu-autoclaw-xiaohongshu-1000-points-20261210",
       "zhipu-glm-coding-7day-2026-12-10",
+      "zhipu-glm-coding-plan-7day-20270102",
       "zhipu-glm-coding-plan-trial-2000-20261213",
       "zhipu-glm-coding-plan-trial-card",
       "zhipu-glm-coding-plan-trial-card-20261221",
@@ -5199,6 +5209,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-02T13:24:28.994Z"
+    "freshestAt": "2027-01-02T13:54:29.758Z"
   }
 }
