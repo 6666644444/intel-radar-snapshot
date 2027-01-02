@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T15:24:41+08:00",
+  "generatedAt": "2027-01-02T15:55:10+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-02T07:24:23.436Z"
+      "exportedAt": "2027-01-02T07:54:28.670Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2027-01-02T07:24:23.714Z"
+      "exportedAt": "2027-01-02T07:54:28.989Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T15:24:26.419+08:00"
+      "exportedAt": "2027-01-02T15:54:31.331+08:00"
     }
   },
   "spaces": {
@@ -32,14 +32,14 @@
   },
   "newSincePrev": {
     "api": 0,
-    "reset": 0,
-    "free": 0,
-    "total": 0,
+    "reset": 1,
+    "free": 16,
+    "total": 17,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-02T07:24:23.436Z",
+    "updatedAt": "2027-01-02T07:54:28.670Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -67,7 +67,7 @@
       "platforms": 270,
       "scored": 24,
       "purchasable": 4,
-      "pending": 382
+      "pending": 383
     },
     "allIds": [
       "api-108-186-180-92",
@@ -372,8 +372,8 @@
       }
     ],
     "totals": {
-      "events": 271,
-      "confirmed": 102,
+      "events": 272,
+      "confirmed": 103,
       "pending": 14,
       "products": 20
     },
@@ -557,6 +557,7 @@
       "275",
       "276",
       "277",
+      "278",
       "28",
       "29",
       "36",
@@ -653,7 +654,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T15:24:26.419+08:00",
+    "updatedAt": "2027-01-02T15:54:31.331+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -697,10 +698,10 @@
       }
     ],
     "totals": {
-      "offers": 4457,
-      "active": 963,
+      "offers": 4469,
+      "active": 965,
       "verified": 46,
-      "unverified": 2455,
+      "unverified": 2465,
       "expired": 846,
       "queue": 565,
       "expiredExcluded": 0
@@ -756,6 +757,7 @@
       "115-life-18th-storage-20261231-claim",
       "115-life-anniversary-storage-2026",
       "115-life-storage-20261212",
+      "115-newyear-18t-20270102",
       "1193",
       "1194",
       "1195",
@@ -1759,10 +1761,7 @@
       "4552",
       "4553",
       "4554",
-      "4555",
-      "4556",
       "4557",
-      "4558",
       "4559",
       "4560",
       "4561",
@@ -1776,7 +1775,6 @@
       "4569",
       "4570",
       "4571",
-      "4572",
       "4573",
       "4574",
       "4575",
@@ -1990,6 +1988,7 @@
       "antigravity-gemini-quota-reset-20261206",
       "antigravity-gemini-reset-20261224",
       "antigravity-gemini-reset-20261228",
+      "antigravity-gemini-reset-20270102",
       "antigravity-holiday-gemini-reset-20261224",
       "antigravity-holiday-gemini-reset-dec2026",
       "antigravity-reset-20261224",
@@ -2378,6 +2377,7 @@
       "codex-second-holiday-reset-20261227",
       "codex-second-reset-20261227",
       "codex-third-holiday-reset-20261228",
+      "codspeed-hobby-50-monthly",
       "cohere-trial-api-key-zhu-ce-zi-dong-fa-fang-trial-key-1000-ci",
       "cohere-trialapi-key-1-000-ci-diao-yong-zhu-000-ci",
       "comfy-cloud-5-free-gpu-runs",
@@ -2737,6 +2737,7 @@
       "fish-audio-vercel-ai-gateway-free-2026-12-31",
       "fish-audio-xin-10000-credits-10000credits",
       "fishaudio-s3pro-free-month-20261207",
+      "fitalarm-pro-free-20270103",
       "fjkg-noxc-free-20261226",
       "flightready-e6b-ios-free-2026-12-16",
       "flopbay-kvm-20261217",
@@ -2814,6 +2815,7 @@
       "fr-20261210-vector-z-ios",
       "fr-20261210-xiaohuanxiong-credits",
       "framer-dang-guan-fang-ming-ma-10-ge-cms-5mb",
+      "framespace-pro-lifetime-free-20270102",
       "free-ai-api-collection-2026-12-08",
       "free-ai-daily-30k-tokens",
       "free-radar-2026-12-06-manus-mexico-100k",
@@ -3156,6 +3158,7 @@
       "hive-20usd-credits-login",
       "hive-20usd-starter-credits",
       "hive-early-access-free-20261220",
+      "hive-starter-20usd",
       "hive-starter-20usd-20261230",
       "hive-starter-20usd-20270101",
       "hive-starter-credits-20",
@@ -3189,6 +3192,7 @@
       "huawei-codearts-checkin-2026-12",
       "huawei-codearts-checkin-202612",
       "huawei-codearts-checkin-20261231",
+      "huawei-codearts-checkin-20270228",
       "huawei-codearts-checkin-300-2026-12-31",
       "huawei-codearts-checkin-300-20261231",
       "huawei-codearts-checkin-50-20261231",
@@ -3828,6 +3832,7 @@
       "mobileclaw-25m-tokens-20261209",
       "mobilecloud-moma-25m-2026-12-31",
       "mobilecloud-moma-25m-20261231",
+      "mobilerun-free-cloud-phone",
       "modal-for-builders-credits-20261222",
       "modal-starter-30-monthly",
       "modal-starter-30-monthly-credits",
@@ -4048,6 +4053,7 @@
       "perplexity-100k-engineering-credits-20270103",
       "perplexity-100k-holiday-credits-20270103",
       "perplexity-computer-github-2027-01",
+      "perplexity-computer-github-20270131",
       "perplexity-computer-github-25-20270131",
       "perplexity-computer-github-25usd-20270101",
       "perplexity-free-api",
@@ -4129,6 +4135,7 @@
       "qian-wen-ban-gong-qwenwork-ge-ren-mian-qian-wen-ban-gong",
       "qianwen-guming-draw-20261223",
       "qianwen-invite-token-20261228",
+      "qianwen-office-desktop-30d",
       "qianwen-office-ecommerce",
       "qianwen-work-28-98-nodeloc-dec25",
       "qianwen-year-end-invite-100m-token-2026-12-28",
@@ -4152,6 +4159,7 @@
       "qiniu-conatus-free-20270131",
       "qiniu-conatus-free-daily-100m",
       "qiniu-conatus-free-daily-100m-20261231",
+      "qiniu-conatus-free-daily-100m-20270131",
       "qiniu-conatus-free-extended-20270101",
       "qiniu-conatus-free-extended-20270131",
       "qiniu-nemotron3-free",
@@ -4269,6 +4277,7 @@
       "rhymelo-unlock-all-rhymes-iap-free-2026-12-05",
       "rhymelo-unlock-all-rhymes-ios-cn",
       "rime-50usd-monthly",
+      "rime-free-50-monthly",
       "rime-yu-yin-he-cheng-api-xin-zhang-starter-dang-xin-zhang-hao",
       "river-25-api-credits",
       "river-25-signup-api-credit",
@@ -4346,6 +4355,7 @@
       "scnet-10m-2026-12-31",
       "scnet-10m-20261231",
       "scnet-10m-20270228",
+      "scnet-daily-10m-202701",
       "scnet-daily-30m-tokens-20261208",
       "scnet-maas-10m-20261231",
       "scnet-maas-10m-glm53-flash-20261207",
@@ -4761,6 +4771,7 @@
       "ultralytics-free-25usd-20261219",
       "ultralytics-free-5-25-credit",
       "ultralytics-free-5-25usd-gpu-credit",
+      "ultralytics-platform-signup-credits",
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
       "ulzix-deepseek-v4-1-flash-free-unlimited-20261206",
       "unhackme-1890-lifetime-20261208",
@@ -4980,6 +4991,7 @@
       "workbuddy-flash-free-20261231",
       "workbuddy-flash-free-2027-01",
       "workbuddy-flash-free-20270101",
+      "workbuddy-flash-free-20270114",
       "workbuddy-flash-free-20270114-hy41-20270131",
       "workbuddy-follow-50-credits-20261211",
       "workbuddy-free-20261214",
@@ -5117,6 +5129,7 @@
       "zcode-newyear-100m-20270104",
       "zcode-newyear-100m-glm54-20261231",
       "zcode-newyear-100m-glm54-20270101",
+      "zcode-newyear-100m-glm54-20270104",
       "zcode-newyear-2027-100m-glm54",
       "zcode-nightly-300m-glm53flash-20261216",
       "zcode-start-plan-5day-20261205",
@@ -5167,6 +5180,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-02T07:24:23.436Z"
+    "freshestAt": "2027-01-02T07:54:28.670Z"
   }
 }
