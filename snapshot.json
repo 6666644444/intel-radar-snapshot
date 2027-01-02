@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T11:25:03+08:00",
+  "generatedAt": "2027-01-02T11:55:32+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-02T03:24:28.932Z"
+      "exportedAt": "2027-01-02T03:54:33.870Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": null
+      "exportedAt": "2027-01-02T03:54:39.991Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T11:24:32.430+08:00"
+      "exportedAt": "2027-01-02T11:54:46.569+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 21,
+    "total": 21,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-02T03:24:28.932Z",
+    "updatedAt": "2027-01-02T03:54:33.870Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -374,8 +374,8 @@
     "totals": {
       "events": 271,
       "confirmed": 102,
-      "pending": null,
-      "products": null
+      "pending": 14,
+      "products": 20
     },
     "allIds": [
       "100",
@@ -653,7 +653,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T11:24:32.430+08:00",
+    "updatedAt": "2027-01-02T11:54:46.569+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -697,12 +697,12 @@
       }
     ],
     "totals": {
-      "offers": 4423,
-      "active": 958,
+      "offers": 4444,
+      "active": 961,
       "verified": 46,
-      "unverified": 2426,
+      "unverified": 2444,
       "expired": 846,
-      "queue": 561,
+      "queue": 565,
       "expiredExcluded": 0
     },
     "allIds": [
@@ -1755,6 +1755,27 @@
       "4548",
       "4549",
       "4550",
+      "4551",
+      "4552",
+      "4553",
+      "4554",
+      "4555",
+      "4556",
+      "4557",
+      "4558",
+      "4559",
+      "4560",
+      "4561",
+      "4562",
+      "4563",
+      "4564",
+      "4565",
+      "4566",
+      "4567",
+      "4568",
+      "4569",
+      "4570",
+      "4571",
       "471",
       "474",
       "492",
@@ -5133,6 +5154,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-02T03:24:28.932Z"
+    "freshestAt": "2027-01-02T03:54:33.870Z"
   }
 }
