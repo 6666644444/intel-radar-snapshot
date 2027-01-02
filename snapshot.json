@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T17:25:02+08:00",
+  "generatedAt": "2027-01-02T17:54:48+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-02T09:24:30.956Z"
+      "exportedAt": "2027-01-02T09:54:23.801Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2027-01-02T09:24:31.138Z"
+      "exportedAt": "2027-01-02T09:54:23.985Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T17:24:33.732+08:00"
+      "exportedAt": "2027-01-02T17:54:26.474+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 18,
+    "total": 18,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-02T09:24:30.956Z",
+    "updatedAt": "2027-01-02T09:54:23.801Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -654,7 +654,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T17:24:33.732+08:00",
+    "updatedAt": "2027-01-02T17:54:26.474+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -698,10 +698,10 @@
       }
     ],
     "totals": {
-      "offers": 4469,
-      "active": 965,
+      "offers": 4487,
+      "active": 972,
       "verified": 46,
-      "unverified": 2465,
+      "unverified": 2476,
       "expired": 846,
       "queue": 565,
       "expiredExcluded": 0
@@ -758,6 +758,7 @@
       "115-life-anniversary-storage-2026",
       "115-life-storage-20261212",
       "115-newyear-18t-20270102",
+      "115-newyear-18tb-jan2027",
       "1193",
       "1194",
       "1195",
@@ -1787,6 +1788,7 @@
       "4582",
       "4583",
       "4584",
+      "4597",
       "471",
       "474",
       "492",
@@ -2069,6 +2071,7 @@
       "articul8-bivia-1b-tokens",
       "articul8-bivia-1b-tokens-20261216",
       "articul8-bivia-1b-tokens-20261219",
+      "articul8-bivia-1b-tokens-2027",
       "articul8-bivia-jue-ce-mo-xing-api-qian-guan-fang-chan-pin-ye",
       "asari-20usd-20261231",
       "asari-20usd-credits-20261231",
@@ -2378,6 +2381,7 @@
       "codex-second-reset-20261227",
       "codex-third-holiday-reset-20261228",
       "codspeed-hobby-50-monthly",
+      "codspeed-hobby-50-monthly-2027",
       "cohere-trial-api-key-zhu-ce-zi-dong-fa-fang-trial-key-1000-ci",
       "cohere-trialapi-key-1-000-ci-diao-yong-zhu-000-ci",
       "comfy-cloud-5-free-gpu-runs",
@@ -2469,6 +2473,7 @@
       "devin-chatgpt-200-cloud-20270103",
       "devin-chatgpt-200-cloud-credit-20270103",
       "devin-chatgpt-200-credit-20270103",
+      "devin-chatgpt-200-credit-jan2027",
       "devin-chatgpt-200-credit-jan3",
       "devin-chatgpt-200-jan3",
       "devin-chatgpt-200credit-20270103",
@@ -2554,6 +2559,7 @@
       "drex-5usd",
       "drivermax-18-pro-free-1yr-20261206",
       "duckduckgo-ai-chat-duck-ai-mian-zhu-ce-duckduckgo-ai-chat-claude",
+      "duoshutter-pro-lifetime-ios-free-jan2027",
       "e2b-hobby-100-credits",
       "e2b-hobby-100-usd-sandbox-credit",
       "e2b-hobby-100usd-credit",
@@ -2633,6 +2639,7 @@
       "epic-nitro-free",
       "epic-payday3-free-20270101",
       "epic-payday3-free-20270107",
+      "epic-payday3-free-jan2027",
       "epic-plateup-free-20261219",
       "epic-plateup-free-20261220",
       "epic-sandrock-20261218",
@@ -2733,11 +2740,13 @@
       "fish-audio-mian-fei-ban-mei-yue-8-fish-audio-ban-000-ji-fen",
       "fish-audio-s3-pro-free-20261206",
       "fish-audio-s3-pro-free-20261231",
+      "fish-audio-s3-pro-free-2027",
       "fish-audio-s3-pro-free-month-20261206",
       "fish-audio-vercel-ai-gateway-free-2026-12-31",
       "fish-audio-xin-10000-credits-10000credits",
       "fishaudio-s3pro-free-month-20261207",
       "fitalarm-pro-free-20270103",
+      "fitalarm-pro-lifetime-ios-jan2027",
       "fjkg-noxc-free-20261226",
       "flightready-e6b-ios-free-2026-12-16",
       "flopbay-kvm-20261217",
@@ -3165,6 +3174,7 @@
       "hive-starter-credits-20-usd-20261230",
       "hive-starter-credits-20usd",
       "hive-starter-credits-20usd-20261230",
+      "hoody-free-tier-2027",
       "hoonify-10usd-glm53",
       "hoonify-signup-10-usd-glm53-2026-12",
       "hoonify-signup-10usd",
@@ -3202,6 +3212,7 @@
       "huawei-codearts-checkin-50-register-300-20261231",
       "huawei-codearts-checkin-credits-20261231",
       "huawei-codearts-checkin-extended-20270101",
+      "huawei-codearts-checkin-extended-feb2027",
       "huawei-codearts-credits",
       "huawei-codearts-credits-extended-2027-02",
       "huawei-codearts-daily-50-register-300-20261231",
@@ -3833,6 +3844,7 @@
       "mobilecloud-moma-25m-2026-12-31",
       "mobilecloud-moma-25m-20261231",
       "mobilerun-free-cloud-phone",
+      "mobilerun-free-cloud-phone-2027",
       "modal-for-builders-credits-20261222",
       "modal-starter-30-monthly",
       "modal-starter-30-monthly-credits",
@@ -4162,6 +4174,7 @@
       "qiniu-conatus-free-daily-100m-20270131",
       "qiniu-conatus-free-extended-20270101",
       "qiniu-conatus-free-extended-20270131",
+      "qiniu-conatus-free-extended-jan2027",
       "qiniu-nemotron3-free",
       "qoder-a-li-qoder-1000credits",
       "qoder-bot-1000-2026-12-17",
@@ -4278,6 +4291,7 @@
       "rhymelo-unlock-all-rhymes-ios-cn",
       "rime-50usd-monthly",
       "rime-free-50-monthly",
+      "rime-free-50-monthly-2027",
       "rime-yu-yin-he-cheng-api-xin-zhang-starter-dang-xin-zhang-hao",
       "river-25-api-credits",
       "river-25-signup-api-credit",
@@ -4356,6 +4370,7 @@
       "scnet-10m-20261231",
       "scnet-10m-20270228",
       "scnet-daily-10m-202701",
+      "scnet-daily-10m-jan2027",
       "scnet-daily-30m-tokens-20261208",
       "scnet-maas-10m-20261231",
       "scnet-maas-10m-glm53-flash-20261207",
@@ -4772,6 +4787,7 @@
       "ultralytics-free-5-25-credit",
       "ultralytics-free-5-25usd-gpu-credit",
       "ultralytics-platform-signup-credits",
+      "ultralytics-platform-signup-credits-2027",
       "ultravox-yu-yin-agent-ping-tai-qian-30-ultravox-yu-yin-agent",
       "ulzix-deepseek-v4-1-flash-free-unlimited-20261206",
       "unhackme-1890-lifetime-20261208",
@@ -4993,6 +5009,7 @@
       "workbuddy-flash-free-20270101",
       "workbuddy-flash-free-20270114",
       "workbuddy-flash-free-20270114-hy41-20270131",
+      "workbuddy-flash-free-jan2027",
       "workbuddy-follow-50-credits-20261211",
       "workbuddy-free-20261214",
       "workbuddy-hy4-flash-free",
@@ -5130,6 +5147,7 @@
       "zcode-newyear-100m-glm54-20261231",
       "zcode-newyear-100m-glm54-20270101",
       "zcode-newyear-100m-glm54-20270104",
+      "zcode-newyear-100m-glm54-jan2027",
       "zcode-newyear-2027-100m-glm54",
       "zcode-nightly-300m-glm53flash-20261216",
       "zcode-start-plan-5day-20261205",
@@ -5180,6 +5198,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-02T09:24:30.956Z"
+    "freshestAt": "2027-01-02T09:54:23.801Z"
   }
 }
