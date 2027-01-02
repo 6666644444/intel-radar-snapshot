@@ -1,19 +1,19 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T09:24:53+08:00",
+  "generatedAt": "2027-01-02T09:54:49+08:00",
   "staleThresholdHours": 6,
   "sources": {
     "api": {
       "file": "api-radar-data.json",
-      "exportedAt": "2027-01-02T01:24:24.700Z"
+      "exportedAt": "2027-01-02T01:54:33.539Z"
     },
     "reset": {
       "file": "reset-radar-data.json",
-      "exportedAt": "2027-01-02T01:24:24.923Z"
+      "exportedAt": "2027-01-02T01:54:38.691Z"
     },
     "free": {
       "file": "free-radar-data.json",
-      "exportedAt": "2027-01-02T09:24:27.272+08:00"
+      "exportedAt": "2027-01-02T09:54:45.408+08:00"
     }
   },
   "spaces": {
@@ -33,13 +33,13 @@
   "newSincePrev": {
     "api": 0,
     "reset": 0,
-    "free": 0,
-    "total": 0,
+    "free": 15,
+    "total": 15,
     "basis": "与上一快照对比新增的 stable_id 数量（新平台/新事件/新活动）。"
   },
   "api": {
     "title": "API Radar",
-    "updatedAt": "2027-01-02T01:24:24.700Z",
+    "updatedAt": "2027-01-02T01:54:33.539Z",
     "top": [
       {
         "id": "api-modelflare",
@@ -653,7 +653,7 @@
   },
   "free": {
     "title": "Free Radar",
-    "updatedAt": "2027-01-02T09:24:27.272+08:00",
+    "updatedAt": "2027-01-02T09:54:45.408+08:00",
     "top": [
       {
         "title": "ZCode 新年送 1 亿 GLM-5.4 Token（应用内弹窗领取）",
@@ -688,19 +688,19 @@
         "stableId": "qiniu-conatus-free-daily-100m"
       },
       {
-        "title": "七牛云 Conatus Free 延期至1月31日：实名每日1亿Token",
+        "title": "七牛云Conatus Free延期：实名每日1亿Token至1月31日23:59",
         "score": 90,
-        "endsAt": "2027-01-31T23:59:00+08:00",
-        "claimUrl": null,
+        "endsAt": "2027-01-31 23:59 CST",
+        "claimUrl": "https://www.allagent.wiki/blog/ai-freebies-20270102/",
         "provider": "七牛云",
-        "stableId": "4402"
+        "stableId": "4542"
       }
     ],
     "totals": {
-      "offers": 4408,
-      "active": 949,
+      "offers": 4423,
+      "active": 958,
       "verified": 46,
-      "unverified": 2420,
+      "unverified": 2426,
       "expired": 846,
       "queue": 561,
       "expiredExcluded": 0
@@ -1740,6 +1740,21 @@
       "4520",
       "4521",
       "4522",
+      "4536",
+      "4537",
+      "4538",
+      "4539",
+      "4540",
+      "4541",
+      "4542",
+      "4543",
+      "4544",
+      "4545",
+      "4546",
+      "4547",
+      "4548",
+      "4549",
+      "4550",
       "471",
       "474",
       "492",
@@ -5118,6 +5133,6 @@
   },
   "combined": {
     "tapSpace": "api",
-    "freshestAt": "2027-01-02T01:24:24.700Z"
+    "freshestAt": "2027-01-02T01:54:33.539Z"
   }
 }
